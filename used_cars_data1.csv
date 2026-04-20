@@ -1,0 +1,1501 @@
+S.No.,Name,Year,Kilometers_Driven,Fuel_Type,Transmission,Owner_Type,Mileage,Engine,Power,Seats,New_Price,Price
+0,Hyundai City,2008,9234,Petrol,Automatic,Fourth & Above,,2070 CC,174.59 bhp,5.0,32.74 Lakh,17.26
+1,Ford Fortuner,2006,74300,Petrol,Manual,First,21.68 km/l,1859 CC,113.98 bhp,5.0,17.2 Lakh,9.02
+2,Volkswagen XUV500,2022,48949,Petrol,Automatic,First,9.43 km/l,2224 CC,125.91 bhp,5.0,28.54 Lakh,18.04
+3,Ford Innova,2021,42405,Petrol,Automatic,First,19.66 km/l,827 CC,70.33 bhp,5.0,19.66 Lakh,10.18
+4,Volkswagen Duster,2018,39872,Diesel,Manual,Second,27.83 km/l,1019 CC,45.8 bhp,5.0,14.61 Lakh,8.86
+5,Maruti Polo,2017,47215,Petrol,Manual,First,23.52 km/l,1205 CC,55.26 bhp,7.0,12.38 Lakh,9.52
+6,Tata City,2016,28185,LPG,Manual,First,25.54 km/kg,2437 CC,133.96 bhp,5.0,25.47 Lakh,17.61
+7,Hyundai Swift,2010,179514,Diesel,Manual,First,23.0 km/l,2598 CC,228.59 bhp,5.0,40.36 Lakh,19.27
+8,Hyundai Fortuner,2008,187831,Diesel,Automatic,Third,12.54 km/l,3118 CC,223.42 bhp,8.0,30.94 Lakh,20.62
+9,Mahindra Duster,2020,46153,Diesel,Manual,First,10.43 km/l,2559 CC,173.27 bhp,6.0,27.57 Lakh,19.67
+10,Maruti Polo,2017,82535,Petrol,Manual,Third,26.25 km/l,2474 CC,186.21 bhp,7.0,37.61 Lakh,19.65
+11,Skoda XUV500,2008,138653,Diesel,Manual,Third,,1591 CC,96.85 bhp,5.0,13.69 Lakh,8.07
+12,Skoda Baleno,2021,56717,Diesel,Automatic,First,20.65 km/l,1762 CC,137.27 bhp,7.0,34.57 Lakh,17.14
+13,Hyundai Vento,2005,7763,Diesel,Manual,Second,,2109 CC,125.83 bhp,4.0,26.13 Lakh,12.59
+14,Jeep Fortuner,2022,97910,Diesel,Manual,First,,1633 CC,132.79 bhp,5.0,33.17 Lakh,16.09
+15,Hyundai XUV500,2021,60480,Petrol,Manual,Fourth & Above,8.69 km/l,1116 CC,59.56 bhp,5.0,19.19 Lakh,12.13
+16,Renault Polo,2019,174831,LPG,Automatic,Second,10.61 km/kg,2120 CC,114.22 bhp,5.0,36.24 Lakh,20.65
+17,Skoda Fortuner,2015,123094,Petrol,Automatic,First,14.86 km/l,3185 CC,210.59 bhp,7.0,42.66 Lakh,22.63
+18,Ford Nexon,2017,161379,CNG,Manual,First,17.76 km/kg,2130 CC,131.08 bhp,5.0,24.2 Lakh,15.22
+19,Jeep Duster,2005,16064,Electric,Manual,First,,1150 CC,83.27 bhp,6.0,9.49 Lakh,7.1
+20,Maruti Polo,2021,81848,Petrol,Manual,Fourth & Above,10.64 km/l,1310 CC,76.26 bhp,6.0,21.63 Lakh,12.39
+21,Skoda Nexon,2010,42548,Diesel,Manual,First,23.97 km/l,3372 CC,173.75 bhp,5.0,27.71 Lakh,21.13
+22,Renault Ecosport,2008,173017,Petrol,Manual,Second,20.53 km/l,1291 CC,81.97 bhp,5.0,19.96 Lakh,9.26
+23,Renault City,2020,184009,Petrol,Automatic,First,19.74 km/l,2731 CC,185.84 bhp,5.0,51.41 Lakh,25.49
+24,Maruti Baleno,2019,11476,Diesel,Manual,Third,17.95 km/l,2417 CC,113.91 bhp,5.0,24.36 Lakh,16.54
+25,Renault Duster,2019,187828,Diesel,Automatic,First,29.48 km/l,2856 CC,193.74 bhp,5.0,36.34 Lakh,23.31
+26,BMW Fortuner,2010,95101,LPG,Manual,Second,9.1 km/kg,2320 CC,129.83 bhp,8.0,37.53 Lakh,17.18
+27,Volvo Vento,2019,7382,Diesel,Automatic,First,11.97 km/l,2383 CC,142.08 bhp,5.0,33.51 Lakh,20.48
+28,Tata XUV500,2018,185755,Diesel,Automatic,Second,22.25 km/l,,183.92 bhp,5.0,49.65 Lakh,24.76
+29,Honda Swift,2015,181348,Diesel,Manual,First,11.0 km/l,3287 CC,284.56 bhp,7.0,42.18 Lakh,24.78
+30,Mercedes Benz XUV500,2011,169474,LPG,Manual,First,20.97 km/kg,2375 CC,176.15 bhp,5.0,35.88 Lakh,17.27
+31,Skoda Fortuner,2013,163018,Petrol,Manual,First,,2561 CC,136.05 bhp,6.0,34.2 Lakh,17.69
+32,Skoda Baleno,2020,84698,Electric,Manual,Second,29.36 km/l,2791 CC,201.65 bhp,5.0,28.39 Lakh,21.5
+33,Hyundai XUV500,2009,158407,Petrol,Manual,First,27.43 km/l,2068 CC,170.46 bhp,5.0,23.52 Lakh,15.03
+34,Tata City,2014,50095,Diesel,Manual,Second,28.8 km/l,2880 CC,173.03 bhp,5.0,35.45 Lakh,19.67
+35,Tata Baleno,2022,134974,Petrol,Automatic,First,10.5 km/l,1846 CC,150.45 bhp,5.0,44.1 Lakh,20.67
+36,Honda Polo,2007,32197,Petrol,Manual,Third,27.1 km/l,3413 CC,162.87 bhp,5.0,24.9 Lakh,17.89
+37,Maruti Nexon,2017,132619,Petrol,Automatic,Third,10.84 km/l,848 CC,68.81 bhp,6.0,19.86 Lakh,10.79
+38,Volvo Swift,2015,27010,Diesel,Manual,Second,21.92 km/l,1261 CC,84.51 bhp,5.0,15.0 Lakh,9.54
+39,Tata Creta,2021,160195,Petrol,Automatic,First,23.84 km/l,3437 CC,175.8 bhp,7.0,50.49 Lakh,24.04
+40,Maruti Fortuner,2017,92923,Petrol,Manual,First,11.54 km/l,1135 CC,68.51 bhp,4.0,17.06 Lakh,8.58
+41,Tata Innova,2010,138962,Diesel,Automatic,First,21.92 km/l,2181 CC,194.98 bhp,5.0,30.04 Lakh,18.4
+42,Skoda Creta,2021,135526,CNG,Manual,First,9.15 km/kg,1945 CC,154.0 bhp,5.0,22.22 Lakh,15.32
+43,Nissan XUV500,2017,114162,Petrol,Manual,Second,14.45 km/l,1158 CC,79.62 bhp,7.0,15.51 Lakh,11.84
+44,Skoda Fortuner,2014,125927,Petrol,Manual,Second,28.27 km/l,3193 CC,146.11 bhp,4.0,36.1 Lakh,19.42
+45,Audi Nexon,2007,13026,Petrol,Manual,Third,11.78 km/l,992 CC,60.4 bhp,5.0,10.18 Lakh,6.11
+46,Maruti Ecosport,2018,69925,Petrol,Manual,First,9.44 km/l,2239 CC,119.01 bhp,7.0,28.21 Lakh,17.82
+47,Audi Nexon,2009,73842,Diesel,Manual,Second,17.76 km/l,2200 CC,95.81 bhp,5.0,28.36 Lakh,12.97
+48,BMW Innova,2009,38665,Diesel,Manual,First,26.71 km/l,1555 CC,104.36 bhp,7.0,15.82 Lakh,9.2
+49,Jeep Swift,2021,14277,Diesel,Automatic,Second,9.69 km/l,,,4.0,51.94 Lakh,26.3
+50,Volvo Nexon,2014,178311,Petrol,Manual,First,15.82 km/l,3325 CC,245.32 bhp,6.0,37.51 Lakh,25.7
+51,Mahindra Vento,2009,183736,Diesel,Manual,First,27.8 km/l,1627 CC,85.39 bhp,7.0,10.46 Lakh,7.97
+52,Hyundai Ecosport,2008,53008,Diesel,Automatic,First,10.6 km/l,1689 CC,116.0 bhp,6.0,25.0 Lakh,14.92
+53,Land Rover Creta,2010,19683,Diesel,Manual,Second,14.83 km/l,1452 CC,126.56 bhp,5.0,20.47 Lakh,10.78
+54,Maruti Polo,2008,136742,Diesel,Manual,Third,,3255 CC,247.85 bhp,4.0,41.88 Lakh,23.85
+55,Hyundai City,2011,153961,Diesel,Manual,First,19.95 km/l,3133 CC,233.33 bhp,7.0,45.52 Lakh,21.66
+56,Audi Vento,2011,191684,Diesel,Automatic,First,26.31 km/l,2721 CC,240.56 bhp,5.0,38.87 Lakh,22.99
+57,Skoda Ecosport,2022,180607,Petrol,Automatic,First,10.46 km/l,1650 CC,131.91 bhp,4.0,28.12 Lakh,17.8
+58,Maruti Polo,2007,83542,LPG,Automatic,Second,28.25 km/kg,910 CC,42.62 bhp,6.0,12.32 Lakh,5.8
+59,Maruti Polo,2005,59319,Diesel,Manual,First,28.57 km/l,1419 CC,81.42 bhp,5.0,9.01 Lakh,5.41
+60,Mercedes Benz Fortuner,2008,97067,Diesel,Automatic,Second,11.42 km/l,1592 CC,140.51 bhp,5.0,16.58 Lakh,10.75
+61,Hyundai Ecosport,2010,157711,Petrol,Manual,Fourth & Above,8.75 km/l,2897 CC,186.81 bhp,5.0,23.94 Lakh,17.25
+62,Nissan Swift,2013,152705,Diesel,Manual,Third,29.78 km/l,1957 CC,89.2 bhp,5.0,32.18 Lakh,15.98
+63,Ford XUV500,2018,170732,Diesel,Manual,First,18.61 km/l,1387 CC,87.28 bhp,5.0,25.41 Lakh,12.44
+64,Tata Innova,2016,73975,Petrol,Manual,Third,,3443 CC,257.71 bhp,5.0,38.05 Lakh,28.61
+65,Skoda Innova,2008,168244,Petrol,Manual,Second,21.55 km/l,2109 CC,189.55 bhp,5.0,25.2 Lakh,15.53
+66,Jeep Creta,2016,195269,Diesel,Manual,First,25.37 km/l,2757 CC,154.93 bhp,7.0,35.39 Lakh,17.92
+67,Hyundai Creta,2014,106158,Diesel,Manual,Second,25.86 km/l,3161 CC,207.69 bhp,7.0,52.59 Lakh,24.44
+68,Renault Innova,2011,194919,Diesel,Manual,Third,12.27 km/l,3453 CC,290.0 bhp,5.0,43.49 Lakh,26.52
+69,Renault Nexon,2007,16577,Petrol,Automatic,First,13.21 km/l,,63.31 bhp,4.0,15.47 Lakh,7.42
+70,Mahindra Swift,2018,82299,Diesel,Manual,First,27.29 km/l,2429 CC,110.43 bhp,6.0,28.06 Lakh,16.96
+71,Nissan Nexon,2014,25176,Petrol,Automatic,First,26.03 km/l,1368 CC,119.63 bhp,5.0,24.06 Lakh,16.46
+72,Jeep Nexon,2020,180458,Petrol,Manual,Second,21.59 km/l,1987 CC,128.01 bhp,5.0,18.27 Lakh,14.02
+73,Renault City,2020,68972,Petrol,Automatic,First,29.88 km/l,1631 CC,106.24 bhp,5.0,27.47 Lakh,17.2
+74,Land Rover Duster,2014,125018,Petrol,Manual,Third,24.17 km/l,1409 CC,100.12 bhp,5.0,15.08 Lakh,9.19
+75,Renault XUV500,2017,177075,Petrol,Manual,Second,12.75 km/l,815 CC,32.74 bhp,7.0,18.88 Lakh,8.78
+76,Tata City,2010,24996,Petrol,Manual,Second,26.63 km/l,2169 CC,187.74 bhp,5.0,25.31 Lakh,17.04
+77,Renault Fortuner,2016,105922,Petrol,Manual,First,17.12 km/l,871 CC,50.58 bhp,6.0,14.29 Lakh,8.69
+78,Hyundai Duster,2013,91598,Petrol,Automatic,Second,8.8 km/l,1069 CC,63.98 bhp,4.0,13.6 Lakh,10.28
+79,Volkswagen Duster,2017,40931,Diesel,Manual,First,,1086 CC,52.89 bhp,7.0,12.18 Lakh,6.13
+80,Hyundai Ecosport,2008,129168,Diesel,Manual,First,24.8 km/l,865 CC,50.96 bhp,5.0,9.94 Lakh,4.68
+81,Toyota Swift,2015,171782,Petrol,Automatic,Second,29.12 km/l,1679 CC,134.65 bhp,5.0,27.19 Lakh,17.96
+82,Renault Swift,2022,128099,Diesel,Automatic,First,14.08 km/l,867 CC,69.36 bhp,5.0,26.91 Lakh,15.96
+83,Ford Duster,2015,39693,Petrol,Manual,Second,13.42 km/l,2016 CC,174.97 bhp,5.0,24.7 Lakh,17.52
+84,Maruti Nexon,2008,171812,Diesel,Manual,First,20.4 km/l,2202 CC,132.48 bhp,5.0,21.22 Lakh,12.4
+85,Skoda Ecosport,2022,113944,Petrol,Manual,First,25.86 km/l,,,5.0,24.44 Lakh,17.21
+86,Nissan XUV500,2005,22374,Petrol,Manual,First,24.42 km/l,1307 CC,85.43 bhp,5.0,15.5 Lakh,8.75
+87,Tata Duster,2011,86471,Diesel,Manual,Fourth & Above,20.32 km/l,,154.39 bhp,4.0,29.01 Lakh,14.79
+88,Ford Vento,2010,50913,Diesel,Automatic,Second,21.89 km/l,1685 CC,127.43 bhp,5.0,26.66 Lakh,14.83
+89,Nissan Creta,2019,128683,CNG,Manual,Second,13.33 km/kg,3269 CC,190.89 bhp,7.0,35.23 Lakh,23.17
+90,BMW Creta,2022,49516,Diesel,Manual,First,17.52 km/l,2787 CC,158.4 bhp,6.0,33.58 Lakh,20.75
+91,Volkswagen City,2015,92796,LPG,Manual,First,13.62 km/kg,1574 CC,82.83 bhp,6.0,21.77 Lakh,11.61
+92,Volvo Fortuner,2019,31069,Petrol,Automatic,Fourth & Above,27.46 km/l,,228.85 bhp,6.0,55.22 Lakh,30.16
+93,Volkswagen Baleno,2020,123333,Petrol,Automatic,First,10.48 km/l,1725 CC,152.13 bhp,5.0,22.81 Lakh,16.03
+94,Ford Baleno,2011,192305,Petrol,Manual,First,22.95 km/l,,45.95 bhp,5.0,11.95 Lakh,5.8
+95,Volkswagen Creta,2014,89811,Petrol,Automatic,Second,13.73 km/l,2738 CC,122.56 bhp,5.0,30.13 Lakh,17.44
+96,Maruti Polo,2016,195121,Diesel,Manual,First,18.46 km/l,1287 CC,59.16 bhp,7.0,16.18 Lakh,11.19
+97,Maruti City,2018,123028,Diesel,Manual,Third,14.59 km/l,2925 CC,231.53 bhp,8.0,32.92 Lakh,23.34
+98,Nissan Baleno,2009,44178,Petrol,Manual,Second,15.11 km/l,1240 CC,71.31 bhp,5.0,18.72 Lakh,8.63
+99,Renault Creta,2022,37821,LPG,Manual,First,13.73 km/kg,1261 CC,64.59 bhp,4.0,21.05 Lakh,13.55
+100,Volvo Fortuner,2009,187799,Diesel,Manual,First,24.56 km/l,1411 CC,81.33 bhp,5.0,15.21 Lakh,7.18
+101,Audi Baleno,2007,197007,Petrol,Automatic,First,,2117 CC,152.99 bhp,5.0,26.06 Lakh,15.61
+102,Mahindra Nexon,2009,21999,Petrol,Manual,Third,23.98 km/l,2459 CC,165.59 bhp,5.0,29.88 Lakh,18.14
+103,Nissan Nexon,2021,198594,Petrol,Automatic,Second,18.03 km/l,1716 CC,132.44 bhp,5.0,32.23 Lakh,16.69
+104,Nissan Swift,2016,43712,Petrol,Manual,First,20.04 km/l,,196.83 bhp,7.0,28.89 Lakh,22.07
+105,BMW Swift,2013,176244,Petrol,Manual,First,19.95 km/l,805 CC,50.39 bhp,5.0,6.79 Lakh,4.23
+106,Jeep XUV500,2005,38722,Diesel,Manual,Second,29.47 km/l,1480 CC,,7.0,14.34 Lakh,9.12
+107,Audi Duster,2022,15625,Petrol,Manual,Second,,3118 CC,136.11 bhp,7.0,40.98 Lakh,19.69
+108,Ford Vento,2008,11859,Petrol,Manual,First,12.57 km/l,2443 CC,154.18 bhp,7.0,27.99 Lakh,15.76
+109,Skoda Swift,2014,177681,Electric,Manual,First,28.06 km/l,3406 CC,187.6 bhp,5.0,36.81 Lakh,22.61
+110,Volvo Baleno,2011,179379,Diesel,Manual,First,11.85 km/l,898 CC,63.43 bhp,5.0,8.87 Lakh,5.76
+111,Renault Ecosport,2005,115986,LPG,Manual,Second,26.36 km/kg,1325 CC,55.85 bhp,5.0,5.88 Lakh,3.21
+112,Land Rover Creta,2021,26839,Petrol,Automatic,Fourth & Above,11.3 km/l,3041 CC,140.15 bhp,5.0,32.18 Lakh,22.4
+113,Ford Ecosport,2006,32216,Petrol,Manual,First,22.49 km/l,1980 CC,164.85 bhp,5.0,20.43 Lakh,13.43
+114,Renault Fortuner,2015,57953,Diesel,Manual,Second,11.31 km/l,2489 CC,170.04 bhp,8.0,28.44 Lakh,18.18
+115,Honda Swift,2013,196665,Petrol,Manual,First,28.31 km/l,1938 CC,146.52 bhp,6.0,27.26 Lakh,14.76
+116,Skoda Vento,2011,54522,Petrol,Automatic,First,20.43 km/l,1195 CC,98.11 bhp,7.0,18.55 Lakh,11.34
+117,Honda Fortuner,2021,140958,Diesel,Automatic,First,15.24 km/l,1569 CC,99.15 bhp,7.0,27.14 Lakh,15.46
+118,Renault Polo,2021,116249,Diesel,Manual,Third,11.09 km/l,2626 CC,204.97 bhp,5.0,42.74 Lakh,22.67
+119,BMW Polo,2006,12485,Petrol,Manual,First,16.17 km/l,2345 CC,155.31 bhp,5.0,28.43 Lakh,13.16
+120,Audi Ecosport,2010,167527,Diesel,Manual,Second,23.51 km/l,1482 CC,75.79 bhp,5.0,17.68 Lakh,8.89
+121,Audi Duster,2018,152839,Petrol,Automatic,First,,2356 CC,134.02 bhp,5.0,31.0 Lakh,18.62
+122,Audi City,2010,117701,Petrol,Automatic,First,13.41 km/l,814 CC,52.52 bhp,7.0,17.39 Lakh,8.81
+123,Hyundai Duster,2006,164525,Petrol,Manual,First,20.7 km/l,3215 CC,179.54 bhp,5.0,42.84 Lakh,19.88
+124,Jeep Baleno,2005,107638,Petrol,Manual,Second,17.19 km/l,3485 CC,197.87 bhp,5.0,37.39 Lakh,21.37
+125,Toyota Nexon,2014,189514,Petrol,Manual,First,11.65 km/l,2036 CC,115.79 bhp,5.0,26.43 Lakh,15.83
+126,Toyota XUV500,2009,187949,LPG,Automatic,Second,11.39 km/kg,804 CC,37.1 bhp,4.0,9.28 Lakh,6.77
+127,Jeep Duster,2006,17226,Diesel,Manual,First,23.56 km/l,3078 CC,136.15 bhp,5.0,32.11 Lakh,15.27
+128,Volkswagen XUV500,2020,98405,Diesel,Manual,First,29.44 km/l,2708 CC,114.62 bhp,7.0,23.97 Lakh,15.75
+129,Skoda XUV500,2006,27588,Petrol,Manual,First,13.13 km/l,2225 CC,101.34 bhp,5.0,14.7 Lakh,10.83
+130,Land Rover Vento,2014,167781,Petrol,Automatic,First,,2407 CC,137.65 bhp,5.0,32.35 Lakh,18.14
+131,Hyundai Swift,2006,183860,Petrol,Automatic,First,9.93 km/l,3433 CC,239.26 bhp,5.0,48.32 Lakh,23.44
+132,Volvo Vento,2020,42019,Petrol,Automatic,First,16.39 km/l,968 CC,47.83 bhp,5.0,17.76 Lakh,10.66
+133,Volkswagen XUV500,2020,181020,Petrol,Manual,Second,19.15 km/l,1591 CC,134.28 bhp,5.0,25.54 Lakh,12.74
+134,Volvo Fortuner,2011,70133,Diesel,Automatic,Second,13.91 km/l,1799 CC,144.67 bhp,8.0,29.19 Lakh,14.22
+135,Volvo Polo,2016,119444,Diesel,Manual,First,19.65 km/l,951 CC,,5.0,14.8 Lakh,8.66
+136,BMW XUV500,2019,122603,Diesel,Manual,First,27.42 km/l,3071 CC,234.04 bhp,5.0,44.95 Lakh,24.54
+137,BMW Vento,2012,163598,Diesel,Manual,First,28.78 km/l,1303 CC,75.99 bhp,5.0,17.5 Lakh,9.83
+138,Audi Fortuner,2010,133585,LPG,Automatic,First,10.21 km/kg,2373 CC,99.28 bhp,6.0,32.16 Lakh,14.99
+139,Hyundai Vento,2014,188270,Petrol,Manual,First,13.98 km/l,,246.36 bhp,5.0,44.94 Lakh,23.01
+140,Audi Duster,2007,48395,Petrol,Automatic,Third,29.54 km/l,1303 CC,60.45 bhp,5.0,23.91 Lakh,11.21
+141,Tata Creta,2021,160103,Petrol,Automatic,First,13.95 km/l,1642 CC,143.51 bhp,5.0,27.89 Lakh,18.62
+142,Mahindra Ecosport,2011,130814,Diesel,Manual,First,23.24 km/l,1150 CC,78.88 bhp,7.0,11.92 Lakh,7.55
+143,Mahindra City,2008,173773,Electric,Manual,First,13.58 km/l,2870 CC,158.65 bhp,5.0,20.4 Lakh,14.96
+144,Volkswagen Nexon,2018,117599,Petrol,Manual,First,15.84 km/l,2459 CC,159.28 bhp,5.0,34.54 Lakh,19.74
+145,Renault Vento,2019,30939,CNG,Manual,Second,12.21 km/kg,1397 CC,90.92 bhp,5.0,20.2 Lakh,9.68
+146,Maruti City,2012,185217,Diesel,Manual,First,26.84 km/l,1866 CC,76.81 bhp,5.0,15.27 Lakh,9.58
+147,Skoda Innova,2019,156396,Petrol,Manual,First,27.42 km/l,3313 CC,,7.0,33.46 Lakh,23.64
+148,Maruti Vento,2018,158939,Petrol,Automatic,Second,14.53 km/l,839 CC,64.6 bhp,7.0,11.7 Lakh,8.59
+149,Skoda Creta,2013,5203,Petrol,Automatic,First,26.12 km/l,,206.34 bhp,5.0,39.25 Lakh,23.05
+150,Mahindra City,2012,152616,Electric,Manual,Second,15.88 km/l,974 CC,50.85 bhp,7.0,10.22 Lakh,7.06
+151,Nissan Nexon,2021,151971,Petrol,Manual,Second,10.18 km/l,1798 CC,,7.0,22.59 Lakh,14.02
+152,Audi XUV500,2006,34063,Diesel,Manual,First,,2284 CC,189.92 bhp,7.0,29.49 Lakh,14.47
+153,Hyundai Vento,2007,95880,Petrol,Automatic,Second,21.12 km/l,3468 CC,229.85 bhp,5.0,38.52 Lakh,23.41
+154,Audi Swift,2012,8748,Diesel,Automatic,First,14.04 km/l,2016 CC,,5.0,33.04 Lakh,17.87
+155,Maruti Ecosport,2016,122269,Petrol,Manual,Second,13.57 km/l,3091 CC,272.23 bhp,5.0,49.46 Lakh,28.23
+156,Volvo Creta,2005,85764,Diesel,Manual,First,29.46 km/l,1635 CC,91.63 bhp,7.0,17.52 Lakh,9.0
+157,Honda Baleno,2014,156956,Diesel,Automatic,First,26.98 km/l,3127 CC,,4.0,30.11 Lakh,20.9
+158,Nissan Baleno,2007,161255,Diesel,Manual,Second,,1859 CC,149.81 bhp,5.0,29.41 Lakh,13.82
+159,Toyota City,2010,113036,CNG,Manual,Third,10.82 km/kg,3404 CC,265.33 bhp,5.0,44.5 Lakh,23.68
+160,Honda Creta,2011,155331,Petrol,Manual,Fourth & Above,24.61 km/l,1697 CC,,5.0,14.0 Lakh,9.07
+161,BMW Fortuner,2022,172031,Diesel,Manual,Second,12.72 km/l,2363 CC,112.37 bhp,5.0,22.45 Lakh,15.91
+162,Volvo Nexon,2015,121525,Petrol,Manual,First,29.5 km/l,1846 CC,,7.0,19.56 Lakh,13.63
+163,Mahindra Ecosport,2009,169529,Petrol,Automatic,First,,1731 CC,91.54 bhp,5.0,21.35 Lakh,10.65
+164,Mahindra XUV500,2015,90679,Diesel,Automatic,First,15.75 km/l,2938 CC,253.06 bhp,7.0,47.87 Lakh,26.17
+165,Audi Vento,2016,130829,Petrol,Manual,First,17.43 km/l,3237 CC,150.4 bhp,5.0,37.08 Lakh,22.57
+166,Ford Vento,2014,133216,Diesel,Automatic,First,26.13 km/l,3397 CC,189.95 bhp,5.0,36.06 Lakh,22.54
+167,Mahindra Baleno,2012,138175,Electric,Manual,Third,24.86 km/l,2051 CC,87.66 bhp,5.0,30.29 Lakh,14.63
+168,Maruti Vento,2013,70901,Petrol,Automatic,First,16.25 km/l,2025 CC,152.21 bhp,4.0,37.99 Lakh,18.2
+169,Volkswagen Ecosport,2008,180607,Diesel,Manual,First,20.44 km/l,2173 CC,183.76 bhp,5.0,28.75 Lakh,15.77
+170,Ford Swift,2009,152175,Petrol,Automatic,First,26.38 km/l,1861 CC,133.61 bhp,6.0,26.19 Lakh,14.78
+171,Volkswagen Innova,2012,103046,Petrol,Automatic,Third,8.4 km/l,1299 CC,112.87 bhp,5.0,24.89 Lakh,12.23
+172,Volkswagen Polo,2013,95012,Petrol,Manual,Second,25.65 km/l,2522 CC,117.08 bhp,6.0,30.72 Lakh,15.56
+173,Jeep Duster,2019,83278,LPG,Automatic,Second,28.83 km/kg,3364 CC,149.32 bhp,5.0,40.41 Lakh,24.34
+174,Tata City,2019,17391,CNG,Automatic,First,8.71 km/kg,2915 CC,238.8 bhp,5.0,31.68 Lakh,23.05
+175,Maruti Swift,2020,107476,CNG,Automatic,Third,9.0 km/kg,2563 CC,,5.0,56.58 Lakh,28.41
+176,Tata XUV500,2018,164973,Electric,Manual,First,15.58 km/l,2970 CC,242.21 bhp,5.0,31.21 Lakh,21.5
+177,Volvo Baleno,2012,125721,Petrol,Automatic,Third,9.93 km/l,2508 CC,200.51 bhp,5.0,27.18 Lakh,20.67
+178,Jeep City,2022,102537,Petrol,Automatic,Second,18.54 km/l,1135 CC,65.96 bhp,5.0,20.12 Lakh,9.77
+179,BMW Vento,2014,86159,Diesel,Manual,First,24.03 km/l,1976 CC,100.53 bhp,5.0,22.85 Lakh,12.55
+180,Volvo Creta,2010,136040,Diesel,Automatic,First,20.47 km/l,1578 CC,,5.0,29.77 Lakh,14.16
+181,Audi XUV500,2016,186429,Petrol,Manual,Second,12.32 km/l,,109.87 bhp,5.0,23.06 Lakh,13.28
+182,BMW City,2006,174509,Petrol,Manual,First,22.41 km/l,2733 CC,163.76 bhp,6.0,35.08 Lakh,16.44
+183,Hyundai Nexon,2011,40503,Diesel,Manual,Third,23.07 km/l,2266 CC,169.9 bhp,5.0,25.95 Lakh,16.03
+184,Audi Vento,2020,80403,Diesel,Manual,First,,3270 CC,178.76 bhp,5.0,45.6 Lakh,23.36
+185,Audi City,2007,177330,Petrol,Manual,First,11.23 km/l,2361 CC,191.14 bhp,7.0,23.06 Lakh,14.68
+186,Maruti Creta,2017,169796,Diesel,Manual,First,23.23 km/l,1738 CC,75.61 bhp,5.0,15.63 Lakh,12.01
+187,Maruti Nexon,2007,69286,Diesel,Automatic,First,28.05 km/l,,127.53 bhp,5.0,20.75 Lakh,12.64
+188,Hyundai Vento,2022,79842,Diesel,Manual,First,19.03 km/l,2735 CC,191.7 bhp,5.0,42.48 Lakh,21.63
+189,Ford Innova,2015,109927,Petrol,Manual,First,15.96 km/l,1433 CC,98.37 bhp,4.0,17.11 Lakh,11.92
+190,Jeep Swift,2012,19908,Diesel,Manual,Second,11.76 km/l,2053 CC,,6.0,23.26 Lakh,13.26
+191,Ford Fortuner,2010,186698,Petrol,Manual,First,27.07 km/l,,101.35 bhp,5.0,16.94 Lakh,11.36
+192,Volvo Baleno,2005,42228,Petrol,Automatic,Fourth & Above,16.67 km/l,,186.01 bhp,7.0,24.88 Lakh,18.2
+193,BMW Duster,2005,28386,Diesel,Automatic,Second,28.35 km/l,2085 CC,130.32 bhp,7.0,30.08 Lakh,16.21
+194,Nissan Ecosport,2012,182826,Diesel,Automatic,Third,26.65 km/l,,79.77 bhp,5.0,26.83 Lakh,12.44
+195,Tata Baleno,2009,33302,Petrol,Manual,First,16.29 km/l,1959 CC,105.94 bhp,5.0,18.67 Lakh,11.82
+196,Tata Duster,2020,65815,Diesel,Manual,First,20.63 km/l,2685 CC,117.82 bhp,5.0,31.68 Lakh,17.38
+197,Toyota XUV500,2015,68344,Diesel,Manual,First,8.6 km/l,2618 CC,123.71 bhp,5.0,34.92 Lakh,16.18
+198,Jeep Duster,2009,171690,Diesel,Manual,Second,13.79 km/l,1766 CC,132.38 bhp,5.0,26.45 Lakh,14.03
+199,Volkswagen Vento,2008,116603,Diesel,Manual,Third,23.63 km/l,3320 CC,136.53 bhp,5.0,34.25 Lakh,17.97
+200,Hyundai Innova,2010,66114,Diesel,Automatic,First,22.91 km/l,3277 CC,271.41 bhp,5.0,41.41 Lakh,28.34
+201,Honda Fortuner,2018,30525,Diesel,Manual,First,15.77 km/l,3384 CC,252.85 bhp,5.0,44.42 Lakh,25.48
+202,Skoda Swift,2013,84818,Petrol,Automatic,Third,25.79 km/l,1969 CC,154.38 bhp,8.0,30.24 Lakh,18.55
+203,Skoda Swift,2016,119589,Petrol,Manual,First,13.19 km/l,2347 CC,191.98 bhp,5.0,36.24 Lakh,21.02
+204,Audi Creta,2015,150406,Petrol,Manual,Second,18.15 km/l,2934 CC,135.36 bhp,7.0,33.3 Lakh,16.48
+205,Honda Ecosport,2018,99715,Diesel,Manual,Second,,908 CC,73.66 bhp,7.0,13.92 Lakh,8.12
+206,Ford City,2020,198839,Diesel,Manual,Third,15.5 km/l,2168 CC,141.42 bhp,5.0,24.13 Lakh,17.79
+207,Tata Innova,2005,11644,Petrol,Automatic,First,29.0 km/l,2557 CC,215.49 bhp,6.0,38.89 Lakh,18.39
+208,Tata City,2017,106154,Petrol,Manual,First,23.33 km/l,1793 CC,151.2 bhp,5.0,23.49 Lakh,13.12
+209,Toyota Fortuner,2017,169005,Diesel,Manual,Second,,2317 CC,95.48 bhp,5.0,34.94 Lakh,16.39
+210,Honda Duster,2006,48469,Petrol,Automatic,Third,,2156 CC,127.51 bhp,5.0,30.8 Lakh,16.97
+211,Toyota Swift,2008,169759,Diesel,Manual,First,11.5 km/l,1621 CC,107.5 bhp,5.0,11.81 Lakh,8.67
+212,Skoda Fortuner,2010,111609,Petrol,Manual,First,16.19 km/l,1736 CC,128.32 bhp,5.0,18.48 Lakh,10.28
+213,Mahindra Duster,2009,188728,Diesel,Manual,Second,22.8 km/l,3496 CC,189.87 bhp,5.0,35.45 Lakh,19.5
+214,Toyota Swift,2007,153447,LPG,Manual,Third,28.34 km/kg,990 CC,52.08 bhp,5.0,10.97 Lakh,7.35
+215,Honda Duster,2005,70206,Petrol,Automatic,Third,25.96 km/l,2796 CC,165.14 bhp,5.0,30.74 Lakh,17.83
+216,Nissan Ecosport,2008,101462,Diesel,Automatic,Fourth & Above,14.61 km/l,1732 CC,,5.0,23.42 Lakh,13.67
+217,Renault Innova,2006,172679,Petrol,Automatic,First,17.55 km/l,941 CC,,5.0,17.73 Lakh,9.53
+218,Nissan Baleno,2009,88178,Diesel,Manual,First,9.82 km/l,2692 CC,210.26 bhp,5.0,29.68 Lakh,19.35
+219,Nissan Nexon,2007,160065,Diesel,Manual,Second,10.25 km/l,3015 CC,185.32 bhp,5.0,37.29 Lakh,20.45
+220,Volkswagen XUV500,2013,180458,Petrol,Automatic,Third,18.35 km/l,1365 CC,58.31 bhp,5.0,15.37 Lakh,10.13
+221,BMW Fortuner,2010,182359,Diesel,Manual,First,19.66 km/l,2082 CC,,5.0,20.3 Lakh,11.93
+222,Mahindra Fortuner,2022,91724,CNG,Manual,First,13.81 km/kg,2262 CC,142.05 bhp,7.0,26.29 Lakh,18.64
+223,Hyundai Nexon,2010,101393,Petrol,Manual,Second,22.14 km/l,1934 CC,156.06 bhp,4.0,19.11 Lakh,14.33
+224,Toyota Baleno,2016,132314,Petrol,Manual,First,23.47 km/l,1543 CC,91.09 bhp,6.0,15.81 Lakh,9.95
+225,Volvo Polo,2015,81312,CNG,Manual,First,,1472 CC,98.51 bhp,5.0,14.59 Lakh,9.43
+226,Maruti Vento,2006,80324,Diesel,Automatic,Second,24.69 km/l,1330 CC,112.51 bhp,7.0,15.8 Lakh,9.48
+227,Nissan Ecosport,2019,76196,CNG,Automatic,Second,12.52 km/kg,2113 CC,181.06 bhp,5.0,48.69 Lakh,22.48
+228,BMW Ecosport,2016,75014,Diesel,Manual,Second,19.97 km/l,1361 CC,69.12 bhp,5.0,15.77 Lakh,8.91
+229,Tata Nexon,2016,144282,Diesel,Manual,First,25.69 km/l,,98.41 bhp,5.0,27.36 Lakh,15.22
+230,Mahindra City,2013,146994,Petrol,Manual,Second,19.81 km/l,3022 CC,167.03 bhp,5.0,41.34 Lakh,19.25
+231,Audi Duster,2006,172361,Diesel,Automatic,Second,27.98 km/l,1101 CC,82.34 bhp,5.0,17.16 Lakh,8.06
+232,Mercedes Benz Vento,2007,38340,LPG,Manual,Second,,984 CC,86.15 bhp,5.0,12.01 Lakh,
+233,Nissan Innova,2016,44850,Diesel,Automatic,Second,20.94 km/l,1309 CC,57.4 bhp,8.0,16.8 Lakh,12.1
+234,Tata Innova,2020,193056,Petrol,Manual,First,20.36 km/l,,88.36 bhp,5.0,27.56 Lakh,14.73
+235,Volvo Nexon,2005,118711,Petrol,Manual,First,22.53 km/l,2169 CC,182.65 bhp,5.0,31.79 Lakh,15.68
+236,Volvo Ecosport,2007,16094,Petrol,Manual,First,26.33 km/l,3003 CC,232.45 bhp,6.0,40.73 Lakh,19.85
+237,Toyota Innova,2006,92959,Petrol,Automatic,First,23.97 km/l,1594 CC,142.84 bhp,5.0,23.21 Lakh,12.75
+238,Tata Polo,2013,169490,Petrol,Manual,Second,25.39 km/l,3279 CC,196.21 bhp,7.0,28.3 Lakh,21.51
+239,Hyundai Fortuner,2019,10741,Diesel,Manual,Third,14.35 km/l,2323 CC,141.24 bhp,5.0,42.79 Lakh,19.66
+240,Jeep Creta,2022,116585,Diesel,Manual,Second,16.52 km/l,,75.84 bhp,6.0,17.35 Lakh,10.06
+241,Nissan XUV500,2015,127564,Petrol,Automatic,Second,21.79 km/l,2994 CC,137.1 bhp,5.0,32.16 Lakh,19.44
+242,Tata Nexon,2020,73798,Diesel,Automatic,First,20.18 km/l,3328 CC,229.42 bhp,7.0,47.41 Lakh,28.64
+243,Volvo City,2021,121026,Petrol,Manual,First,29.14 km/l,1234 CC,71.84 bhp,6.0,19.71 Lakh,11.72
+244,BMW Duster,2009,115130,Petrol,Automatic,First,12.11 km/l,,103.09 bhp,5.0,24.42 Lakh,16.09
+245,Renault XUV500,2016,27164,Petrol,Manual,First,15.73 km/l,2838 CC,239.38 bhp,5.0,35.78 Lakh,22.44
+246,Audi Duster,2015,171667,Diesel,Manual,First,20.6 km/l,2506 CC,125.09 bhp,5.0,29.85 Lakh,13.65
+247,Audi Swift,2019,35257,Petrol,Manual,Second,27.1 km/l,868 CC,67.21 bhp,8.0,19.53 Lakh,11.97
+248,Audi XUV500,2007,150283,Petrol,Manual,Fourth & Above,28.45 km/l,2429 CC,131.44 bhp,5.0,27.28 Lakh,15.38
+249,Honda Creta,2005,100989,Petrol,Automatic,First,15.39 km/l,2704 CC,,5.0,42.88 Lakh,20.78
+250,Renault Ecosport,2020,141304,Diesel,Automatic,First,9.48 km/l,3033 CC,,4.0,37.45 Lakh,21.1
+251,Hyundai Polo,2006,57691,Petrol,Manual,Second,17.28 km/l,3051 CC,237.38 bhp,5.0,31.67 Lakh,19.89
+252,Mahindra Fortuner,2006,84768,Diesel,Manual,First,16.68 km/l,1353 CC,60.76 bhp,5.0,12.47 Lakh,7.04
+253,Tata Fortuner,2007,161685,Diesel,Automatic,Third,29.7 km/l,2860 CC,178.31 bhp,8.0,27.38 Lakh,19.52
+254,Jeep Polo,2012,19026,Diesel,Automatic,Second,17.48 km/l,,160.84 bhp,5.0,25.8 Lakh,18.21
+255,Jeep Vento,2019,189607,LPG,Manual,Third,14.73 km/kg,2898 CC,141.02 bhp,7.0,41.69 Lakh,21.66
+256,Honda Swift,2011,35908,Petrol,Automatic,First,16.04 km/l,1299 CC,70.51 bhp,5.0,26.38 Lakh,12.41
+257,BMW Duster,2010,188185,Petrol,Manual,Second,16.73 km/l,3216 CC,267.69 bhp,4.0,43.12 Lakh,22.08
+258,Ford Creta,2013,24610,CNG,Manual,First,26.07 km/kg,3204 CC,,5.0,34.08 Lakh,24.93
+259,Hyundai Innova,2005,182718,Diesel,Automatic,Second,9.78 km/l,2329 CC,98.39 bhp,5.0,21.5 Lakh,12.93
+260,Mahindra XUV500,2012,68185,Diesel,Manual,First,14.96 km/l,3103 CC,,8.0,24.31 Lakh,18.67
+261,Mahindra Swift,2007,77567,Diesel,Manual,First,29.26 km/l,2311 CC,106.01 bhp,7.0,21.19 Lakh,12.04
+262,Tata Nexon,2008,183646,Diesel,Manual,Second,11.37 km/l,1078 CC,52.81 bhp,5.0,15.52 Lakh,10.53
+263,Audi XUV500,2019,41182,LPG,Automatic,Second,24.34 km/kg,1882 CC,166.57 bhp,5.0,42.92 Lakh,20.62
+264,BMW Creta,2010,121136,Electric,Automatic,Third,15.84 km/l,1245 CC,84.14 bhp,5.0,15.39 Lakh,11.04
+265,Volvo City,2019,136642,Diesel,Manual,Second,20.8 km/l,2960 CC,187.68 bhp,7.0,31.92 Lakh,24.53
+266,Jeep City,2007,24288,Petrol,Manual,Second,10.19 km/l,,,7.0,21.17 Lakh,12.41
+267,Audi Swift,2018,83824,CNG,Manual,First,14.74 km/kg,1554 CC,105.44 bhp,7.0,15.64 Lakh,10.86
+268,Volvo Ecosport,2018,165949,Petrol,Manual,Second,19.02 km/l,2645 CC,193.23 bhp,5.0,40.48 Lakh,20.61
+269,Jeep Creta,2008,89425,Petrol,Manual,Second,13.1 km/l,2392 CC,135.48 bhp,5.0,32.07 Lakh,15.07
+270,Tata Creta,2016,5917,CNG,Automatic,Third,19.92 km/kg,2312 CC,136.65 bhp,5.0,26.22 Lakh,19.6
+271,Skoda Polo,2021,80602,Petrol,Manual,Third,12.83 km/l,2230 CC,155.48 bhp,5.0,33.24 Lakh,20.07
+272,Ford Ecosport,2011,69575,Petrol,Manual,First,22.3 km/l,3214 CC,139.77 bhp,5.0,39.46 Lakh,17.96
+273,Ford Duster,2013,77518,Petrol,Manual,Third,27.9 km/l,1883 CC,99.41 bhp,4.0,24.37 Lakh,12.44
+274,Nissan Duster,2007,44104,CNG,Manual,First,9.88 km/kg,3176 CC,158.29 bhp,5.0,32.89 Lakh,15.24
+275,Hyundai Innova,2017,154134,Diesel,Automatic,First,,2390 CC,97.5 bhp,7.0,28.58 Lakh,19.74
+276,Mahindra Fortuner,2019,21999,Diesel,Manual,Second,26.58 km/l,2708 CC,181.02 bhp,7.0,30.31 Lakh,20.22
+277,Mahindra City,2022,197917,Petrol,Manual,First,21.89 km/l,3031 CC,206.27 bhp,5.0,32.15 Lakh,22.34
+278,Jeep Nexon,2005,146013,Diesel,Manual,Second,9.73 km/l,1822 CC,107.86 bhp,5.0,22.17 Lakh,14.1
+279,Renault Duster,2010,66169,Diesel,Manual,First,18.7 km/l,3158 CC,,5.0,41.44 Lakh,21.23
+280,Audi Ecosport,2006,159542,Petrol,Manual,First,12.61 km/l,2361 CC,171.42 bhp,6.0,21.12 Lakh,14.58
+281,Hyundai Creta,2018,134744,Petrol,Manual,Second,,976 CC,45.61 bhp,7.0,9.9 Lakh,5.59
+282,Renault Nexon,2010,115684,Petrol,Manual,Second,28.69 km/l,1646 CC,,7.0,15.56 Lakh,10.09
+283,Audi Baleno,2018,64821,Electric,Manual,Third,24.75 km/l,2048 CC,160.57 bhp,6.0,40.39 Lakh,19.74
+284,Maruti Duster,2008,180507,Diesel,Manual,Second,23.32 km/l,2400 CC,115.72 bhp,5.0,17.56 Lakh,13.45
+285,Jeep Creta,2012,140601,LPG,Manual,Second,13.26 km/kg,,186.7 bhp,5.0,23.89 Lakh,15.92
+286,Hyundai Duster,2007,17192,Petrol,Automatic,First,10.61 km/l,2775 CC,216.56 bhp,5.0,41.93 Lakh,22.73
+287,Volvo City,2018,79102,Diesel,Manual,First,27.16 km/l,2856 CC,,5.0,24.4 Lakh,17.59
+288,Audi Baleno,2021,119894,Diesel,Manual,First,,1035 CC,42.37 bhp,7.0,14.36 Lakh,8.35
+289,Mahindra XUV500,2012,91795,Diesel,Manual,Second,16.54 km/l,1509 CC,,5.0,19.9 Lakh,11.76
+290,Maruti Duster,2018,170159,Electric,Manual,Second,14.11 km/l,1593 CC,79.12 bhp,5.0,28.71 Lakh,13.89
+291,Mahindra Ecosport,2010,71677,Petrol,Automatic,First,,2734 CC,221.75 bhp,5.0,43.61 Lakh,23.41
+292,Nissan Duster,2020,140699,Petrol,Manual,Second,13.51 km/l,2469 CC,168.12 bhp,8.0,32.6 Lakh,17.38
+293,Volkswagen Fortuner,2018,192613,Diesel,Automatic,Second,14.85 km/l,,43.96 bhp,5.0,23.57 Lakh,10.93
+294,Renault Nexon,2007,139327,Diesel,Manual,First,26.7 km/l,3397 CC,157.96 bhp,5.0,39.64 Lakh,18.15
+295,Mercedes Benz Nexon,2014,193505,Diesel,Manual,First,21.27 km/l,2026 CC,131.35 bhp,5.0,26.45 Lakh,14.01
+296,Nissan City,2013,141285,Petrol,Automatic,Third,11.21 km/l,884 CC,53.37 bhp,5.0,15.88 Lakh,8.97
+297,Audi Ecosport,2017,107412,Diesel,Manual,Second,23.98 km/l,2655 CC,,5.0,36.06 Lakh,19.52
+298,Jeep Baleno,2011,24404,Petrol,Manual,Third,12.56 km/l,3313 CC,282.3 bhp,6.0,39.72 Lakh,24.16
+299,Honda Polo,2018,121545,Petrol,Manual,First,17.53 km/l,1922 CC,154.26 bhp,5.0,37.45 Lakh,17.11
+300,Renault Ecosport,2013,161452,Diesel,Automatic,Fourth & Above,22.23 km/l,2013 CC,,7.0,29.46 Lakh,15.23
+301,Jeep Nexon,2019,155245,Diesel,Manual,First,13.98 km/l,811 CC,68.08 bhp,5.0,15.87 Lakh,10.16
+302,Tata Fortuner,2018,189099,Petrol,Automatic,First,16.45 km/l,1812 CC,147.99 bhp,5.0,23.47 Lakh,17.36
+303,Land Rover XUV500,2010,28989,Petrol,Manual,Fourth & Above,24.15 km/l,2548 CC,220.29 bhp,7.0,27.5 Lakh,20.52
+304,Nissan City,2008,113106,Petrol,Automatic,First,28.63 km/l,2676 CC,168.41 bhp,5.0,31.35 Lakh,21.12
+305,Skoda Polo,2012,29519,Petrol,Manual,Second,19.64 km/l,3419 CC,268.15 bhp,5.0,37.82 Lakh,25.05
+306,Volkswagen Fortuner,2021,27439,Diesel,Automatic,First,,2117 CC,147.31 bhp,7.0,35.31 Lakh,21.1
+307,Skoda Baleno,2013,123570,CNG,Manual,Second,15.45 km/kg,2183 CC,,5.0,22.62 Lakh,15.15
+308,Volvo Baleno,2005,19995,Petrol,Automatic,Third,16.77 km/l,2478 CC,222.33 bhp,6.0,36.61 Lakh,19.6
+309,Jeep Fortuner,2018,28559,Diesel,Manual,First,15.46 km/l,979 CC,41.04 bhp,5.0,13.46 Lakh,9.03
+310,Hyundai Swift,2015,94049,CNG,Manual,Second,17.6 km/kg,1596 CC,76.79 bhp,5.0,11.05 Lakh,7.52
+311,Mercedes Benz City,2007,141093,Diesel,Manual,First,21.92 km/l,2267 CC,191.85 bhp,5.0,21.19 Lakh,12.29
+312,Toyota Ecosport,2013,103000,Petrol,Manual,Second,10.66 km/l,2824 CC,121.51 bhp,7.0,33.07 Lakh,15.75
+313,Skoda Creta,2018,157191,LPG,Manual,First,14.0 km/kg,3288 CC,277.31 bhp,5.0,47.99 Lakh,27.88
+314,Hyundai XUV500,2013,187611,Petrol,Automatic,First,19.17 km/l,1686 CC,127.73 bhp,6.0,25.96 Lakh,15.52
+315,Toyota Creta,2008,44350,Petrol,Automatic,First,14.94 km/l,3268 CC,136.71 bhp,7.0,37.24 Lakh,20.46
+316,Volkswagen Ecosport,2008,182295,Petrol,Manual,First,,1989 CC,122.26 bhp,5.0,16.05 Lakh,10.48
+317,Jeep Ecosport,2012,30517,Diesel,Automatic,Third,17.49 km/l,2475 CC,192.37 bhp,5.0,36.03 Lakh,22.27
+318,Jeep City,2006,158322,Petrol,Manual,First,27.14 km/l,2319 CC,160.37 bhp,5.0,25.4 Lakh,17.02
+319,Volkswagen Ecosport,2013,94132,Petrol,Manual,First,27.72 km/l,,287.72 bhp,5.0,45.35 Lakh,24.99
+320,Renault Nexon,2018,190271,Petrol,Automatic,First,26.39 km/l,3232 CC,269.49 bhp,5.0,57.89 Lakh,30.03
+321,Volvo Swift,2013,64546,Diesel,Automatic,First,9.03 km/l,3161 CC,179.01 bhp,5.0,43.22 Lakh,
+322,Nissan Polo,2020,110686,CNG,Automatic,Second,28.85 km/kg,1570 CC,69.44 bhp,8.0,23.15 Lakh,15.14
+323,Mahindra Ecosport,2021,93151,Petrol,Manual,Fourth & Above,10.83 km/l,2078 CC,181.23 bhp,7.0,43.72 Lakh,21.84
+324,Honda Creta,2020,8327,CNG,Automatic,First,8.76 km/kg,1758 CC,115.79 bhp,7.0,27.32 Lakh,17.85
+325,Jeep Ecosport,2016,125318,CNG,Manual,Third,17.12 km/kg,1716 CC,75.02 bhp,7.0,18.16 Lakh,12.65
+326,Audi Baleno,2007,165840,Diesel,Manual,Second,12.28 km/l,2870 CC,231.98 bhp,5.0,29.41 Lakh,18.21
+327,Audi Swift,2015,178860,Petrol,Manual,First,12.05 km/l,,215.32 bhp,6.0,40.27 Lakh,21.91
+328,Nissan Nexon,2018,120945,Diesel,Automatic,Second,14.33 km/l,1138 CC,81.9 bhp,7.0,22.3 Lakh,15.62
+329,Hyundai Nexon,2022,51830,LPG,Automatic,Second,13.46 km/kg,2316 CC,144.46 bhp,5.0,37.08 Lakh,19.69
+330,Nissan Duster,2009,57446,Diesel,Automatic,Second,23.07 km/l,3213 CC,234.9 bhp,8.0,49.63 Lakh,23.9
+331,Renault Nexon,2020,151232,Petrol,Manual,Third,12.11 km/l,2195 CC,165.36 bhp,5.0,30.78 Lakh,19.68
+332,Jeep Duster,2009,192655,Diesel,Manual,First,,1714 CC,145.09 bhp,5.0,23.14 Lakh,13.57
+333,Volkswagen Fortuner,2007,170070,Diesel,Manual,Third,29.7 km/l,2653 CC,232.92 bhp,6.0,26.3 Lakh,17.47
+334,Audi XUV500,2016,163302,Diesel,Manual,Second,17.51 km/l,1274 CC,83.72 bhp,8.0,17.65 Lakh,10.86
+335,Renault Innova,2005,145148,Petrol,Manual,First,22.12 km/l,2246 CC,179.51 bhp,5.0,19.15 Lakh,14.51
+336,Volkswagen Nexon,2013,74341,Petrol,Automatic,Second,29.33 km/l,2179 CC,192.24 bhp,6.0,40.79 Lakh,18.9
+337,Skoda Polo,2013,36085,Diesel,Manual,First,11.03 km/l,2283 CC,108.58 bhp,5.0,26.81 Lakh,16.01
+338,Volkswagen Baleno,2008,60571,CNG,Manual,Fourth & Above,17.21 km/kg,2874 CC,117.59 bhp,5.0,29.57 Lakh,14.71
+339,Toyota Vento,2007,150787,Petrol,Manual,Second,26.7 km/l,1600 CC,133.52 bhp,7.0,18.35 Lakh,12.85
+340,Toyota Fortuner,2021,133308,LPG,Manual,First,28.51 km/kg,2046 CC,,5.0,27.56 Lakh,13.57
+341,Renault Nexon,2006,10750,Petrol,Manual,First,21.23 km/l,1663 CC,70.05 bhp,6.0,18.6 Lakh,8.97
+342,Tata XUV500,2005,118931,Diesel,Automatic,Second,11.16 km/l,1971 CC,94.62 bhp,5.0,27.29 Lakh,14.04
+343,BMW Duster,2012,83768,Diesel,Manual,First,,1538 CC,91.06 bhp,5.0,21.55 Lakh,10.2
+344,Skoda Creta,2017,40903,Diesel,Automatic,First,11.84 km/l,2174 CC,110.79 bhp,5.0,24.25 Lakh,16.72
+345,Tata Vento,2019,168165,LPG,Manual,First,,3262 CC,180.27 bhp,5.0,35.16 Lakh,20.34
+346,Tata XUV500,2012,96036,Petrol,Manual,First,16.26 km/l,1781 CC,158.09 bhp,5.0,24.81 Lakh,13.35
+347,Ford XUV500,2016,92954,CNG,Manual,First,17.84 km/kg,3276 CC,246.42 bhp,8.0,44.21 Lakh,24.07
+348,Toyota Nexon,2016,170386,Petrol,Automatic,First,25.38 km/l,2888 CC,218.36 bhp,5.0,48.18 Lakh,23.22
+349,Renault Fortuner,2018,184297,Diesel,Automatic,First,25.65 km/l,1811 CC,81.01 bhp,6.0,20.96 Lakh,14.03
+350,Volvo Vento,2019,88014,Diesel,Manual,Second,23.83 km/l,2926 CC,224.15 bhp,5.0,34.59 Lakh,23.72
+351,Mercedes Benz City,2019,171251,Diesel,Manual,Second,8.49 km/l,1516 CC,116.68 bhp,5.0,21.85 Lakh,14.3
+352,Ford Innova,2013,122305,Petrol,Manual,First,20.43 km/l,2607 CC,190.28 bhp,5.0,43.46 Lakh,20.67
+353,Mahindra City,2012,161410,CNG,Manual,First,24.44 km/kg,3391 CC,174.37 bhp,5.0,41.11 Lakh,19.15
+354,Audi Baleno,2010,37101,Petrol,Automatic,Second,17.78 km/l,2273 CC,139.0 bhp,5.0,31.0 Lakh,17.1
+355,Honda Vento,2008,7775,Petrol,Manual,First,28.79 km/l,3321 CC,273.36 bhp,5.0,40.63 Lakh,23.2
+356,Hyundai City,2011,116497,Diesel,Manual,First,26.12 km/l,1965 CC,144.45 bhp,5.0,24.87 Lakh,13.48
+357,Land Rover Nexon,2008,50619,Diesel,Manual,First,22.04 km/l,3141 CC,240.72 bhp,5.0,39.28 Lakh,21.18
+358,Maruti Swift,2016,181910,Diesel,Manual,Third,9.37 km/l,1409 CC,97.74 bhp,5.0,16.6 Lakh,11.42
+359,Renault Duster,2017,155611,Petrol,Manual,Second,22.35 km/l,2983 CC,186.38 bhp,5.0,41.31 Lakh,21.54
+360,Honda Swift,2007,62124,Petrol,Manual,Second,28.05 km/l,3331 CC,259.66 bhp,5.0,38.21 Lakh,22.38
+361,Skoda Ecosport,2016,70149,Diesel,Automatic,Second,16.35 km/l,2612 CC,113.35 bhp,7.0,36.09 Lakh,20.44
+362,Jeep City,2006,31616,Diesel,Automatic,Second,26.44 km/l,2135 CC,157.26 bhp,5.0,18.33 Lakh,13.81
+363,Mahindra Baleno,2006,190639,Petrol,Manual,First,14.89 km/l,1354 CC,121.67 bhp,6.0,22.53 Lakh,11.33
+364,Volvo Ecosport,2013,173171,Diesel,Automatic,Second,20.54 km/l,2455 CC,193.97 bhp,5.0,42.49 Lakh,20.71
+365,Ford Creta,2005,66799,Diesel,Manual,First,22.27 km/l,2555 CC,139.32 bhp,7.0,25.35 Lakh,13.65
+366,Honda Polo,2012,95221,Diesel,Manual,Second,22.92 km/l,845 CC,45.54 bhp,5.0,12.24 Lakh,6.2
+367,Volvo Creta,2010,119879,Diesel,Manual,Second,27.42 km/l,2059 CC,151.05 bhp,7.0,27.6 Lakh,15.59
+368,Volkswagen Vento,2010,30479,Diesel,Manual,Second,,1871 CC,158.65 bhp,5.0,24.19 Lakh,13.03
+369,Jeep XUV500,2022,182244,Diesel,Manual,First,13.77 km/l,3045 CC,209.79 bhp,8.0,38.13 Lakh,23.04
+370,Tata Duster,2021,104165,Diesel,Manual,First,23.49 km/l,,194.53 bhp,7.0,47.04 Lakh,23.37
+371,BMW City,2016,60863,Petrol,Manual,Second,,1342 CC,64.44 bhp,7.0,12.57 Lakh,7.3
+372,Maruti Baleno,2010,178115,Diesel,Automatic,Second,18.21 km/l,2251 CC,170.56 bhp,5.0,35.43 Lakh,18.53
+373,Audi Baleno,2012,87569,Diesel,Manual,Third,,2918 CC,219.19 bhp,5.0,37.04 Lakh,19.92
+374,Volkswagen Fortuner,2014,151480,Diesel,Manual,First,11.1 km/l,3367 CC,297.47 bhp,5.0,49.19 Lakh,25.46
+375,Land Rover Polo,2005,194052,Petrol,Manual,Second,,2792 CC,153.59 bhp,5.0,25.89 Lakh,12.9
+376,Renault Innova,2017,21351,CNG,Manual,Second,24.44 km/kg,1712 CC,133.23 bhp,7.0,27.94 Lakh,15.86
+377,Jeep Innova,2021,140203,Diesel,Manual,Third,10.54 km/l,1868 CC,115.26 bhp,4.0,31.92 Lakh,15.71
+378,Audi Innova,2007,49825,Petrol,Automatic,Second,13.01 km/l,3140 CC,213.28 bhp,5.0,37.54 Lakh,21.48
+379,Nissan City,2012,16349,Petrol,Manual,Second,10.18 km/l,1611 CC,130.21 bhp,5.0,27.01 Lakh,12.5
+380,Ford Innova,2018,197003,CNG,Manual,Second,17.54 km/kg,2288 CC,116.92 bhp,5.0,28.22 Lakh,14.27
+381,Hyundai Nexon,2007,49254,Petrol,Manual,Second,10.77 km/l,2708 CC,154.74 bhp,5.0,21.75 Lakh,14.96
+382,Audi Swift,2020,43225,Electric,Manual,Fourth & Above,17.62 km/l,2373 CC,186.67 bhp,7.0,40.83 Lakh,19.95
+383,Mahindra Baleno,2017,17453,Diesel,Manual,First,24.11 km/l,1666 CC,114.16 bhp,5.0,24.61 Lakh,13.7
+384,Renault Polo,2021,154886,Diesel,Manual,First,23.03 km/l,3227 CC,,4.0,47.15 Lakh,21.57
+385,Tata Swift,2017,154335,Petrol,Manual,Third,14.17 km/l,2566 CC,157.83 bhp,5.0,30.72 Lakh,15.78
+386,Audi XUV500,2010,82694,Petrol,Manual,Second,22.82 km/l,3109 CC,215.55 bhp,5.0,29.58 Lakh,21.5
+387,Hyundai Polo,2021,20735,LPG,Manual,Second,28.41 km/kg,1379 CC,117.87 bhp,5.0,19.1 Lakh,11.54
+388,Hyundai Swift,2018,151902,Petrol,Automatic,First,,3204 CC,158.36 bhp,6.0,42.16 Lakh,23.88
+389,Maruti Polo,2021,52893,Diesel,Manual,First,15.24 km/l,2242 CC,180.03 bhp,6.0,40.1 Lakh,19.51
+390,BMW XUV500,2012,180745,Petrol,Automatic,Second,20.57 km/l,1497 CC,69.66 bhp,6.0,26.43 Lakh,13.51
+391,Skoda Ecosport,2015,132006,Petrol,Automatic,Second,13.4 km/l,2776 CC,144.66 bhp,6.0,31.59 Lakh,19.35
+392,Tata Nexon,2005,50066,Petrol,Manual,First,22.33 km/l,3290 CC,,4.0,35.72 Lakh,18.92
+393,Honda City,2011,139445,Diesel,Manual,First,26.31 km/l,1525 CC,127.91 bhp,8.0,18.77 Lakh,10.32
+394,Volvo City,2021,146407,Electric,Manual,Third,18.11 km/l,1085 CC,54.2 bhp,7.0,14.45 Lakh,10.22
+395,Renault Baleno,2014,159813,Petrol,Automatic,First,22.95 km/l,2691 CC,213.53 bhp,7.0,30.51 Lakh,20.19
+396,Skoda Innova,2015,15692,Petrol,Manual,Third,22.34 km/l,1369 CC,86.37 bhp,4.0,19.36 Lakh,12.05
+397,Volkswagen Nexon,2013,183367,Petrol,Automatic,First,8.85 km/l,2764 CC,248.63 bhp,7.0,40.6 Lakh,27.51
+398,Skoda Creta,2013,50541,Diesel,Automatic,Second,12.04 km/l,2313 CC,189.56 bhp,7.0,28.09 Lakh,19.57
+399,Volvo Innova,2009,170129,Petrol,Automatic,Third,27.66 km/l,1297 CC,99.85 bhp,7.0,16.32 Lakh,12.07
+400,Ford Baleno,2021,71983,CNG,Manual,Second,28.66 km/kg,,226.97 bhp,5.0,50.62 Lakh,24.27
+401,Nissan Vento,2013,155655,Diesel,Manual,First,25.17 km/l,1504 CC,107.84 bhp,6.0,14.48 Lakh,9.28
+402,Audi Nexon,2021,158837,Diesel,Automatic,Second,28.27 km/l,2156 CC,177.19 bhp,8.0,32.47 Lakh,20.8
+403,Mercedes Benz Swift,2011,195359,Petrol,Manual,First,14.74 km/l,1361 CC,72.21 bhp,6.0,11.26 Lakh,7.58
+404,Renault Polo,2013,159978,Electric,Manual,First,13.45 km/l,2798 CC,125.59 bhp,5.0,34.52 Lakh,19.98
+405,Volvo Creta,2011,125747,Petrol,Automatic,Fourth & Above,16.45 km/l,831 CC,58.83 bhp,7.0,18.69 Lakh,10.6
+406,Nissan Nexon,2017,90103,Petrol,Manual,Second,9.22 km/l,842 CC,51.98 bhp,5.0,11.45 Lakh,7.7
+407,Renault XUV500,2015,182597,Diesel,Automatic,Second,25.82 km/l,2716 CC,166.55 bhp,5.0,41.46 Lakh,22.44
+408,Renault Vento,2018,174302,Diesel,Automatic,First,29.65 km/l,2174 CC,144.22 bhp,5.0,38.53 Lakh,19.75
+409,BMW XUV500,2015,155592,Petrol,Manual,First,26.13 km/l,,153.59 bhp,7.0,30.77 Lakh,18.8
+410,Jeep City,2017,188006,Petrol,Automatic,First,20.21 km/l,1358 CC,96.83 bhp,5.0,23.27 Lakh,12.74
+411,Hyundai City,2018,30566,Diesel,Manual,Second,14.5 km/l,3117 CC,129.44 bhp,5.0,36.93 Lakh,21.08
+412,Ford Innova,2017,78193,Petrol,Manual,Second,12.35 km/l,2236 CC,197.87 bhp,6.0,27.08 Lakh,18.35
+413,Tata Swift,2005,166206,Diesel,Manual,Second,,1742 CC,150.22 bhp,7.0,21.45 Lakh,10.96
+414,Volvo Creta,2012,146417,Diesel,Manual,Third,22.67 km/l,2398 CC,208.06 bhp,5.0,40.18 Lakh,19.88
+415,Ford Duster,2016,126015,Petrol,Manual,First,17.84 km/l,2170 CC,126.4 bhp,7.0,30.05 Lakh,15.95
+416,Honda Vento,2016,177257,Diesel,Manual,First,28.55 km/l,2728 CC,181.67 bhp,7.0,31.67 Lakh,
+417,BMW Vento,2012,135956,Petrol,Manual,First,26.79 km/l,2436 CC,213.65 bhp,5.0,44.07 Lakh,20.65
+418,Volkswagen Nexon,2012,75744,Diesel,Manual,First,,2884 CC,245.48 bhp,5.0,35.19 Lakh,20.58
+419,Volvo Innova,2017,38455,Diesel,Automatic,First,,891 CC,70.85 bhp,4.0,22.13 Lakh,14.38
+420,Skoda City,2016,164090,Petrol,Automatic,Fourth & Above,,2643 CC,159.55 bhp,5.0,33.78 Lakh,20.26
+421,Maruti Innova,2020,59219,Diesel,Manual,First,13.08 km/l,984 CC,67.13 bhp,5.0,19.19 Lakh,9.98
+422,Mahindra Polo,2005,50991,Electric,Manual,Third,25.4 km/l,1527 CC,121.62 bhp,7.0,26.28 Lakh,12.75
+423,Skoda Nexon,2017,78616,Petrol,Manual,First,21.01 km/l,1851 CC,99.31 bhp,7.0,20.02 Lakh,12.35
+424,Volkswagen Nexon,2011,92438,LPG,Manual,Fourth & Above,13.06 km/kg,2371 CC,169.11 bhp,5.0,27.47 Lakh,18.2
+425,Honda Creta,2009,121841,Petrol,Automatic,Second,18.53 km/l,3219 CC,262.02 bhp,5.0,47.42 Lakh,25.44
+426,Volvo Swift,2012,145558,Petrol,Automatic,Third,16.93 km/l,1631 CC,122.93 bhp,5.0,29.13 Lakh,13.68
+427,Honda Baleno,2018,174934,Petrol,Manual,First,27.21 km/l,1144 CC,,5.0,14.24 Lakh,9.72
+428,Volvo Ecosport,2017,63870,Petrol,Manual,Second,8.71 km/l,2242 CC,155.21 bhp,5.0,36.89 Lakh,18.24
+429,Honda Baleno,2019,91694,Petrol,Manual,Third,27.71 km/l,2019 CC,180.57 bhp,7.0,34.77 Lakh,20.11
+430,Mercedes Benz Fortuner,2021,48856,Petrol,Manual,First,22.35 km/l,2925 CC,205.04 bhp,7.0,47.4 Lakh,23.47
+431,Tata Fortuner,2019,106407,LPG,Manual,First,24.23 km/kg,966 CC,,5.0,13.74 Lakh,7.83
+432,Mercedes Benz Nexon,2022,36379,Diesel,Automatic,First,8.06 km/l,1063 CC,81.14 bhp,7.0,24.76 Lakh,15.1
+433,Volkswagen Innova,2022,69729,Diesel,Automatic,Third,21.82 km/l,,172.3 bhp,5.0,42.76 Lakh,22.19
+434,Hyundai Polo,2006,164450,Petrol,Manual,Second,20.95 km/l,2031 CC,153.99 bhp,6.0,24.78 Lakh,11.74
+435,Tata Creta,2008,59353,Petrol,Manual,Second,19.82 km/l,2086 CC,130.83 bhp,5.0,21.47 Lakh,13.52
+436,Mahindra Duster,2005,186068,Petrol,Automatic,First,25.29 km/l,2329 CC,148.38 bhp,5.0,30.71 Lakh,17.91
+437,Nissan Fortuner,2008,19031,Diesel,Manual,First,20.23 km/l,2608 CC,165.33 bhp,7.0,24.56 Lakh,16.3
+438,Volkswagen Creta,2022,70982,LPG,Manual,Third,26.86 km/kg,3359 CC,139.95 bhp,5.0,33.49 Lakh,22.86
+439,Nissan Nexon,2009,41683,Petrol,Manual,First,13.12 km/l,,139.35 bhp,6.0,32.38 Lakh,16.19
+440,Volkswagen Swift,2019,119091,Petrol,Automatic,Second,,2549 CC,121.66 bhp,5.0,30.26 Lakh,20.44
+441,Skoda XUV500,2012,122797,Diesel,Manual,Third,11.94 km/l,2709 CC,228.43 bhp,4.0,41.27 Lakh,20.49
+442,Mahindra Baleno,2021,153690,Petrol,Automatic,First,25.89 km/l,3423 CC,183.98 bhp,5.0,46.04 Lakh,27.3
+443,BMW Polo,2005,11587,Petrol,Automatic,Second,28.69 km/l,2135 CC,100.18 bhp,5.0,32.03 Lakh,14.59
+444,Jeep City,2016,67790,Diesel,Automatic,First,15.39 km/l,1997 CC,91.84 bhp,6.0,24.93 Lakh,16.87
+445,Land Rover Creta,2019,36480,Diesel,Automatic,Second,19.66 km/l,3278 CC,245.85 bhp,5.0,38.27 Lakh,27.66
+446,Ford Swift,2013,156599,Petrol,Manual,First,,1567 CC,63.16 bhp,6.0,15.1 Lakh,11.04
+447,Jeep Duster,2011,28569,Petrol,Manual,Second,9.75 km/l,3310 CC,210.4 bhp,6.0,45.41 Lakh,22.13
+448,Mahindra Ecosport,2006,16151,Electric,Automatic,First,18.87 km/l,900 CC,41.35 bhp,6.0,9.16 Lakh,
+449,Volvo Baleno,2013,195246,Petrol,Automatic,First,15.93 km/l,2532 CC,208.85 bhp,5.0,28.23 Lakh,21.67
+450,Jeep City,2014,49739,Petrol,Manual,Second,27.19 km/l,2719 CC,239.06 bhp,7.0,44.48 Lakh,21.31
+451,Volvo Baleno,2006,37954,Petrol,Manual,First,27.29 km/l,3091 CC,271.82 bhp,5.0,40.7 Lakh,19.48
+452,Maruti Nexon,2015,114373,Petrol,Automatic,Second,23.42 km/l,2171 CC,134.82 bhp,5.0,39.62 Lakh,19.56
+453,Ford Ecosport,2017,171375,Petrol,Automatic,First,22.43 km/l,904 CC,65.29 bhp,5.0,24.42 Lakh,16.03
+454,BMW Baleno,2014,39700,Diesel,Manual,Second,24.14 km/l,1493 CC,104.49 bhp,5.0,22.11 Lakh,13.52
+455,Skoda Duster,2018,128728,Petrol,Manual,First,16.05 km/l,2490 CC,143.18 bhp,4.0,35.61 Lakh,18.07
+456,Skoda Swift,2022,71788,Petrol,Manual,Second,16.9 km/l,2110 CC,131.25 bhp,5.0,28.75 Lakh,16.52
+457,Skoda Fortuner,2013,76045,Diesel,Manual,First,20.18 km/l,1870 CC,80.81 bhp,5.0,14.33 Lakh,9.96
+458,Mahindra Ecosport,2011,173914,Diesel,Manual,First,28.64 km/l,1866 CC,148.88 bhp,5.0,21.82 Lakh,14.37
+459,Skoda Nexon,2007,149972,CNG,Manual,First,23.93 km/kg,1617 CC,84.15 bhp,7.0,22.65 Lakh,10.41
+460,Honda City,2010,132992,CNG,Manual,Second,20.12 km/kg,3068 CC,193.36 bhp,5.0,26.79 Lakh,18.66
+461,Mahindra Innova,2006,85059,Petrol,Manual,First,24.95 km/l,2336 CC,149.58 bhp,5.0,35.03 Lakh,17.93
+462,Nissan Vento,2010,6881,Diesel,Automatic,Third,16.16 km/l,2991 CC,203.49 bhp,5.0,35.24 Lakh,20.37
+463,Volkswagen Creta,2007,169109,Diesel,Automatic,Third,24.07 km/l,1689 CC,136.63 bhp,7.0,28.9 Lakh,14.64
+464,Jeep Baleno,2020,137702,Electric,Manual,First,17.03 km/l,2677 CC,199.69 bhp,5.0,41.54 Lakh,21.92
+465,Land Rover Fortuner,2012,25789,Diesel,Manual,Second,,2673 CC,195.54 bhp,5.0,32.57 Lakh,19.21
+466,Hyundai Ecosport,2006,131083,Electric,Automatic,First,21.41 km/l,1589 CC,105.41 bhp,5.0,18.26 Lakh,11.28
+467,Ford Baleno,2021,93059,Diesel,Manual,First,23.11 km/l,1352 CC,,6.0,22.38 Lakh,11.31
+468,Mahindra XUV500,2013,51151,Petrol,Automatic,Second,18.1 km/l,1643 CC,98.74 bhp,5.0,21.3 Lakh,13.39
+469,BMW Creta,2016,184992,Diesel,Automatic,Second,20.44 km/l,1458 CC,128.11 bhp,7.0,35.78 Lakh,17.81
+470,Hyundai Innova,2007,114388,Electric,Manual,Second,23.27 km/l,1818 CC,163.22 bhp,4.0,30.49 Lakh,15.95
+471,Jeep Duster,2015,8262,CNG,Automatic,First,24.89 km/kg,,210.67 bhp,5.0,41.88 Lakh,23.01
+472,Mahindra Vento,2005,71981,Petrol,Manual,First,27.7 km/l,1990 CC,102.24 bhp,5.0,12.91 Lakh,7.91
+473,Land Rover Swift,2017,125951,Diesel,Manual,First,15.8 km/l,1550 CC,,5.0,17.1 Lakh,11.52
+474,Nissan Baleno,2019,128099,Petrol,Manual,Second,28.93 km/l,3096 CC,188.05 bhp,5.0,43.85 Lakh,22.61
+475,Skoda Innova,2009,86972,Petrol,Manual,Second,,1574 CC,130.37 bhp,5.0,16.45 Lakh,11.9
+476,Volkswagen Innova,2021,80485,Petrol,Automatic,Second,25.33 km/l,2180 CC,165.88 bhp,5.0,48.32 Lakh,22.23
+477,Renault Duster,2010,59722,Petrol,Manual,First,23.39 km/l,1491 CC,125.53 bhp,6.0,29.7 Lakh,13.62
+478,Jeep Polo,2015,94499,Diesel,Manual,First,12.52 km/l,1518 CC,107.46 bhp,5.0,19.1 Lakh,13.48
+479,Tata Duster,2022,186890,Petrol,Manual,First,9.57 km/l,1033 CC,48.05 bhp,6.0,14.91 Lakh,10.7
+480,Volkswagen Baleno,2008,166004,Diesel,Automatic,First,23.98 km/l,,131.32 bhp,5.0,31.77 Lakh,19.01
+481,Ford Polo,2007,11901,Petrol,Manual,First,19.24 km/l,2204 CC,93.45 bhp,5.0,25.05 Lakh,11.56
+482,Nissan Polo,2017,122473,Petrol,Manual,Third,23.45 km/l,,123.38 bhp,5.0,21.7 Lakh,13.07
+483,Volvo Fortuner,2013,13597,Petrol,Automatic,Third,18.49 km/l,,113.1 bhp,4.0,30.17 Lakh,18.54
+484,Volkswagen Fortuner,2010,134631,Petrol,Manual,Second,14.87 km/l,2201 CC,168.86 bhp,5.0,30.93 Lakh,16.0
+485,Audi City,2016,68909,Petrol,Automatic,First,14.27 km/l,3369 CC,250.36 bhp,5.0,38.44 Lakh,26.31
+486,Hyundai Ecosport,2006,77391,Petrol,Manual,First,24.07 km/l,2864 CC,160.11 bhp,7.0,23.61 Lakh,14.51
+487,Ford Ecosport,2007,144335,Diesel,Automatic,Third,14.09 km/l,3092 CC,151.01 bhp,6.0,27.88 Lakh,17.85
+488,Volkswagen Nexon,2007,68293,Petrol,Automatic,First,23.72 km/l,1516 CC,68.4 bhp,5.0,15.69 Lakh,8.52
+489,Skoda Swift,2016,161877,Petrol,Manual,Third,16.45 km/l,2362 CC,181.56 bhp,7.0,28.6 Lakh,19.77
+490,Nissan Ecosport,2019,16874,Petrol,Manual,First,24.96 km/l,2511 CC,156.99 bhp,6.0,33.4 Lakh,18.62
+491,Renault Fortuner,2013,91402,CNG,Automatic,First,11.14 km/kg,2025 CC,113.76 bhp,5.0,35.49 Lakh,17.13
+492,Renault City,2012,19079,CNG,Manual,Third,12.51 km/kg,,171.55 bhp,7.0,31.62 Lakh,17.94
+493,BMW City,2015,185922,Diesel,Automatic,First,23.09 km/l,2965 CC,206.6 bhp,5.0,48.63 Lakh,25.39
+494,Audi Polo,2020,77779,Petrol,Manual,Second,20.33 km/l,808 CC,,5.0,13.46 Lakh,9.84
+495,Hyundai Nexon,2008,100408,Petrol,Manual,Second,12.49 km/l,1397 CC,107.81 bhp,5.0,17.4 Lakh,10.21
+496,Toyota Duster,2005,145090,LPG,Manual,First,27.86 km/kg,822 CC,66.4 bhp,5.0,6.65 Lakh,4.8
+497,Honda Swift,2011,125606,Petrol,Automatic,First,14.07 km/l,2790 CC,207.31 bhp,5.0,40.75 Lakh,22.15
+498,BMW Baleno,2006,185572,Petrol,Manual,Second,17.26 km/l,3087 CC,,5.0,29.99 Lakh,19.31
+499,Tata Polo,2009,125062,Petrol,Automatic,Second,12.45 km/l,2408 CC,141.99 bhp,7.0,24.75 Lakh,15.88
+500,Hyundai Duster,2011,17100,Petrol,Automatic,First,16.54 km/l,2874 CC,225.85 bhp,7.0,32.08 Lakh,23.43
+501,Ford Ecosport,2008,62021,Petrol,Manual,Third,18.82 km/l,1904 CC,125.46 bhp,7.0,17.48 Lakh,11.07
+502,Ford Nexon,2009,155872,Diesel,Manual,First,14.5 km/l,3046 CC,229.12 bhp,7.0,40.12 Lakh,22.85
+503,Audi Polo,2005,133126,Petrol,Automatic,First,24.92 km/l,891 CC,75.31 bhp,7.0,17.0 Lakh,9.31
+504,Maruti Creta,2005,199472,Diesel,Manual,First,16.67 km/l,1650 CC,,5.0,19.76 Lakh,14.53
+505,Nissan Ecosport,2019,97446,Petrol,Automatic,First,24.05 km/l,2782 CC,,5.0,39.05 Lakh,20.7
+506,Volkswagen Duster,2014,34437,Petrol,Manual,First,12.56 km/l,1907 CC,94.2 bhp,5.0,19.94 Lakh,11.46
+507,Skoda Swift,2022,182747,CNG,Manual,Fourth & Above,16.29 km/kg,1099 CC,58.32 bhp,7.0,19.08 Lakh,10.7
+508,Jeep Baleno,2007,156014,Petrol,Automatic,First,,3143 CC,243.8 bhp,5.0,47.0 Lakh,22.93
+509,Maruti Duster,2015,25862,Diesel,Manual,First,24.69 km/l,3494 CC,204.41 bhp,6.0,38.29 Lakh,23.81
+510,Renault Polo,2019,16669,Diesel,Manual,First,21.77 km/l,2277 CC,110.82 bhp,5.0,23.02 Lakh,15.8
+511,Tata Polo,2015,126219,Petrol,Manual,Second,25.99 km/l,2104 CC,94.51 bhp,5.0,22.64 Lakh,12.6
+512,Volkswagen Baleno,2021,189844,LPG,Manual,Third,18.02 km/kg,1800 CC,101.46 bhp,6.0,34.84 Lakh,16.2
+513,BMW Innova,2021,20916,Petrol,Manual,First,25.59 km/l,1882 CC,88.09 bhp,5.0,20.1 Lakh,11.38
+514,Ford Swift,2010,15878,CNG,Automatic,First,,2165 CC,103.53 bhp,5.0,32.33 Lakh,15.78
+515,Toyota XUV500,2009,7985,Petrol,Manual,First,8.08 km/l,3189 CC,236.61 bhp,5.0,41.75 Lakh,21.07
+516,Toyota Ecosport,2012,46235,CNG,Manual,First,,,119.23 bhp,5.0,30.58 Lakh,17.31
+517,BMW City,2006,23931,Petrol,Automatic,First,18.87 km/l,1575 CC,72.26 bhp,6.0,22.63 Lakh,12.02
+518,Volvo Baleno,2020,97876,Diesel,Manual,First,21.61 km/l,3472 CC,285.46 bhp,5.0,41.77 Lakh,25.07
+519,BMW Swift,2016,5336,Diesel,Manual,First,9.44 km/l,2252 CC,185.22 bhp,5.0,32.53 Lakh,18.3
+520,Toyota City,2010,47933,LPG,Automatic,Second,,2481 CC,140.08 bhp,5.0,31.32 Lakh,17.83
+521,Jeep Swift,2005,50536,CNG,Automatic,First,19.96 km/kg,2551 CC,113.26 bhp,7.0,22.44 Lakh,11.58
+522,Skoda Swift,2008,74504,Diesel,Manual,Third,19.57 km/l,3103 CC,233.5 bhp,5.0,35.93 Lakh,21.53
+523,Volkswagen Duster,2021,104214,CNG,Manual,Third,14.43 km/kg,2651 CC,153.78 bhp,5.0,26.34 Lakh,18.95
+524,Toyota Swift,2017,187220,Petrol,Manual,Second,21.09 km/l,2697 CC,114.01 bhp,6.0,29.91 Lakh,14.88
+525,Toyota Innova,2022,118936,Petrol,Manual,First,8.6 km/l,2529 CC,121.12 bhp,5.0,32.71 Lakh,17.07
+526,Skoda XUV500,2009,21279,Petrol,Manual,First,9.42 km/l,2127 CC,99.67 bhp,7.0,22.91 Lakh,10.63
+527,BMW Polo,2007,108751,Petrol,Manual,First,24.15 km/l,1414 CC,98.21 bhp,5.0,13.82 Lakh,8.2
+528,Honda Vento,2015,109433,Petrol,Manual,Second,15.08 km/l,1044 CC,88.64 bhp,5.0,13.9 Lakh,10.14
+529,Skoda City,2017,76386,Diesel,Manual,First,15.63 km/l,1556 CC,123.94 bhp,5.0,21.48 Lakh,15.24
+530,Nissan Polo,2008,91124,Petrol,Manual,Third,12.58 km/l,1623 CC,109.27 bhp,7.0,20.8 Lakh,10.42
+531,Audi Vento,2018,110750,Diesel,Automatic,Third,17.8 km/l,2646 CC,161.69 bhp,7.0,31.82 Lakh,23.38
+532,Mahindra XUV500,2015,82485,Petrol,Manual,First,9.14 km/l,2235 CC,158.54 bhp,5.0,32.52 Lakh,15.36
+533,Nissan XUV500,2014,79055,Petrol,Manual,Second,14.61 km/l,,126.87 bhp,5.0,22.82 Lakh,14.69
+534,Renault City,2022,96911,Diesel,Manual,First,19.6 km/l,1315 CC,68.78 bhp,7.0,31.51 Lakh,14.94
+535,Renault City,2010,103618,Diesel,Manual,First,18.24 km/l,1273 CC,94.15 bhp,6.0,13.85 Lakh,6.94
+536,Audi XUV500,2019,190100,Diesel,Automatic,First,29.99 km/l,835 CC,69.86 bhp,7.0,19.9 Lakh,9.55
+537,Honda Vento,2014,118892,Diesel,Manual,First,16.55 km/l,2210 CC,129.6 bhp,5.0,25.42 Lakh,17.03
+538,Nissan Baleno,2009,76128,Petrol,Manual,Third,16.51 km/l,2592 CC,,6.0,35.33 Lakh,19.24
+539,Land Rover Swift,2009,154180,Diesel,Manual,First,19.08 km/l,,155.98 bhp,5.0,20.76 Lakh,15.0
+540,Nissan Ecosport,2014,57495,Petrol,Automatic,First,12.19 km/l,1629 CC,97.85 bhp,5.0,18.64 Lakh,12.58
+541,Jeep Nexon,2009,87806,Petrol,Manual,Second,,1892 CC,78.36 bhp,5.0,15.85 Lakh,10.04
+542,BMW Creta,2007,98185,Petrol,Manual,Second,20.59 km/l,3213 CC,240.22 bhp,8.0,42.78 Lakh,21.75
+543,Toyota Nexon,2010,192902,Petrol,Manual,First,,1985 CC,159.54 bhp,5.0,19.75 Lakh,14.94
+544,Hyundai Polo,2008,188581,Petrol,Manual,Third,25.46 km/l,2562 CC,187.48 bhp,5.0,32.85 Lakh,15.55
+545,Nissan Duster,2022,175591,LPG,Manual,Second,8.76 km/kg,,82.96 bhp,6.0,18.1 Lakh,13.27
+546,BMW Polo,2013,54649,LPG,Manual,First,29.62 km/kg,2311 CC,104.38 bhp,5.0,21.3 Lakh,13.0
+547,Nissan Duster,2021,170596,Petrol,Automatic,First,27.03 km/l,,84.43 bhp,7.0,21.25 Lakh,15.48
+548,Toyota Vento,2017,169957,Petrol,Automatic,First,20.75 km/l,2822 CC,169.53 bhp,7.0,41.28 Lakh,20.72
+549,Renault Duster,2019,180441,Petrol,Manual,Third,10.45 km/l,1658 CC,101.89 bhp,5.0,19.52 Lakh,13.68
+550,Jeep City,2021,100402,Petrol,Manual,Second,12.74 km/l,1029 CC,90.95 bhp,8.0,32.89 Lakh,15.69
+551,Volkswagen Baleno,2017,35676,LPG,Manual,Third,14.15 km/kg,3217 CC,245.12 bhp,7.0,41.02 Lakh,23.08
+552,Ford Ecosport,2020,69093,Petrol,Automatic,First,13.3 km/l,977 CC,59.2 bhp,7.0,23.84 Lakh,11.07
+553,Nissan Ecosport,2008,183836,Diesel,Manual,First,18.95 km/l,2233 CC,91.45 bhp,6.0,17.69 Lakh,11.33
+554,Volkswagen City,2009,186871,Petrol,Automatic,First,28.78 km/l,3415 CC,142.42 bhp,7.0,27.26 Lakh,15.95
+555,Honda Baleno,2009,84414,Electric,Manual,First,17.77 km/l,2413 CC,179.14 bhp,5.0,28.03 Lakh,14.56
+556,Hyundai Innova,2013,98095,Petrol,Manual,Second,22.55 km/l,2563 CC,209.88 bhp,5.0,41.69 Lakh,20.35
+557,Renault Nexon,2021,77307,Diesel,Manual,Second,23.15 km/l,2574 CC,194.04 bhp,7.0,35.7 Lakh,21.26
+558,Tata Vento,2017,100432,Petrol,Manual,First,27.17 km/l,1774 CC,106.96 bhp,5.0,31.86 Lakh,15.15
+559,Jeep Nexon,2006,36923,Diesel,Automatic,First,8.74 km/l,881 CC,36.61 bhp,5.0,8.75 Lakh,6.22
+560,Nissan Innova,2017,122449,Petrol,Automatic,First,,1645 CC,145.37 bhp,7.0,33.16 Lakh,17.11
+561,Volvo Innova,2007,52574,Petrol,Manual,First,25.26 km/l,2016 CC,,7.0,22.43 Lakh,13.9
+562,Ford Polo,2014,179463,LPG,Manual,First,25.93 km/kg,1417 CC,95.6 bhp,5.0,14.64 Lakh,10.52
+563,Mahindra XUV500,2006,126757,LPG,Automatic,First,28.4 km/kg,,133.34 bhp,7.0,26.6 Lakh,16.14
+564,Nissan Polo,2017,58664,CNG,Automatic,First,23.46 km/kg,3137 CC,,6.0,52.53 Lakh,25.11
+565,Maruti XUV500,2021,72384,Diesel,Manual,First,13.39 km/l,1244 CC,105.26 bhp,5.0,25.4 Lakh,11.64
+566,Renault Creta,2018,36027,Diesel,Manual,First,,1722 CC,127.43 bhp,7.0,21.36 Lakh,12.92
+567,Hyundai Duster,2016,171536,Petrol,Manual,First,8.71 km/l,3399 CC,,5.0,51.92 Lakh,24.75
+568,Renault Baleno,2016,39485,Petrol,Manual,Second,22.23 km/l,992 CC,43.89 bhp,5.0,14.86 Lakh,8.45
+569,Maruti XUV500,2015,155528,Petrol,Manual,First,20.19 km/l,2462 CC,111.59 bhp,5.0,30.11 Lakh,15.48
+570,BMW Nexon,2011,40554,Diesel,Manual,Fourth & Above,22.67 km/l,1088 CC,50.45 bhp,5.0,10.58 Lakh,7.89
+571,Hyundai City,2008,51922,Petrol,Manual,First,28.46 km/l,3430 CC,292.3 bhp,5.0,42.73 Lakh,23.72
+572,Ford Polo,2005,18409,Petrol,Manual,First,,1967 CC,130.4 bhp,7.0,15.95 Lakh,11.7
+573,Volvo Baleno,2007,41639,Diesel,Manual,First,15.05 km/l,2230 CC,177.46 bhp,7.0,27.78 Lakh,18.02
+574,BMW Vento,2017,199699,Diesel,Automatic,First,12.37 km/l,2634 CC,120.54 bhp,5.0,38.79 Lakh,21.43
+575,Mercedes Benz Baleno,2019,24692,Petrol,Automatic,Third,26.8 km/l,2770 CC,239.28 bhp,7.0,49.36 Lakh,24.36
+576,Renault Duster,2006,94037,Petrol,Manual,First,12.28 km/l,1695 CC,137.39 bhp,5.0,18.12 Lakh,10.04
+577,Volkswagen Creta,2015,190272,Petrol,Automatic,Third,11.56 km/l,1719 CC,88.08 bhp,5.0,36.23 Lakh,16.91
+578,Hyundai XUV500,2008,193487,Petrol,Automatic,Third,12.55 km/l,3411 CC,,7.0,56.6 Lakh,27.89
+579,Toyota Creta,2021,23074,Petrol,Manual,Second,19.19 km/l,2834 CC,150.69 bhp,5.0,28.6 Lakh,19.85
+580,Toyota Vento,2007,151621,Diesel,Manual,Second,10.73 km/l,2352 CC,118.23 bhp,5.0,20.48 Lakh,12.41
+581,Land Rover Innova,2022,34963,Diesel,Automatic,Second,28.64 km/l,2500 CC,133.03 bhp,6.0,40.68 Lakh,21.39
+582,BMW Ecosport,2012,57265,Diesel,Automatic,First,29.26 km/l,2860 CC,244.52 bhp,5.0,53.76 Lakh,25.07
+583,Mahindra Vento,2009,21061,Petrol,Automatic,Second,29.42 km/l,2525 CC,216.59 bhp,7.0,45.09 Lakh,20.6
+584,Volvo Fortuner,2011,194298,Diesel,Automatic,First,8.86 km/l,3187 CC,179.91 bhp,5.0,43.53 Lakh,21.91
+585,Renault Vento,2012,164882,Petrol,Manual,First,28.82 km/l,2697 CC,203.01 bhp,4.0,34.13 Lakh,18.79
+586,Ford Creta,2009,196078,Diesel,Manual,First,29.94 km/l,2599 CC,191.77 bhp,5.0,35.93 Lakh,18.14
+587,Tata Baleno,2021,118502,Diesel,Manual,Second,28.73 km/l,1111 CC,89.24 bhp,5.0,16.68 Lakh,10.79
+588,Volkswagen City,2009,27800,Petrol,Manual,Third,22.76 km/l,1927 CC,,5.0,15.02 Lakh,9.66
+589,Hyundai Polo,2008,121192,Petrol,Manual,First,23.43 km/l,1138 CC,74.55 bhp,5.0,18.04 Lakh,9.55
+590,Skoda City,2006,112228,CNG,Manual,Third,10.69 km/kg,3147 CC,230.94 bhp,7.0,42.69 Lakh,20.48
+591,Tata Creta,2015,193839,Petrol,Manual,First,27.23 km/l,1158 CC,,7.0,23.27 Lakh,10.71
+592,Hyundai Polo,2017,33054,Diesel,Automatic,First,9.31 km/l,3016 CC,177.45 bhp,5.0,32.82 Lakh,20.42
+593,Ford Fortuner,2019,181469,Petrol,Manual,First,14.99 km/l,1972 CC,147.49 bhp,5.0,29.49 Lakh,14.62
+594,Maruti Ecosport,2016,18233,Diesel,Manual,First,29.81 km/l,1567 CC,82.47 bhp,5.0,25.04 Lakh,12.12
+595,Tata Duster,2015,161140,Petrol,Manual,First,17.29 km/l,2889 CC,253.9 bhp,7.0,43.84 Lakh,23.56
+596,Hyundai Nexon,2011,70727,Petrol,Manual,Second,10.89 km/l,1001 CC,41.55 bhp,8.0,7.16 Lakh,4.44
+597,Toyota Creta,2009,95610,Diesel,Automatic,Third,29.32 km/l,2492 CC,219.06 bhp,5.0,42.96 Lakh,23.13
+598,Audi Baleno,2021,75453,Petrol,Automatic,First,29.65 km/l,1263 CC,64.21 bhp,6.0,22.44 Lakh,12.29
+599,Ford XUV500,2013,109135,Petrol,Automatic,First,12.11 km/l,,,5.0,22.87 Lakh,12.39
+600,Toyota Creta,2018,161904,Petrol,Manual,Third,27.03 km/l,1712 CC,93.52 bhp,4.0,23.98 Lakh,12.91
+601,Mahindra Creta,2016,113464,Petrol,Manual,Second,16.59 km/l,1597 CC,126.66 bhp,4.0,25.0 Lakh,12.12
+602,Renault Polo,2010,18682,Petrol,Manual,First,16.39 km/l,1593 CC,,5.0,15.64 Lakh,10.76
+603,Maruti Swift,2021,159455,Petrol,Manual,First,13.78 km/l,1236 CC,62.35 bhp,5.0,21.16 Lakh,12.98
+604,Renault Vento,2020,63160,LPG,Automatic,Third,,2716 CC,135.36 bhp,4.0,37.96 Lakh,20.77
+605,Maruti Baleno,2016,28666,Petrol,Automatic,Second,13.9 km/l,2573 CC,185.59 bhp,6.0,36.64 Lakh,23.56
+606,Audi Swift,2016,63817,Diesel,Automatic,First,9.18 km/l,1330 CC,83.66 bhp,5.0,33.51 Lakh,15.37
+607,BMW Fortuner,2010,96198,Petrol,Manual,First,28.34 km/l,1364 CC,108.59 bhp,5.0,15.68 Lakh,10.2
+608,Ford XUV500,2008,170714,Petrol,Automatic,Third,22.56 km/l,,99.72 bhp,5.0,25.17 Lakh,14.61
+609,Nissan Ecosport,2010,46830,LPG,Manual,First,27.51 km/kg,2096 CC,147.81 bhp,5.0,28.98 Lakh,13.87
+610,Toyota Innova,2015,15234,Petrol,Automatic,Fourth & Above,23.78 km/l,1012 CC,,5.0,16.79 Lakh,12.24
+611,Skoda Fortuner,2005,62616,Electric,Manual,First,10.89 km/l,1748 CC,156.74 bhp,5.0,29.85 Lakh,14.64
+612,Nissan Innova,2019,14221,Petrol,Manual,Second,,1927 CC,142.48 bhp,5.0,26.41 Lakh,14.56
+613,Honda Baleno,2015,147482,Diesel,Manual,First,,991 CC,51.13 bhp,5.0,10.84 Lakh,8.16
+614,Toyota Baleno,2022,197485,Diesel,Automatic,First,15.66 km/l,2203 CC,,5.0,39.65 Lakh,18.77
+615,Volkswagen Innova,2021,6051,CNG,Manual,Third,10.45 km/kg,,,5.0,26.45 Lakh,19.81
+616,Honda Baleno,2018,115529,Diesel,Manual,First,23.49 km/l,1904 CC,,6.0,24.48 Lakh,13.88
+617,Jeep Ecosport,2022,81918,Diesel,Automatic,Second,24.02 km/l,1504 CC,127.78 bhp,7.0,22.55 Lakh,16.78
+618,Land Rover City,2019,83116,Petrol,Manual,First,27.73 km/l,1348 CC,102.89 bhp,5.0,18.87 Lakh,13.83
+619,Skoda Swift,2019,127226,Petrol,Manual,First,9.16 km/l,2661 CC,174.26 bhp,5.0,45.33 Lakh,21.6
+620,Toyota Creta,2008,192635,LPG,Manual,First,11.12 km/kg,953 CC,,5.0,6.19 Lakh,3.11
+621,Mahindra Duster,2011,49757,Petrol,Manual,Second,21.16 km/l,2465 CC,,5.0,24.94 Lakh,16.88
+622,BMW Innova,2017,126008,Petrol,Automatic,First,21.62 km/l,1370 CC,70.3 bhp,5.0,25.63 Lakh,13.79
+623,Nissan XUV500,2007,187329,Diesel,Automatic,First,8.74 km/l,2584 CC,105.6 bhp,5.0,32.85 Lakh,16.3
+624,Honda Fortuner,2020,136379,Petrol,Manual,First,16.73 km/l,3087 CC,212.22 bhp,5.0,50.21 Lakh,23.9
+625,BMW City,2013,61889,LPG,Automatic,Second,20.85 km/kg,3221 CC,,7.0,40.35 Lakh,23.44
+626,Hyundai Innova,2012,40944,Diesel,Manual,Second,24.23 km/l,1604 CC,80.87 bhp,5.0,25.31 Lakh,12.01
+627,Renault City,2017,104555,Diesel,Manual,First,,1598 CC,73.94 bhp,5.0,15.71 Lakh,8.94
+628,Mahindra City,2021,43134,CNG,Manual,First,18.65 km/kg,1410 CC,69.77 bhp,5.0,22.55 Lakh,11.75
+629,Maruti Innova,2021,163395,Petrol,Manual,Third,25.91 km/l,2606 CC,108.38 bhp,7.0,36.99 Lakh,16.96
+630,BMW Polo,2021,30954,Petrol,Manual,First,28.99 km/l,942 CC,69.44 bhp,7.0,14.43 Lakh,9.54
+631,Mahindra Vento,2005,191093,Diesel,Automatic,Third,,1071 CC,64.33 bhp,5.0,10.96 Lakh,7.55
+632,Audi XUV500,2012,94959,Petrol,Automatic,Third,13.57 km/l,,160.32 bhp,7.0,30.97 Lakh,19.26
+633,Nissan Creta,2010,9992,Diesel,Manual,Second,28.68 km/l,3273 CC,235.16 bhp,5.0,29.58 Lakh,20.43
+634,Volkswagen Creta,2007,6961,LPG,Manual,First,16.71 km/kg,2893 CC,256.39 bhp,7.0,34.85 Lakh,22.4
+635,Tata XUV500,2009,17497,Petrol,Automatic,Third,23.8 km/l,2942 CC,127.72 bhp,7.0,34.77 Lakh,17.66
+636,Nissan Polo,2017,168623,Petrol,Automatic,Second,21.47 km/l,2911 CC,177.27 bhp,5.0,42.05 Lakh,24.31
+637,Maruti Baleno,2019,191827,Electric,Automatic,Second,14.28 km/l,3260 CC,170.48 bhp,6.0,38.27 Lakh,23.37
+638,Tata Creta,2018,18255,Petrol,Manual,First,22.38 km/l,1258 CC,80.31 bhp,5.0,16.29 Lakh,9.98
+639,Ford City,2020,140639,Diesel,Automatic,First,22.42 km/l,2538 CC,218.33 bhp,5.0,34.53 Lakh,23.41
+640,Skoda Ecosport,2022,53847,Petrol,Manual,First,21.03 km/l,2232 CC,170.08 bhp,5.0,31.81 Lakh,18.68
+641,Volvo Fortuner,2015,184075,CNG,Manual,Second,10.19 km/kg,3317 CC,242.46 bhp,6.0,43.15 Lakh,23.17
+642,Skoda Swift,2007,25389,Diesel,Manual,Second,29.89 km/l,,80.99 bhp,5.0,12.14 Lakh,8.52
+643,Skoda Creta,2014,180595,Diesel,Manual,First,16.81 km/l,2509 CC,184.55 bhp,4.0,44.23 Lakh,20.33
+644,Renault XUV500,2014,128802,Diesel,Manual,First,22.04 km/l,1896 CC,,6.0,20.76 Lakh,12.22
+645,Volvo Ecosport,2020,66576,Petrol,Manual,First,27.49 km/l,883 CC,61.2 bhp,5.0,20.22 Lakh,9.39
+646,Renault Innova,2016,48919,Petrol,Manual,Second,17.31 km/l,858 CC,58.08 bhp,5.0,12.52 Lakh,8.81
+647,Mahindra Vento,2006,8358,Diesel,Automatic,Third,25.03 km/l,1844 CC,105.72 bhp,5.0,25.6 Lakh,12.86
+648,Volvo XUV500,2013,93535,Petrol,Manual,First,29.38 km/l,2281 CC,114.22 bhp,5.0,26.54 Lakh,14.3
+649,Skoda Baleno,2007,110982,Diesel,Manual,First,15.9 km/l,3004 CC,241.45 bhp,5.0,41.82 Lakh,20.52
+650,Skoda City,2019,10698,LPG,Manual,First,,2152 CC,91.88 bhp,4.0,29.08 Lakh,
+651,Volkswagen Vento,2007,71809,Diesel,Automatic,Second,27.92 km/l,2396 CC,104.19 bhp,8.0,23.72 Lakh,10.95
+652,Jeep Fortuner,2022,98079,Diesel,Manual,Second,11.51 km/l,1375 CC,85.29 bhp,6.0,17.88 Lakh,9.59
+653,Honda Fortuner,2012,60805,Diesel,Manual,Third,8.63 km/l,1479 CC,77.84 bhp,5.0,22.61 Lakh,11.27
+654,Volkswagen Polo,2021,167421,Diesel,Manual,First,28.0 km/l,1002 CC,77.43 bhp,5.0,22.32 Lakh,10.68
+655,Audi Duster,2012,186320,Petrol,Automatic,Fourth & Above,,1929 CC,138.33 bhp,5.0,34.94 Lakh,17.98
+656,Audi Polo,2011,80033,Petrol,Automatic,First,29.4 km/l,1117 CC,87.83 bhp,5.0,18.48 Lakh,10.43
+657,Jeep Baleno,2011,103239,Petrol,Manual,Second,9.28 km/l,2005 CC,112.75 bhp,5.0,23.58 Lakh,15.26
+658,Ford Ecosport,2007,135407,Diesel,Manual,First,11.44 km/l,2438 CC,187.79 bhp,5.0,33.93 Lakh,16.4
+659,Skoda Vento,2005,49041,Diesel,Automatic,Third,10.32 km/l,,215.77 bhp,7.0,36.47 Lakh,21.05
+660,Jeep Duster,2008,36954,Diesel,Manual,Second,23.04 km/l,1205 CC,69.0 bhp,5.0,12.25 Lakh,6.59
+661,Skoda Innova,2009,13002,Petrol,Manual,Second,21.33 km/l,3342 CC,190.48 bhp,5.0,25.64 Lakh,18.7
+662,Toyota City,2005,74783,Diesel,Manual,Third,15.91 km/l,1478 CC,125.63 bhp,7.0,12.93 Lakh,7.4
+663,Maruti Vento,2019,112524,Petrol,Manual,First,9.26 km/l,2070 CC,87.95 bhp,6.0,29.48 Lakh,15.29
+664,Tata Polo,2009,129857,Diesel,Manual,First,22.07 km/l,2689 CC,154.64 bhp,5.0,30.84 Lakh,16.89
+665,Ford Swift,2017,24738,Diesel,Manual,Third,20.54 km/l,2347 CC,107.81 bhp,6.0,26.36 Lakh,15.47
+666,Audi Nexon,2012,15703,Petrol,Automatic,First,10.48 km/l,2443 CC,101.26 bhp,4.0,21.89 Lakh,14.58
+667,Hyundai Duster,2012,118776,Petrol,Automatic,First,28.0 km/l,2159 CC,98.54 bhp,6.0,27.52 Lakh,17.43
+668,Toyota Duster,2009,185494,Diesel,Manual,First,,2245 CC,138.21 bhp,5.0,27.61 Lakh,14.3
+669,Hyundai Baleno,2013,197971,Diesel,Automatic,Second,24.36 km/l,1634 CC,121.48 bhp,7.0,24.37 Lakh,16.23
+670,Hyundai City,2005,148464,Petrol,Manual,First,27.47 km/l,3041 CC,165.63 bhp,8.0,31.05 Lakh,16.7
+671,Mahindra Creta,2008,49724,Electric,Manual,First,20.75 km/l,3155 CC,260.24 bhp,7.0,38.52 Lakh,21.04
+672,Skoda Fortuner,2007,37299,Diesel,Manual,First,13.43 km/l,2468 CC,152.72 bhp,7.0,35.71 Lakh,16.43
+673,Tata Fortuner,2006,20641,LPG,Automatic,First,14.8 km/kg,2730 CC,241.36 bhp,5.0,31.2 Lakh,23.03
+674,Skoda Swift,2012,84534,Petrol,Automatic,Third,27.49 km/l,3353 CC,294.08 bhp,5.0,39.67 Lakh,28.39
+675,Maruti Ecosport,2013,11305,Diesel,Automatic,Fourth & Above,14.56 km/l,1080 CC,84.96 bhp,5.0,21.66 Lakh,12.34
+676,Honda Baleno,2006,23782,CNG,Automatic,Second,24.42 km/kg,2613 CC,226.34 bhp,6.0,39.89 Lakh,22.48
+677,Skoda Ecosport,2018,83257,Diesel,Manual,First,29.78 km/l,1732 CC,130.51 bhp,7.0,21.25 Lakh,15.91
+678,Honda Innova,2018,82963,Diesel,Automatic,Third,30.0 km/l,1407 CC,,5.0,27.22 Lakh,13.32
+679,Mahindra Vento,2008,126987,Petrol,Automatic,Second,19.74 km/l,1282 CC,66.44 bhp,7.0,13.32 Lakh,7.63
+680,Nissan Nexon,2010,156638,Petrol,Automatic,First,26.18 km/l,2046 CC,117.18 bhp,7.0,26.44 Lakh,16.4
+681,Skoda XUV500,2015,129591,Petrol,Manual,Third,29.79 km/l,2572 CC,199.71 bhp,8.0,30.09 Lakh,18.96
+682,Hyundai Creta,2007,72766,Petrol,Manual,Second,16.24 km/l,2964 CC,181.48 bhp,7.0,33.81 Lakh,16.29
+683,Mahindra Polo,2012,11511,Petrol,Manual,Second,13.55 km/l,991 CC,81.13 bhp,5.0,13.28 Lakh,8.99
+684,Skoda XUV500,2007,119816,Petrol,Manual,Second,10.51 km/l,3465 CC,290.65 bhp,5.0,33.52 Lakh,23.21
+685,Skoda XUV500,2018,162249,Electric,Manual,First,11.1 km/l,2817 CC,,5.0,27.87 Lakh,18.68
+686,BMW Baleno,2017,9765,Petrol,Manual,First,26.78 km/l,3363 CC,,5.0,52.0 Lakh,27.92
+687,Ford Duster,2017,156426,Diesel,Manual,Second,20.95 km/l,1106 CC,52.77 bhp,5.0,13.38 Lakh,6.59
+688,BMW Swift,2006,28929,Diesel,Manual,First,27.22 km/l,1331 CC,75.48 bhp,7.0,8.48 Lakh,5.31
+689,Maruti Fortuner,2017,164892,Diesel,Manual,First,25.37 km/l,921 CC,60.69 bhp,7.0,9.14 Lakh,6.28
+690,Volvo Innova,2010,116576,Petrol,Manual,Second,22.82 km/l,3496 CC,179.42 bhp,5.0,28.23 Lakh,18.97
+691,Toyota Ecosport,2020,165595,Diesel,Automatic,Second,21.4 km/l,1391 CC,,4.0,28.58 Lakh,15.39
+692,Honda Nexon,2006,76088,Diesel,Manual,First,9.06 km/l,2275 CC,156.83 bhp,5.0,20.3 Lakh,13.34
+693,Renault Baleno,2012,82525,Diesel,Manual,Second,27.19 km/l,858 CC,43.2 bhp,5.0,17.53 Lakh,8.39
+694,Land Rover Swift,2021,18780,Diesel,Automatic,Third,,3148 CC,251.15 bhp,5.0,40.8 Lakh,29.28
+695,Toyota Duster,2006,11589,Electric,Manual,Second,,3400 CC,243.38 bhp,5.0,29.16 Lakh,21.94
+696,Volkswagen Polo,2014,170884,Diesel,Manual,First,,2373 CC,,4.0,24.35 Lakh,17.65
+697,Mahindra Innova,2020,98664,Petrol,Manual,First,28.59 km/l,1940 CC,100.12 bhp,5.0,26.03 Lakh,12.63
+698,Ford Baleno,2010,182011,Diesel,Manual,First,27.86 km/l,2610 CC,219.08 bhp,5.0,39.38 Lakh,20.88
+699,Mahindra Duster,2006,187565,Petrol,Automatic,First,19.95 km/l,2605 CC,213.06 bhp,5.0,43.69 Lakh,20.21
+700,Maruti Nexon,2006,109188,CNG,Manual,First,20.7 km/kg,1198 CC,61.68 bhp,5.0,8.97 Lakh,5.6
+701,Ford Fortuner,2017,98326,Petrol,Manual,First,23.51 km/l,3362 CC,140.47 bhp,5.0,31.22 Lakh,20.93
+702,Maruti Fortuner,2019,45953,Petrol,Manual,First,13.82 km/l,3345 CC,268.36 bhp,5.0,47.55 Lakh,26.33
+703,Maruti Baleno,2006,70785,Diesel,Manual,Third,12.88 km/l,1741 CC,123.22 bhp,8.0,20.09 Lakh,11.26
+704,BMW Fortuner,2011,24309,Diesel,Automatic,First,22.83 km/l,1327 CC,59.77 bhp,5.0,19.09 Lakh,10.42
+705,Ford Swift,2007,59195,Petrol,Manual,Second,10.3 km/l,3245 CC,225.1 bhp,5.0,34.43 Lakh,21.35
+706,Maruti Swift,2012,30901,Diesel,Manual,Second,17.99 km/l,2574 CC,161.16 bhp,6.0,21.43 Lakh,16.42
+707,Jeep Ecosport,2018,159648,CNG,Manual,First,18.84 km/kg,2221 CC,174.85 bhp,5.0,26.63 Lakh,20.0
+708,Maruti Baleno,2011,167580,Petrol,Manual,Third,16.39 km/l,2469 CC,124.57 bhp,7.0,22.14 Lakh,11.67
+709,Jeep Ecosport,2011,30464,CNG,Manual,Second,12.08 km/kg,2350 CC,147.25 bhp,5.0,29.17 Lakh,16.47
+710,Tata Baleno,2005,196353,Petrol,Automatic,First,15.82 km/l,1235 CC,59.05 bhp,5.0,11.46 Lakh,5.62
+711,Volkswagen Polo,2021,21260,Diesel,Automatic,Second,15.43 km/l,1639 CC,144.03 bhp,5.0,27.62 Lakh,17.59
+712,Volkswagen Baleno,2013,129997,Diesel,Automatic,First,18.98 km/l,1159 CC,91.49 bhp,5.0,26.52 Lakh,13.04
+713,Hyundai Nexon,2017,40440,Petrol,Automatic,Second,22.84 km/l,1952 CC,149.98 bhp,5.0,26.47 Lakh,
+714,Maruti Innova,2021,100082,Petrol,Automatic,First,29.3 km/l,,123.91 bhp,5.0,25.01 Lakh,18.03
+715,Mahindra City,2014,110583,Petrol,Manual,Third,11.17 km/l,3481 CC,212.92 bhp,5.0,45.85 Lakh,21.03
+716,Tata City,2014,61683,Diesel,Automatic,First,27.21 km/l,2450 CC,211.1 bhp,5.0,36.89 Lakh,20.95
+717,Land Rover Duster,2008,129206,Diesel,Automatic,Second,14.25 km/l,2532 CC,110.51 bhp,5.0,26.69 Lakh,14.3
+718,Tata Fortuner,2012,177502,Diesel,Automatic,First,21.01 km/l,2045 CC,163.93 bhp,6.0,30.88 Lakh,16.22
+719,Ford Innova,2022,138059,Petrol,Manual,Second,20.03 km/l,3061 CC,155.38 bhp,5.0,30.51 Lakh,18.76
+720,Audi XUV500,2018,161177,Petrol,Manual,Second,20.25 km/l,1715 CC,96.39 bhp,5.0,32.1 Lakh,16.27
+721,Audi Swift,2022,83484,Petrol,Automatic,First,23.91 km/l,3439 CC,226.88 bhp,5.0,58.93 Lakh,28.29
+722,Toyota Vento,2018,149098,Petrol,Automatic,Second,16.4 km/l,2598 CC,205.59 bhp,6.0,36.13 Lakh,21.92
+723,Jeep Creta,2019,73309,Diesel,Automatic,First,,2982 CC,244.31 bhp,5.0,49.78 Lakh,26.32
+724,Hyundai Polo,2008,50927,CNG,Manual,Third,26.76 km/kg,1185 CC,81.99 bhp,5.0,15.67 Lakh,7.91
+725,Renault Fortuner,2017,193607,Diesel,Manual,First,12.84 km/l,2126 CC,127.88 bhp,5.0,22.21 Lakh,15.1
+726,Volkswagen Fortuner,2012,47946,Petrol,Manual,Third,11.97 km/l,2605 CC,227.48 bhp,5.0,29.89 Lakh,18.69
+727,Toyota Nexon,2022,131503,LPG,Automatic,Third,8.34 km/kg,2385 CC,,7.0,26.49 Lakh,18.95
+728,Tata Fortuner,2016,192633,Diesel,Manual,First,12.63 km/l,2012 CC,161.27 bhp,6.0,34.04 Lakh,18.48
+729,Ford Swift,2018,146449,LPG,Manual,First,19.41 km/kg,2349 CC,165.85 bhp,5.0,33.22 Lakh,16.44
+730,Ford Swift,2006,58592,Diesel,Automatic,First,19.85 km/l,1188 CC,69.91 bhp,5.0,11.39 Lakh,6.16
+731,Nissan Creta,2022,143419,Petrol,Manual,Third,13.6 km/l,1503 CC,60.22 bhp,7.0,16.58 Lakh,11.34
+732,Honda Baleno,2006,38776,Petrol,Automatic,First,9.59 km/l,2538 CC,158.19 bhp,5.0,26.39 Lakh,14.73
+733,Tata XUV500,2015,139855,Diesel,Manual,Second,24.38 km/l,1663 CC,89.53 bhp,8.0,21.33 Lakh,10.4
+734,Tata Innova,2013,60798,Petrol,Automatic,Third,24.68 km/l,,84.06 bhp,7.0,19.03 Lakh,12.1
+735,Volvo Fortuner,2016,140370,Petrol,Manual,First,29.95 km/l,,38.42 bhp,5.0,10.84 Lakh,5.29
+736,Hyundai City,2021,75204,Diesel,Automatic,Second,27.8 km/l,2098 CC,,7.0,38.16 Lakh,19.02
+737,Skoda Ecosport,2019,91207,Diesel,Automatic,First,28.37 km/l,2101 CC,148.62 bhp,5.0,26.55 Lakh,20.12
+738,Audi Nexon,2021,105356,Diesel,Manual,First,25.56 km/l,1473 CC,120.6 bhp,7.0,20.22 Lakh,13.34
+739,Jeep Nexon,2022,191233,Petrol,Manual,Second,21.54 km/l,3159 CC,155.35 bhp,5.0,38.46 Lakh,21.5
+740,Jeep City,2010,65652,Petrol,Manual,First,,1003 CC,61.42 bhp,5.0,10.9 Lakh,5.6
+741,Toyota Duster,2021,170556,Diesel,Automatic,First,21.69 km/l,1784 CC,106.32 bhp,5.0,37.39 Lakh,17.87
+742,Maruti City,2022,134572,Electric,Automatic,Third,9.23 km/l,2775 CC,182.23 bhp,7.0,41.52 Lakh,22.12
+743,Jeep Duster,2012,25922,Diesel,Manual,First,27.48 km/l,816 CC,65.67 bhp,4.0,12.12 Lakh,7.38
+744,Mercedes Benz Vento,2013,170100,LPG,Manual,Fourth & Above,18.6 km/kg,1275 CC,86.29 bhp,5.0,14.95 Lakh,10.2
+745,Ford Ecosport,2010,156388,Diesel,Manual,Fourth & Above,23.34 km/l,1816 CC,149.52 bhp,5.0,34.18 Lakh,17.23
+746,Tata Nexon,2009,81996,Diesel,Automatic,First,9.15 km/l,1009 CC,66.52 bhp,5.0,9.99 Lakh,6.72
+747,Nissan City,2016,153040,Petrol,Automatic,First,19.75 km/l,1298 CC,91.11 bhp,5.0,33.76 Lakh,17.53
+748,Audi Vento,2015,35266,Diesel,Manual,Second,14.63 km/l,1228 CC,75.98 bhp,5.0,15.98 Lakh,10.92
+749,Ford Baleno,2005,160072,Diesel,Manual,First,14.27 km/l,2129 CC,172.78 bhp,5.0,23.59 Lakh,17.07
+750,Honda Polo,2015,150083,Diesel,Manual,First,16.57 km/l,2905 CC,250.39 bhp,5.0,37.98 Lakh,24.89
+751,Ford Innova,2013,7866,Diesel,Manual,Second,8.01 km/l,2353 CC,,5.0,24.61 Lakh,15.81
+752,Maruti Vento,2006,117669,Diesel,Manual,First,18.27 km/l,,,4.0,28.07 Lakh,14.91
+753,BMW Innova,2016,10898,Petrol,Manual,Third,18.7 km/l,2334 CC,100.25 bhp,5.0,19.68 Lakh,13.62
+754,Audi City,2008,23395,Diesel,Manual,First,26.99 km/l,2667 CC,,8.0,41.55 Lakh,19.44
+755,Jeep XUV500,2008,175091,Petrol,Manual,First,17.87 km/l,,166.58 bhp,5.0,30.35 Lakh,16.87
+756,Audi Baleno,2022,9006,Diesel,Manual,First,16.0 km/l,3428 CC,181.09 bhp,7.0,39.57 Lakh,22.72
+757,Volkswagen Vento,2019,170465,Petrol,Manual,Fourth & Above,29.88 km/l,2676 CC,114.18 bhp,6.0,31.42 Lakh,18.58
+758,Renault Ecosport,2017,15956,Petrol,Manual,Second,20.57 km/l,1698 CC,149.88 bhp,5.0,29.21 Lakh,16.14
+759,Tata City,2021,186114,Petrol,Automatic,Third,18.4 km/l,1906 CC,157.44 bhp,5.0,28.69 Lakh,21.73
+760,Maruti Fortuner,2010,142150,Diesel,Automatic,First,18.91 km/l,3468 CC,,7.0,57.98 Lakh,26.46
+761,Land Rover Swift,2020,165703,Petrol,Manual,First,25.8 km/l,1867 CC,153.77 bhp,5.0,25.73 Lakh,14.28
+762,Nissan Vento,2016,100676,Petrol,Manual,First,15.49 km/l,2306 CC,147.53 bhp,5.0,24.7 Lakh,18.55
+763,Mahindra Ecosport,2009,126724,Diesel,Automatic,First,16.56 km/l,2467 CC,,6.0,41.34 Lakh,22.58
+764,Ford Polo,2021,67901,Petrol,Automatic,Second,24.63 km/l,1292 CC,114.31 bhp,5.0,27.96 Lakh,16.51
+765,Nissan Fortuner,2005,112227,LPG,Manual,Second,9.61 km/kg,3346 CC,217.92 bhp,7.0,27.57 Lakh,20.86
+766,Jeep Polo,2014,122192,LPG,Manual,First,27.03 km/kg,1404 CC,68.49 bhp,5.0,23.3 Lakh,10.93
+767,BMW City,2019,177646,Diesel,Manual,Third,17.46 km/l,1747 CC,127.41 bhp,6.0,20.14 Lakh,15.38
+768,Hyundai Swift,2015,36417,Petrol,Manual,First,20.79 km/l,1093 CC,97.03 bhp,5.0,20.46 Lakh,11.24
+769,Volvo Vento,2017,93020,Diesel,Manual,Fourth & Above,24.66 km/l,1971 CC,164.79 bhp,5.0,39.57 Lakh,18.27
+770,Audi Vento,2009,88639,Petrol,Manual,First,13.85 km/l,2818 CC,,5.0,31.06 Lakh,20.52
+771,Renault XUV500,2005,99881,Diesel,Automatic,First,27.59 km/l,971 CC,84.18 bhp,5.0,12.84 Lakh,8.4
+772,Volkswagen Nexon,2016,175526,Petrol,Manual,First,29.54 km/l,2386 CC,202.09 bhp,7.0,26.58 Lakh,20.44
+773,Renault XUV500,2015,137659,LPG,Manual,First,18.87 km/kg,1330 CC,104.82 bhp,5.0,20.3 Lakh,14.93
+774,Maruti City,2021,126688,Petrol,Manual,Second,,1943 CC,147.5 bhp,7.0,21.49 Lakh,16.03
+775,Toyota City,2008,120584,Diesel,Manual,First,8.02 km/l,2659 CC,141.56 bhp,5.0,29.81 Lakh,14.61
+776,Maruti Swift,2019,190782,Diesel,Manual,First,27.67 km/l,2560 CC,181.93 bhp,5.0,36.22 Lakh,17.64
+777,Toyota XUV500,2013,91567,Diesel,Manual,Second,14.84 km/l,2913 CC,192.47 bhp,5.0,40.47 Lakh,20.71
+778,Audi Ecosport,2016,80886,Petrol,Automatic,Second,14.85 km/l,2988 CC,248.29 bhp,5.0,41.54 Lakh,25.68
+779,Skoda Ecosport,2009,154888,Electric,Manual,Third,13.02 km/l,3293 CC,212.68 bhp,5.0,38.56 Lakh,
+780,Nissan Swift,2014,34432,Diesel,Automatic,First,14.97 km/l,988 CC,45.83 bhp,5.0,17.25 Lakh,9.66
+781,BMW Baleno,2021,184689,Diesel,Automatic,Second,12.7 km/l,,38.52 bhp,6.0,21.47 Lakh,13.64
+782,Audi Nexon,2009,77373,Petrol,Manual,Second,27.93 km/l,2770 CC,204.69 bhp,6.0,31.36 Lakh,18.52
+783,Skoda Ecosport,2020,170289,Diesel,Manual,First,27.78 km/l,1045 CC,70.53 bhp,5.0,13.69 Lakh,10.07
+784,Nissan Duster,2011,25884,Petrol,Manual,First,10.25 km/l,,179.65 bhp,5.0,46.88 Lakh,21.8
+785,Volkswagen Innova,2013,10454,Petrol,Automatic,First,11.14 km/l,3359 CC,,5.0,41.62 Lakh,22.41
+786,BMW Swift,2007,79960,Petrol,Automatic,First,26.96 km/l,1649 CC,104.44 bhp,5.0,21.07 Lakh,10.76
+787,Maruti Swift,2019,107421,Diesel,Automatic,First,16.78 km/l,2610 CC,117.49 bhp,5.0,39.59 Lakh,20.74
+788,Volvo Creta,2020,48618,Petrol,Manual,First,11.72 km/l,1894 CC,107.59 bhp,5.0,31.46 Lakh,16.55
+789,Audi Fortuner,2022,198743,Petrol,Automatic,Second,19.23 km/l,2136 CC,125.94 bhp,7.0,25.39 Lakh,19.3
+790,Ford Fortuner,2018,52111,Diesel,Manual,Second,17.17 km/l,2926 CC,185.16 bhp,7.0,37.99 Lakh,21.43
+791,Hyundai Duster,2007,175685,Diesel,Manual,Fourth & Above,12.82 km/l,968 CC,61.3 bhp,5.0,7.95 Lakh,3.9
+792,Volvo XUV500,2016,125592,Petrol,Manual,Second,23.86 km/l,,159.98 bhp,5.0,24.62 Lakh,18.37
+793,Nissan Baleno,2013,64993,Diesel,Manual,First,21.89 km/l,2451 CC,202.23 bhp,5.0,40.32 Lakh,18.66
+794,Jeep City,2011,133652,Petrol,Automatic,Third,10.19 km/l,3107 CC,179.51 bhp,7.0,37.02 Lakh,22.01
+795,Land Rover City,2013,144920,Petrol,Manual,Third,28.36 km/l,2309 CC,118.87 bhp,5.0,21.29 Lakh,13.64
+796,Ford Polo,2017,83672,Petrol,Manual,First,20.29 km/l,2595 CC,126.61 bhp,5.0,29.28 Lakh,16.46
+797,BMW Duster,2022,71125,Diesel,Manual,Second,13.5 km/l,3144 CC,176.47 bhp,6.0,45.41 Lakh,
+798,Jeep Swift,2009,122509,Petrol,Automatic,Fourth & Above,12.54 km/l,1419 CC,61.55 bhp,5.0,15.27 Lakh,8.84
+799,Jeep Duster,2017,66602,Petrol,Automatic,Second,10.99 km/l,3207 CC,133.56 bhp,5.0,40.06 Lakh,21.3
+800,Tata Duster,2008,47222,Petrol,Manual,Third,17.34 km/l,2964 CC,208.24 bhp,5.0,37.17 Lakh,21.24
+801,Jeep Duster,2006,54223,Diesel,Manual,First,10.98 km/l,1156 CC,82.03 bhp,5.0,11.73 Lakh,6.28
+802,Renault Fortuner,2020,70333,Petrol,Manual,First,17.15 km/l,3286 CC,218.45 bhp,5.0,33.08 Lakh,23.23
+803,Nissan Duster,2013,188804,Petrol,Automatic,First,11.27 km/l,2477 CC,193.49 bhp,5.0,32.61 Lakh,24.43
+804,Hyundai Nexon,2013,127650,Petrol,Manual,Second,22.45 km/l,2011 CC,84.38 bhp,5.0,17.49 Lakh,12.29
+805,Tata Innova,2010,54420,Petrol,Manual,Third,25.28 km/l,2104 CC,182.62 bhp,4.0,23.48 Lakh,15.08
+806,Mahindra City,2015,80504,Diesel,Manual,Fourth & Above,20.09 km/l,2334 CC,104.45 bhp,7.0,23.67 Lakh,15.49
+807,BMW Polo,2005,7462,Diesel,Manual,First,,2289 CC,168.7 bhp,5.0,27.79 Lakh,14.99
+808,Renault Innova,2008,14460,Petrol,Automatic,First,28.64 km/l,2763 CC,128.95 bhp,4.0,28.36 Lakh,16.58
+809,Hyundai Polo,2017,104319,Petrol,Manual,Third,22.04 km/l,,181.51 bhp,6.0,24.55 Lakh,18.39
+810,Volvo Creta,2017,145347,Petrol,Manual,Second,16.01 km/l,3369 CC,220.79 bhp,7.0,31.43 Lakh,23.61
+811,Skoda Polo,2017,149341,Petrol,Manual,First,17.89 km/l,998 CC,44.03 bhp,7.0,13.24 Lakh,9.58
+812,Skoda City,2006,134593,Petrol,Manual,First,,2587 CC,183.25 bhp,5.0,28.39 Lakh,17.55
+813,Maruti City,2013,127672,Diesel,Automatic,Second,,1873 CC,75.77 bhp,5.0,13.56 Lakh,10.39
+814,Toyota Duster,2012,77920,Electric,Manual,Second,15.17 km/l,1965 CC,154.84 bhp,6.0,31.21 Lakh,
+815,Volvo Vento,2011,27553,Electric,Automatic,First,20.7 km/l,2606 CC,189.01 bhp,6.0,33.21 Lakh,20.44
+816,Mercedes Benz Creta,2008,160438,CNG,Automatic,First,22.88 km/kg,2337 CC,118.33 bhp,5.0,32.78 Lakh,
+817,Jeep Nexon,2022,49036,Diesel,Manual,Fourth & Above,24.8 km/l,830 CC,48.75 bhp,7.0,20.27 Lakh,10.4
+818,Honda Swift,2007,153441,Diesel,Manual,Second,15.0 km/l,3180 CC,128.44 bhp,5.0,24.76 Lakh,16.23
+819,Volkswagen Ecosport,2010,147867,Petrol,Manual,First,11.21 km/l,1459 CC,108.96 bhp,8.0,15.11 Lakh,10.48
+820,Volvo Polo,2016,75021,Diesel,Automatic,First,29.01 km/l,3024 CC,169.75 bhp,7.0,41.55 Lakh,26.8
+821,BMW Vento,2016,112205,Diesel,Manual,Second,9.68 km/l,3217 CC,220.62 bhp,6.0,29.77 Lakh,22.87
+822,Mahindra Duster,2012,166215,Diesel,Manual,First,10.11 km/l,1346 CC,,7.0,14.56 Lakh,10.34
+823,Honda Fortuner,2005,165497,Diesel,Manual,First,18.89 km/l,3382 CC,185.92 bhp,6.0,35.31 Lakh,17.87
+824,Renault Swift,2008,93209,Petrol,Automatic,Second,26.02 km/l,1929 CC,172.67 bhp,5.0,25.69 Lakh,17.12
+825,Jeep Baleno,2015,80139,Petrol,Manual,First,25.04 km/l,2944 CC,210.9 bhp,5.0,47.58 Lakh,21.68
+826,Mahindra XUV500,2007,10368,LPG,Manual,Second,28.63 km/kg,3077 CC,160.33 bhp,5.0,27.06 Lakh,18.65
+827,Renault Vento,2017,140693,Petrol,Manual,First,11.12 km/l,3074 CC,190.09 bhp,5.0,45.75 Lakh,22.76
+828,Jeep Fortuner,2021,63829,Diesel,Manual,Second,16.27 km/l,1170 CC,90.12 bhp,6.0,25.65 Lakh,13.26
+829,Honda Creta,2014,134036,LPG,Automatic,First,14.21 km/kg,,119.85 bhp,5.0,25.31 Lakh,15.92
+830,Nissan Baleno,2016,196366,Diesel,Manual,First,,2268 CC,98.49 bhp,5.0,24.51 Lakh,15.34
+831,Skoda Duster,2019,19719,Diesel,Automatic,First,18.74 km/l,,110.95 bhp,5.0,35.4 Lakh,19.59
+832,Maruti Swift,2014,34227,Petrol,Automatic,Third,8.59 km/l,2902 CC,230.9 bhp,7.0,50.91 Lakh,24.63
+833,Honda Swift,2018,114430,Petrol,Manual,Third,,3271 CC,236.88 bhp,4.0,41.65 Lakh,25.28
+834,Renault Swift,2017,143638,CNG,Automatic,First,16.55 km/kg,3162 CC,216.57 bhp,5.0,36.42 Lakh,26.88
+835,Hyundai Creta,2009,17306,Diesel,Manual,Second,19.69 km/l,1951 CC,94.39 bhp,5.0,18.65 Lakh,11.39
+836,Volvo Baleno,2010,58822,Diesel,Manual,Second,27.66 km/l,2879 CC,235.76 bhp,6.0,32.23 Lakh,21.68
+837,Jeep Polo,2006,29042,Petrol,Automatic,Fourth & Above,13.65 km/l,892 CC,78.53 bhp,5.0,23.19 Lakh,10.81
+838,Volvo XUV500,2021,151158,Petrol,Manual,First,13.29 km/l,3366 CC,141.52 bhp,6.0,41.64 Lakh,21.6
+839,Jeep Nexon,2008,153459,Electric,Manual,Second,13.79 km/l,2081 CC,91.36 bhp,5.0,13.59 Lakh,10.1
+840,Volvo Creta,2018,163114,Petrol,Manual,First,15.44 km/l,2725 CC,229.54 bhp,5.0,32.57 Lakh,20.83
+841,Skoda Ecosport,2014,94424,Diesel,Automatic,First,10.36 km/l,2043 CC,165.03 bhp,7.0,25.63 Lakh,19.05
+842,Maruti XUV500,2007,187690,Petrol,Manual,Fourth & Above,23.34 km/l,2371 CC,168.1 bhp,4.0,30.54 Lakh,14.92
+843,Tata City,2007,154395,Diesel,Manual,Second,12.56 km/l,,106.01 bhp,5.0,21.28 Lakh,10.06
+844,Volvo Duster,2019,23019,LPG,Manual,First,28.38 km/kg,3404 CC,246.18 bhp,4.0,39.78 Lakh,28.39
+845,Skoda Creta,2010,80426,Diesel,Automatic,First,12.75 km/l,3213 CC,163.22 bhp,5.0,33.18 Lakh,19.56
+846,Audi Fortuner,2021,45863,Petrol,Automatic,Second,13.62 km/l,,179.16 bhp,5.0,45.47 Lakh,21.26
+847,Renault XUV500,2016,116023,Diesel,Manual,Second,14.53 km/l,3446 CC,249.1 bhp,5.0,36.28 Lakh,25.36
+848,Toyota Ecosport,2015,146355,Diesel,Automatic,First,24.91 km/l,3178 CC,283.75 bhp,5.0,42.69 Lakh,27.32
+849,Volkswagen City,2008,154351,Petrol,Manual,Fourth & Above,17.41 km/l,1488 CC,75.43 bhp,5.0,12.75 Lakh,8.1
+850,Volkswagen Polo,2010,51999,CNG,Manual,First,26.03 km/kg,2465 CC,172.29 bhp,6.0,21.25 Lakh,16.01
+851,Nissan Baleno,2005,67780,Diesel,Automatic,First,25.27 km/l,2858 CC,225.81 bhp,7.0,26.85 Lakh,20.15
+852,BMW Fortuner,2020,27908,CNG,Automatic,Third,28.45 km/kg,2330 CC,132.69 bhp,5.0,45.65 Lakh,21.16
+853,Jeep XUV500,2019,197656,Diesel,Automatic,First,24.65 km/l,1218 CC,71.84 bhp,5.0,24.23 Lakh,13.36
+854,Hyundai Duster,2021,131278,Petrol,Automatic,First,9.14 km/l,1945 CC,164.15 bhp,5.0,36.86 Lakh,23.39
+855,Mahindra Baleno,2012,118002,Petrol,Manual,Second,26.42 km/l,1710 CC,102.96 bhp,5.0,20.05 Lakh,
+856,Nissan Fortuner,2016,186297,Petrol,Automatic,Third,28.64 km/l,2154 CC,153.44 bhp,5.0,41.14 Lakh,21.17
+857,Audi City,2014,174024,CNG,Manual,First,29.86 km/kg,2366 CC,199.84 bhp,5.0,29.34 Lakh,18.0
+858,Jeep Fortuner,2019,105706,Diesel,Manual,Third,10.76 km/l,3195 CC,161.32 bhp,5.0,30.16 Lakh,20.04
+859,Jeep Baleno,2013,173735,Diesel,Manual,Second,21.49 km/l,1211 CC,107.89 bhp,5.0,19.57 Lakh,14.06
+860,BMW Innova,2006,127019,Petrol,Manual,First,12.39 km/l,,153.72 bhp,5.0,24.47 Lakh,12.51
+861,BMW Nexon,2009,114708,Petrol,Manual,Second,13.78 km/l,952 CC,61.7 bhp,7.0,7.34 Lakh,5.02
+862,Land Rover Vento,2010,197453,Diesel,Manual,First,,2035 CC,125.25 bhp,5.0,15.55 Lakh,11.41
+863,Land Rover Polo,2011,184001,Diesel,Manual,First,29.51 km/l,891 CC,78.16 bhp,5.0,17.77 Lakh,10.55
+864,Tata City,2005,14343,Petrol,Manual,Second,21.09 km/l,1130 CC,,7.0,6.84 Lakh,5.12
+865,Nissan Baleno,2011,81173,Diesel,Manual,Fourth & Above,26.71 km/l,2464 CC,136.96 bhp,5.0,34.59 Lakh,15.95
+866,Volvo Nexon,2016,105260,Petrol,Manual,First,,1754 CC,97.15 bhp,5.0,24.15 Lakh,12.95
+867,Jeep Nexon,2020,175863,Petrol,Manual,First,8.81 km/l,3401 CC,185.19 bhp,5.0,31.88 Lakh,22.18
+868,Renault Fortuner,2020,165206,Diesel,Automatic,First,21.13 km/l,2051 CC,130.09 bhp,4.0,26.94 Lakh,18.51
+869,Audi Vento,2015,183173,Petrol,Automatic,First,16.56 km/l,,88.83 bhp,5.0,24.46 Lakh,13.49
+870,Mercedes Benz Nexon,2008,74443,Electric,Automatic,First,27.57 km/l,1329 CC,112.22 bhp,6.0,16.95 Lakh,10.46
+871,BMW Vento,2017,62530,Petrol,Manual,First,14.64 km/l,2066 CC,116.52 bhp,4.0,31.83 Lakh,15.94
+872,Ford Fortuner,2011,182871,Petrol,Automatic,Second,17.51 km/l,,138.98 bhp,5.0,34.96 Lakh,19.52
+873,Maruti Baleno,2008,140899,Petrol,Manual,First,19.61 km/l,1438 CC,105.66 bhp,6.0,17.31 Lakh,10.24
+874,Volvo Duster,2019,101143,Diesel,Manual,First,14.01 km/l,2410 CC,98.47 bhp,7.0,38.24 Lakh,
+875,Toyota Innova,2013,198725,Petrol,Manual,Third,27.99 km/l,2397 CC,194.18 bhp,5.0,27.32 Lakh,16.54
+876,Tata Nexon,2015,149771,Diesel,Automatic,Third,18.22 km/l,3325 CC,279.27 bhp,6.0,43.16 Lakh,25.99
+877,Jeep Creta,2012,119527,Petrol,Manual,First,17.33 km/l,3327 CC,275.68 bhp,5.0,48.49 Lakh,25.53
+878,Honda Innova,2005,141385,Petrol,Manual,First,26.69 km/l,3135 CC,184.19 bhp,5.0,34.55 Lakh,17.03
+879,Skoda Fortuner,2012,149670,Petrol,Manual,Second,14.86 km/l,1497 CC,94.46 bhp,5.0,22.23 Lakh,11.93
+880,Volkswagen Polo,2017,116362,Diesel,Automatic,First,25.98 km/l,2845 CC,115.56 bhp,5.0,37.13 Lakh,19.25
+881,Tata Creta,2008,33807,CNG,Manual,First,10.69 km/kg,2501 CC,149.98 bhp,7.0,25.22 Lakh,15.42
+882,Skoda City,2012,181298,Petrol,Manual,Second,12.02 km/l,1339 CC,84.39 bhp,5.0,16.9 Lakh,9.76
+883,Skoda Innova,2007,64550,Diesel,Manual,First,28.92 km/l,1129 CC,96.36 bhp,5.0,12.22 Lakh,8.27
+884,Renault Fortuner,2013,8558,LPG,Manual,First,26.53 km/kg,1269 CC,,5.0,19.26 Lakh,
+885,Jeep Innova,2006,55113,Petrol,Automatic,First,16.53 km/l,1333 CC,117.71 bhp,5.0,14.9 Lakh,9.94
+886,Volvo Nexon,2006,57999,Diesel,Manual,First,,2762 CC,232.71 bhp,4.0,24.97 Lakh,19.19
+887,Skoda Baleno,2017,191950,Petrol,Automatic,First,28.75 km/l,1266 CC,51.16 bhp,5.0,29.82 Lakh,13.93
+888,Renault Creta,2019,172415,LPG,Manual,Fourth & Above,12.66 km/kg,3267 CC,235.46 bhp,7.0,38.06 Lakh,24.16
+889,Mahindra Ecosport,2016,63219,Diesel,Automatic,First,9.3 km/l,,67.77 bhp,5.0,18.09 Lakh,12.25
+890,Hyundai XUV500,2008,171258,LPG,Manual,First,19.82 km/kg,,96.8 bhp,5.0,16.48 Lakh,10.69
+891,BMW Innova,2012,173038,Diesel,Manual,First,11.14 km/l,1690 CC,116.47 bhp,5.0,16.82 Lakh,10.53
+892,Toyota City,2013,169841,Petrol,Manual,Third,12.12 km/l,3155 CC,236.72 bhp,5.0,42.33 Lakh,24.51
+893,Maruti City,2009,58218,LPG,Manual,Second,27.61 km/kg,2755 CC,200.38 bhp,5.0,23.38 Lakh,17.16
+894,Audi Swift,2022,24229,Petrol,Manual,First,8.16 km/l,3181 CC,135.04 bhp,7.0,27.3 Lakh,20.26
+895,Skoda Innova,2015,80209,Petrol,Automatic,Third,25.97 km/l,1753 CC,79.2 bhp,8.0,27.88 Lakh,17.83
+896,Audi XUV500,2019,32877,Diesel,Manual,First,19.37 km/l,,104.14 bhp,5.0,21.49 Lakh,
+897,Volvo Duster,2013,194073,Diesel,Automatic,First,20.3 km/l,2472 CC,110.18 bhp,5.0,27.18 Lakh,19.33
+898,Volvo Nexon,2021,102137,LPG,Automatic,First,22.78 km/kg,1631 CC,79.78 bhp,7.0,26.06 Lakh,15.66
+899,Skoda Vento,2016,43084,Petrol,Manual,First,17.49 km/l,,122.28 bhp,5.0,21.84 Lakh,14.04
+900,Volkswagen Baleno,2011,86780,Diesel,Automatic,First,10.54 km/l,3097 CC,252.54 bhp,5.0,32.16 Lakh,24.3
+901,Jeep XUV500,2014,152878,Diesel,Automatic,Second,10.26 km/l,2119 CC,128.07 bhp,5.0,38.71 Lakh,18.46
+902,Honda Vento,2014,42034,Petrol,Manual,First,24.6 km/l,983 CC,73.37 bhp,6.0,16.93 Lakh,8.07
+903,Renault Vento,2017,176389,Petrol,Automatic,Second,12.86 km/l,2083 CC,104.15 bhp,5.0,22.52 Lakh,15.13
+904,Tata Ecosport,2015,60468,Petrol,Manual,First,8.62 km/l,2490 CC,220.77 bhp,7.0,33.26 Lakh,22.99
+905,Audi Swift,2017,155166,Petrol,Manual,First,29.55 km/l,3033 CC,,7.0,36.1 Lakh,20.14
+906,Honda XUV500,2012,193868,Electric,Automatic,First,29.57 km/l,2232 CC,183.68 bhp,5.0,31.73 Lakh,16.99
+907,Mahindra XUV500,2012,15589,Diesel,Manual,Third,16.32 km/l,2596 CC,226.55 bhp,6.0,43.47 Lakh,20.11
+908,Toyota Ecosport,2008,62221,Diesel,Manual,First,8.56 km/l,1426 CC,118.69 bhp,7.0,19.05 Lakh,11.62
+909,Volvo Innova,2019,6657,Electric,Manual,Second,24.0 km/l,2855 CC,123.77 bhp,5.0,35.7 Lakh,19.23
+910,Nissan Innova,2015,103300,Petrol,Automatic,First,26.28 km/l,1582 CC,,5.0,29.93 Lakh,14.32
+911,Nissan Innova,2015,122229,Diesel,Automatic,First,10.75 km/l,2307 CC,106.13 bhp,4.0,26.53 Lakh,15.56
+912,Mahindra Polo,2005,44531,Petrol,Manual,First,10.98 km/l,2584 CC,104.09 bhp,5.0,14.4 Lakh,
+913,Maruti Vento,2021,57227,CNG,Automatic,First,26.09 km/kg,1574 CC,,5.0,24.01 Lakh,14.64
+914,Ford Polo,2019,8164,Petrol,Automatic,First,28.28 km/l,2559 CC,219.58 bhp,5.0,35.4 Lakh,24.88
+915,Mahindra Swift,2010,98078,LPG,Manual,First,25.4 km/kg,,,5.0,27.92 Lakh,21.23
+916,Mahindra Baleno,2019,46247,Petrol,Manual,Second,12.42 km/l,1806 CC,92.63 bhp,7.0,26.35 Lakh,13.33
+917,Volvo Ecosport,2013,155673,Petrol,Automatic,First,17.05 km/l,1476 CC,,5.0,20.19 Lakh,13.33
+918,Hyundai XUV500,2018,55599,Diesel,Automatic,Second,21.22 km/l,2630 CC,230.79 bhp,5.0,32.17 Lakh,24.71
+919,Mahindra Nexon,2022,140624,Petrol,Automatic,First,11.53 km/l,,65.48 bhp,5.0,28.0 Lakh,13.43
+920,Ford Vento,2021,145489,Diesel,Manual,Second,12.63 km/l,2136 CC,,5.0,28.35 Lakh,16.68
+921,Nissan Polo,2022,194651,Petrol,Manual,Second,,2427 CC,155.72 bhp,5.0,31.63 Lakh,20.88
+922,Volkswagen Polo,2009,73207,Diesel,Manual,First,19.21 km/l,,171.74 bhp,5.0,24.63 Lakh,16.03
+923,Skoda Fortuner,2013,77055,Petrol,Manual,First,19.24 km/l,1289 CC,82.32 bhp,5.0,14.94 Lakh,9.85
+924,Hyundai Polo,2015,107266,Petrol,Manual,Second,25.91 km/l,2226 CC,,6.0,26.15 Lakh,17.73
+925,Volvo Baleno,2005,83270,Petrol,Automatic,Third,24.57 km/l,3486 CC,214.68 bhp,7.0,44.39 Lakh,21.58
+926,Honda Duster,2022,116426,Diesel,Manual,First,28.1 km/l,990 CC,52.07 bhp,5.0,14.49 Lakh,9.97
+927,Toyota XUV500,2010,139794,Petrol,Automatic,First,26.32 km/l,1642 CC,92.48 bhp,6.0,21.45 Lakh,
+928,Volvo Duster,2006,75442,Petrol,Manual,Third,13.59 km/l,1134 CC,49.77 bhp,6.0,8.23 Lakh,6.01
+929,Toyota XUV500,2019,100632,Petrol,Manual,First,15.29 km/l,2442 CC,,5.0,39.71 Lakh,18.43
+930,Ford Ecosport,2018,176103,Petrol,Manual,Second,19.01 km/l,1910 CC,90.54 bhp,8.0,29.4 Lakh,15.95
+931,Hyundai XUV500,2009,26438,Diesel,Manual,First,8.31 km/l,1378 CC,111.04 bhp,7.0,17.52 Lakh,8.29
+932,Mahindra Duster,2010,63819,CNG,Manual,First,27.89 km/kg,861 CC,52.55 bhp,5.0,2.26 Lakh,1.36
+933,Mahindra XUV500,2010,48856,Petrol,Automatic,Second,8.98 km/l,1186 CC,92.8 bhp,5.0,24.15 Lakh,11.9
+934,Volkswagen Ecosport,2022,169648,Diesel,Automatic,Second,15.09 km/l,,,5.0,42.36 Lakh,20.48
+935,Land Rover Ecosport,2018,46938,Diesel,Manual,First,20.52 km/l,3000 CC,,5.0,47.95 Lakh,24.81
+936,Toyota Swift,2014,185100,Petrol,Manual,First,19.39 km/l,1418 CC,124.18 bhp,6.0,14.68 Lakh,10.61
+937,Tata XUV500,2018,64807,Diesel,Automatic,Second,22.4 km/l,2483 CC,169.83 bhp,5.0,32.2 Lakh,24.5
+938,Volkswagen Nexon,2017,54877,Petrol,Manual,Second,19.61 km/l,,129.21 bhp,7.0,24.4 Lakh,16.81
+939,Land Rover Fortuner,2007,48461,Diesel,Manual,First,13.04 km/l,3025 CC,262.48 bhp,6.0,29.59 Lakh,21.04
+940,Volkswagen Innova,2010,98474,Petrol,Manual,Second,12.42 km/l,1286 CC,107.28 bhp,5.0,25.11 Lakh,12.86
+941,Renault City,2012,176541,Diesel,Automatic,Second,27.96 km/l,2077 CC,172.85 bhp,6.0,36.08 Lakh,20.03
+942,BMW Ecosport,2016,88136,Diesel,Manual,Second,13.81 km/l,,249.9 bhp,4.0,48.27 Lakh,27.22
+943,Audi Creta,2017,25435,Petrol,Manual,Second,14.18 km/l,1340 CC,95.47 bhp,5.0,17.48 Lakh,11.44
+944,Ford Innova,2015,150263,Petrol,Automatic,First,,2335 CC,95.12 bhp,5.0,23.93 Lakh,16.63
+945,Honda Baleno,2016,89726,Electric,Manual,Second,11.07 km/l,2860 CC,221.37 bhp,4.0,31.72 Lakh,21.35
+946,Jeep Vento,2005,163458,Petrol,Manual,Second,19.16 km/l,950 CC,42.35 bhp,4.0,5.31 Lakh,3.2
+947,Volvo XUV500,2021,167793,Diesel,Manual,First,22.63 km/l,1873 CC,99.25 bhp,7.0,30.04 Lakh,15.28
+948,Volvo Duster,2020,59786,CNG,Automatic,First,25.29 km/kg,2038 CC,137.72 bhp,6.0,28.67 Lakh,18.75
+949,Volvo City,2015,18704,Diesel,Manual,First,23.65 km/l,1790 CC,112.03 bhp,5.0,32.02 Lakh,16.6
+950,Renault Creta,2017,61635,Diesel,Automatic,Second,11.25 km/l,3491 CC,142.39 bhp,6.0,42.27 Lakh,24.26
+951,Toyota Innova,2022,138195,Diesel,Automatic,First,,1171 CC,95.08 bhp,7.0,37.72 Lakh,17.99
+952,Toyota XUV500,2015,95710,CNG,Manual,Second,8.85 km/kg,1936 CC,162.51 bhp,5.0,19.46 Lakh,12.89
+953,BMW Swift,2016,67993,Diesel,Automatic,Third,8.39 km/l,3099 CC,229.62 bhp,4.0,48.99 Lakh,28.72
+954,Honda Vento,2010,117752,Diesel,Manual,Second,17.68 km/l,2900 CC,194.45 bhp,7.0,21.71 Lakh,15.65
+955,Nissan City,2013,161488,Petrol,Manual,Third,13.57 km/l,1953 CC,171.94 bhp,5.0,22.84 Lakh,14.26
+956,Maruti Fortuner,2020,137886,Electric,Manual,Fourth & Above,23.03 km/l,992 CC,45.63 bhp,5.0,11.29 Lakh,6.43
+957,Toyota Swift,2008,83537,Diesel,Manual,First,23.93 km/l,3438 CC,264.37 bhp,5.0,47.22 Lakh,24.1
+958,Tata Creta,2007,55258,Petrol,Manual,Second,27.7 km/l,1880 CC,,7.0,14.61 Lakh,9.88
+959,Hyundai Baleno,2020,152580,CNG,Manual,First,,,173.97 bhp,5.0,33.7 Lakh,22.52
+960,Mahindra City,2016,90166,Diesel,Manual,Third,9.06 km/l,997 CC,69.07 bhp,5.0,16.65 Lakh,8.91
+961,Ford Swift,2015,118710,Petrol,Automatic,First,16.18 km/l,2994 CC,230.1 bhp,5.0,44.59 Lakh,27.12
+962,Toyota Vento,2009,40699,Diesel,Manual,Fourth & Above,,2398 CC,,8.0,19.26 Lakh,11.11
+963,BMW Fortuner,2022,51335,Petrol,Automatic,Second,16.49 km/l,2400 CC,127.27 bhp,5.0,45.85 Lakh,22.34
+964,Mahindra Swift,2010,51806,CNG,Manual,Second,11.52 km/kg,1483 CC,99.23 bhp,5.0,17.77 Lakh,10.16
+965,Toyota Polo,2022,82853,Petrol,Manual,First,10.15 km/l,1132 CC,75.44 bhp,7.0,28.5 Lakh,15.1
+966,Skoda Fortuner,2010,199840,Diesel,Manual,First,19.46 km/l,2043 CC,146.85 bhp,5.0,29.46 Lakh,15.58
+967,BMW Creta,2008,40739,Diesel,Manual,Second,23.85 km/l,2221 CC,122.58 bhp,8.0,25.37 Lakh,
+968,Volvo Baleno,2016,39785,Petrol,Manual,First,23.44 km/l,2165 CC,145.11 bhp,7.0,30.55 Lakh,16.3
+969,Audi Vento,2006,168052,Electric,Automatic,Third,17.92 km/l,2621 CC,129.71 bhp,7.0,20.28 Lakh,14.93
+970,Jeep Nexon,2021,90016,Diesel,Automatic,First,19.49 km/l,3359 CC,165.75 bhp,5.0,41.0 Lakh,25.5
+971,Maruti XUV500,2015,137681,Petrol,Automatic,Second,19.36 km/l,3019 CC,207.79 bhp,5.0,52.11 Lakh,23.79
+972,Ford Duster,2015,71253,Diesel,Manual,First,23.21 km/l,2291 CC,170.16 bhp,7.0,27.72 Lakh,18.77
+973,Volkswagen Duster,2020,96128,CNG,Automatic,Second,9.05 km/kg,2571 CC,118.32 bhp,8.0,32.76 Lakh,17.92
+974,BMW Duster,2006,164213,Petrol,Manual,Second,23.62 km/l,2810 CC,129.65 bhp,5.0,28.86 Lakh,14.02
+975,Hyundai City,2006,166081,Petrol,Manual,First,20.81 km/l,3411 CC,232.85 bhp,7.0,36.08 Lakh,19.74
+976,Jeep Creta,2012,132581,Petrol,Automatic,First,12.36 km/l,3359 CC,179.72 bhp,5.0,34.86 Lakh,21.32
+977,Mahindra Vento,2017,115966,Petrol,Manual,First,,2012 CC,119.96 bhp,5.0,21.74 Lakh,15.84
+978,Land Rover Fortuner,2014,142854,Diesel,Manual,Second,10.39 km/l,1943 CC,116.65 bhp,5.0,24.95 Lakh,15.35
+979,Ford City,2012,104352,Diesel,Manual,Second,19.54 km/l,904 CC,44.23 bhp,7.0,4.13 Lakh,2.82
+980,Toyota Creta,2008,162005,Petrol,Manual,Second,24.68 km/l,1606 CC,64.35 bhp,5.0,23.88 Lakh,11.03
+981,Jeep XUV500,2019,82154,Petrol,Automatic,Second,15.36 km/l,1864 CC,154.07 bhp,5.0,41.59 Lakh,21.4
+982,Volvo Polo,2005,144379,Petrol,Manual,First,16.34 km/l,,127.87 bhp,8.0,17.26 Lakh,8.74
+983,Ford Vento,2015,113297,LPG,Automatic,First,28.55 km/kg,1120 CC,83.47 bhp,5.0,22.97 Lakh,13.57
+984,Hyundai Duster,2011,43346,Petrol,Manual,First,12.69 km/l,3182 CC,214.23 bhp,5.0,28.92 Lakh,20.67
+985,Volkswagen Swift,2021,117138,Electric,Manual,First,10.28 km/l,3111 CC,233.48 bhp,5.0,38.44 Lakh,24.96
+986,Mercedes Benz Nexon,2022,55772,Diesel,Manual,Fourth & Above,15.56 km/l,2300 CC,199.6 bhp,5.0,34.02 Lakh,22.18
+987,BMW Vento,2016,45149,Petrol,Manual,Third,24.41 km/l,3199 CC,234.43 bhp,6.0,42.83 Lakh,24.64
+988,BMW Ecosport,2013,91700,CNG,Manual,First,21.77 km/kg,2368 CC,126.11 bhp,7.0,24.44 Lakh,14.25
+989,Volvo Baleno,2009,163598,Diesel,Automatic,Second,17.15 km/l,2596 CC,177.9 bhp,5.0,31.81 Lakh,
+990,Mahindra Creta,2014,101758,Diesel,Automatic,Third,29.22 km/l,,144.05 bhp,7.0,31.23 Lakh,17.88
+991,Volkswagen Innova,2008,133447,Electric,Automatic,First,24.17 km/l,2718 CC,184.34 bhp,5.0,47.68 Lakh,21.79
+992,Mercedes Benz XUV500,2009,10695,Petrol,Automatic,First,9.36 km/l,2665 CC,175.57 bhp,5.0,26.63 Lakh,16.98
+993,Tata Polo,2014,44169,Petrol,Automatic,First,24.38 km/l,2205 CC,182.88 bhp,5.0,37.11 Lakh,20.02
+994,Hyundai XUV500,2015,52947,Diesel,Manual,Second,8.53 km/l,,167.25 bhp,4.0,30.21 Lakh,19.93
+995,Jeep Vento,2014,183296,Petrol,Automatic,Fourth & Above,22.31 km/l,2759 CC,136.4 bhp,5.0,35.52 Lakh,20.65
+996,Honda Innova,2012,50865,Petrol,Manual,Second,12.63 km/l,804 CC,,5.0,10.54 Lakh,7.12
+997,Mahindra Ecosport,2006,161625,Petrol,Manual,First,23.32 km/l,2881 CC,176.37 bhp,4.0,30.35 Lakh,16.84
+998,Mercedes Benz Fortuner,2012,109501,Petrol,Manual,First,14.82 km/l,,80.26 bhp,5.0,14.72 Lakh,9.57
+999,Volkswagen Swift,2020,65410,Diesel,Manual,Second,27.21 km/l,3198 CC,178.82 bhp,5.0,29.89 Lakh,22.42
+1000,Maruti Innova,2009,108754,Petrol,Manual,Third,,3430 CC,200.32 bhp,5.0,40.21 Lakh,19.77
+1001,Mahindra Creta,2007,95895,Diesel,Automatic,Second,21.63 km/l,3312 CC,194.68 bhp,7.0,35.98 Lakh,25.42
+1002,Mercedes Benz Duster,2016,160888,Diesel,Manual,Second,14.29 km/l,1147 CC,102.05 bhp,5.0,17.8 Lakh,10.91
+1003,Honda Ecosport,2017,191098,Petrol,Manual,First,28.18 km/l,2565 CC,141.58 bhp,5.0,32.22 Lakh,18.63
+1004,Tata Swift,2017,55705,Petrol,Manual,Third,25.18 km/l,924 CC,49.21 bhp,7.0,18.06 Lakh,10.69
+1005,Volvo Nexon,2014,197994,Diesel,Manual,Second,13.35 km/l,2613 CC,,7.0,27.85 Lakh,14.26
+1006,Ford Polo,2008,120700,Petrol,Manual,First,28.87 km/l,3204 CC,210.02 bhp,5.0,31.03 Lakh,16.89
+1007,Volkswagen Duster,2013,78914,Diesel,Manual,Second,,3374 CC,160.88 bhp,5.0,32.26 Lakh,20.6
+1008,Maruti Vento,2006,6881,CNG,Manual,First,22.34 km/kg,1297 CC,91.85 bhp,6.0,12.25 Lakh,9.1
+1009,Mahindra Innova,2005,175639,Petrol,Manual,First,,1976 CC,94.37 bhp,5.0,18.57 Lakh,9.33
+1010,Maruti Swift,2011,52365,Diesel,Automatic,First,8.5 km/l,852 CC,58.65 bhp,7.0,11.89 Lakh,7.35
+1011,Skoda Baleno,2021,84211,Diesel,Automatic,First,29.1 km/l,948 CC,77.09 bhp,6.0,28.91 Lakh,13.76
+1012,Renault City,2007,161078,Petrol,Manual,First,15.58 km/l,1302 CC,54.85 bhp,5.0,10.78 Lakh,6.51
+1013,BMW Baleno,2007,46198,CNG,Manual,First,12.18 km/kg,1669 CC,101.79 bhp,8.0,20.39 Lakh,10.48
+1014,Toyota Fortuner,2007,158903,CNG,Manual,Second,26.72 km/kg,1018 CC,64.19 bhp,5.0,9.57 Lakh,4.46
+1015,Volvo Baleno,2021,105649,Petrol,Automatic,First,23.46 km/l,2100 CC,167.06 bhp,5.0,41.0 Lakh,21.74
+1016,Honda Nexon,2011,152531,Diesel,Manual,First,9.91 km/l,3299 CC,209.14 bhp,7.0,37.92 Lakh,22.68
+1017,Hyundai Fortuner,2018,168515,LPG,Manual,First,10.57 km/kg,2930 CC,200.34 bhp,5.0,35.76 Lakh,19.75
+1018,Audi Ecosport,2021,178388,Electric,Automatic,Second,23.73 km/l,1537 CC,122.28 bhp,7.0,34.92 Lakh,19.52
+1019,Volvo Polo,2022,141949,Diesel,Manual,First,,3374 CC,229.39 bhp,8.0,48.16 Lakh,26.37
+1020,Renault Ecosport,2017,44553,Diesel,Manual,First,28.18 km/l,3251 CC,188.28 bhp,6.0,33.43 Lakh,23.34
+1021,Toyota City,2022,140994,Petrol,Manual,Third,24.31 km/l,1089 CC,48.23 bhp,5.0,15.74 Lakh,8.16
+1022,Toyota Creta,2008,127778,LPG,Automatic,Second,15.38 km/kg,3267 CC,249.91 bhp,5.0,37.22 Lakh,26.02
+1023,Maruti Polo,2005,122018,Petrol,Automatic,Third,15.98 km/l,1138 CC,95.09 bhp,5.0,9.85 Lakh,7.5
+1024,Ford Baleno,2022,140758,Diesel,Automatic,First,19.14 km/l,2493 CC,220.64 bhp,5.0,44.68 Lakh,23.99
+1025,Mercedes Benz XUV500,2005,37766,Petrol,Manual,First,15.94 km/l,2668 CC,230.33 bhp,5.0,27.01 Lakh,19.22
+1026,Mahindra Creta,2017,37006,Petrol,Manual,Second,25.24 km/l,1786 CC,142.65 bhp,7.0,29.86 Lakh,14.98
+1027,Skoda Polo,2014,36422,Petrol,Automatic,First,29.44 km/l,1758 CC,126.88 bhp,6.0,33.6 Lakh,16.16
+1028,BMW Polo,2015,121590,Electric,Automatic,First,20.86 km/l,2030 CC,,5.0,46.9 Lakh,21.81
+1029,Tata City,2013,17205,Petrol,Manual,First,17.81 km/l,2088 CC,128.63 bhp,5.0,27.35 Lakh,14.41
+1030,Renault Vento,2013,159599,Diesel,Automatic,Third,12.9 km/l,,195.69 bhp,7.0,40.69 Lakh,23.47
+1031,Skoda Baleno,2009,154515,Petrol,Manual,First,22.38 km/l,1172 CC,67.31 bhp,5.0,11.77 Lakh,7.28
+1032,Volkswagen City,2005,152596,Petrol,Manual,Third,23.08 km/l,2311 CC,130.19 bhp,5.0,21.95 Lakh,12.6
+1033,Hyundai Polo,2021,121477,Petrol,Automatic,Third,23.07 km/l,1330 CC,103.52 bhp,7.0,21.04 Lakh,14.3
+1034,Nissan Swift,2006,33202,Diesel,Manual,First,8.59 km/l,1723 CC,108.03 bhp,6.0,17.3 Lakh,10.72
+1035,Tata Creta,2017,182214,Petrol,Automatic,Second,27.78 km/l,822 CC,41.6 bhp,5.0,26.76 Lakh,13.75
+1036,Toyota City,2013,66692,Petrol,Manual,Second,15.44 km/l,2951 CC,147.84 bhp,7.0,27.04 Lakh,18.08
+1037,Volkswagen Vento,2008,25855,Petrol,Manual,Third,24.37 km/l,,86.28 bhp,5.0,11.12 Lakh,7.23
+1038,Land Rover Innova,2009,196444,Petrol,Automatic,First,24.72 km/l,1804 CC,133.29 bhp,8.0,33.15 Lakh,16.79
+1039,Jeep Ecosport,2015,30095,Electric,Automatic,Second,22.31 km/l,2696 CC,181.45 bhp,5.0,34.3 Lakh,23.49
+1040,Audi Polo,2007,174796,LPG,Manual,First,16.69 km/kg,1965 CC,117.99 bhp,4.0,18.79 Lakh,12.35
+1041,BMW Baleno,2016,54241,Petrol,Manual,Third,21.38 km/l,1613 CC,99.27 bhp,7.0,15.71 Lakh,11.94
+1042,Audi XUV500,2017,108119,Diesel,Manual,First,8.88 km/l,1454 CC,62.34 bhp,5.0,23.57 Lakh,12.1
+1043,Toyota Innova,2011,57003,CNG,Manual,First,24.76 km/kg,1582 CC,99.26 bhp,6.0,20.4 Lakh,10.99
+1044,Volvo Fortuner,2019,99837,Petrol,Automatic,Second,10.19 km/l,,251.6 bhp,7.0,56.61 Lakh,29.41
+1045,Volkswagen Duster,2011,99283,Diesel,Automatic,Third,16.73 km/l,807 CC,47.94 bhp,7.0,10.73 Lakh,7.19
+1046,Honda Vento,2012,152044,LPG,Manual,Second,10.28 km/kg,2514 CC,148.78 bhp,8.0,29.74 Lakh,15.5
+1047,Volkswagen XUV500,2009,128805,Petrol,Manual,First,26.42 km/l,1374 CC,56.04 bhp,5.0,13.9 Lakh,7.57
+1048,Mahindra Duster,2018,98846,Petrol,Manual,First,20.11 km/l,1711 CC,107.61 bhp,6.0,19.33 Lakh,11.86
+1049,Mercedes Benz Vento,2008,27927,Electric,Automatic,Fourth & Above,23.2 km/l,1317 CC,,5.0,14.92 Lakh,8.81
+1050,Audi Baleno,2014,125589,Diesel,Manual,Second,23.02 km/l,2341 CC,160.4 bhp,5.0,27.38 Lakh,15.12
+1051,Skoda Swift,2019,120657,Petrol,Manual,Third,,1282 CC,83.76 bhp,7.0,16.08 Lakh,9.22
+1052,Skoda Baleno,2022,71630,Petrol,Manual,First,10.92 km/l,3054 CC,250.43 bhp,5.0,55.84 Lakh,29.74
+1053,Tata Ecosport,2017,109428,Petrol,Manual,First,22.51 km/l,,95.2 bhp,5.0,15.92 Lakh,10.88
+1054,Honda Innova,2012,127035,Diesel,Manual,Second,20.65 km/l,1186 CC,66.62 bhp,5.0,13.42 Lakh,7.51
+1055,Ford Creta,2013,188419,Diesel,Manual,Third,8.68 km/l,1211 CC,79.7 bhp,5.0,16.1 Lakh,9.44
+1056,Skoda Vento,2020,131244,Electric,Automatic,First,12.43 km/l,2665 CC,199.84 bhp,8.0,38.91 Lakh,22.69
+1057,Nissan Baleno,2020,74518,Petrol,Automatic,Third,13.89 km/l,2193 CC,98.02 bhp,5.0,29.33 Lakh,17.03
+1058,Hyundai Creta,2011,181355,Diesel,Automatic,Second,9.6 km/l,2176 CC,154.61 bhp,5.0,43.14 Lakh,20.61
+1059,Maruti Ecosport,2018,86326,Diesel,Manual,First,15.8 km/l,2767 CC,237.5 bhp,7.0,48.7 Lakh,23.91
+1060,Mahindra Polo,2018,148277,Petrol,Manual,First,8.6 km/l,2159 CC,118.65 bhp,5.0,31.9 Lakh,17.09
+1061,Nissan Fortuner,2008,125243,Petrol,Manual,First,20.17 km/l,1705 CC,121.62 bhp,5.0,26.76 Lakh,13.76
+1062,Volvo Innova,2019,17748,Electric,Manual,Second,12.65 km/l,2112 CC,171.21 bhp,5.0,25.04 Lakh,18.71
+1063,BMW Ecosport,2007,157169,CNG,Automatic,First,14.31 km/kg,1762 CC,115.57 bhp,5.0,25.86 Lakh,13.13
+1064,Volkswagen Ecosport,2009,139164,Diesel,Manual,First,28.03 km/l,1764 CC,133.89 bhp,5.0,17.97 Lakh,10.34
+1065,Audi Baleno,2005,58311,Diesel,Manual,Third,19.06 km/l,2987 CC,165.93 bhp,7.0,25.34 Lakh,15.98
+1066,Volkswagen Swift,2007,27692,Petrol,Automatic,First,,,153.52 bhp,5.0,25.89 Lakh,18.16
+1067,Hyundai Duster,2019,129954,Diesel,Automatic,First,21.17 km/l,3147 CC,230.92 bhp,7.0,35.26 Lakh,25.78
+1068,BMW Fortuner,2012,159934,Diesel,Manual,First,12.44 km/l,1836 CC,138.2 bhp,7.0,21.63 Lakh,16.14
+1069,Maruti Innova,2008,135035,Diesel,Manual,Second,9.64 km/l,1463 CC,127.06 bhp,6.0,18.21 Lakh,12.6
+1070,Nissan Polo,2006,84507,Electric,Manual,Second,8.46 km/l,1624 CC,83.22 bhp,4.0,13.42 Lakh,10.11
+1071,Mahindra Polo,2014,85152,Diesel,Manual,First,28.93 km/l,2687 CC,170.39 bhp,5.0,36.07 Lakh,18.41
+1072,Volkswagen City,2008,9926,Petrol,Manual,Second,23.94 km/l,3247 CC,170.55 bhp,5.0,25.78 Lakh,16.92
+1073,Mahindra Ecosport,2007,8969,Diesel,Manual,Second,25.6 km/l,1791 CC,78.81 bhp,7.0,18.29 Lakh,11.21
+1074,Honda Vento,2006,40733,Petrol,Automatic,First,29.58 km/l,1932 CC,,5.0,28.99 Lakh,14.21
+1075,Volvo Swift,2021,74855,Petrol,Manual,First,28.5 km/l,2996 CC,175.88 bhp,5.0,32.33 Lakh,23.04
+1076,Ford Fortuner,2017,46743,Petrol,Manual,First,24.21 km/l,2539 CC,135.89 bhp,5.0,37.43 Lakh,18.24
+1077,Renault Baleno,2009,135193,Petrol,Manual,First,23.27 km/l,3154 CC,173.0 bhp,5.0,35.79 Lakh,19.08
+1078,Skoda Polo,2013,175948,Diesel,Manual,Second,15.41 km/l,1883 CC,109.25 bhp,5.0,25.42 Lakh,15.81
+1079,Volkswagen Innova,2010,112445,Diesel,Automatic,Second,10.29 km/l,,110.37 bhp,5.0,16.21 Lakh,11.53
+1080,Mahindra City,2009,25323,Diesel,Manual,First,,820 CC,64.9 bhp,5.0,7.93 Lakh,5.74
+1081,Jeep Innova,2014,21428,Diesel,Manual,First,20.68 km/l,3229 CC,140.69 bhp,5.0,33.93 Lakh,21.18
+1082,Honda Swift,2012,39578,Petrol,Manual,First,28.95 km/l,3092 CC,,5.0,33.85 Lakh,23.73
+1083,Honda Vento,2011,91486,Diesel,Automatic,Second,17.74 km/l,2725 CC,195.29 bhp,6.0,32.9 Lakh,21.35
+1084,Jeep City,2011,69140,Petrol,Manual,First,23.2 km/l,2272 CC,192.05 bhp,5.0,23.1 Lakh,17.14
+1085,Toyota City,2010,112325,Petrol,Automatic,Second,20.65 km/l,1899 CC,108.41 bhp,5.0,28.34 Lakh,15.44
+1086,Audi Duster,2007,88829,Diesel,Manual,First,11.89 km/l,3437 CC,217.31 bhp,5.0,29.66 Lakh,20.73
+1087,Ford Fortuner,2019,11364,Petrol,Manual,Second,21.03 km/l,1189 CC,100.84 bhp,5.0,22.98 Lakh,11.6
+1088,Hyundai City,2008,133867,Petrol,Manual,Third,19.88 km/l,3415 CC,183.14 bhp,7.0,30.82 Lakh,20.6
+1089,Mercedes Benz Nexon,2016,171421,Diesel,Automatic,First,18.87 km/l,2154 CC,184.76 bhp,5.0,42.26 Lakh,20.94
+1090,Renault Duster,2010,136763,Diesel,Automatic,First,,3106 CC,252.91 bhp,6.0,34.93 Lakh,23.75
+1091,Honda Duster,2008,100598,Petrol,Manual,Fourth & Above,11.61 km/l,1225 CC,109.06 bhp,7.0,18.28 Lakh,9.38
+1092,Volvo Swift,2019,181968,Electric,Manual,First,18.2 km/l,2525 CC,141.94 bhp,7.0,32.41 Lakh,20.26
+1093,Mercedes Benz Nexon,2013,62062,Diesel,Manual,Second,21.32 km/l,1829 CC,94.72 bhp,5.0,23.85 Lakh,13.07
+1094,Maruti Creta,2009,149933,CNG,Manual,First,,805 CC,45.52 bhp,5.0,9.97 Lakh,7.47
+1095,Skoda Innova,2017,93302,Petrol,Manual,Second,18.75 km/l,990 CC,86.86 bhp,6.0,15.92 Lakh,9.12
+1096,Renault Vento,2022,68928,Diesel,Automatic,First,9.71 km/l,947 CC,53.65 bhp,5.0,20.12 Lakh,14.03
+1097,Tata XUV500,2009,46347,CNG,Automatic,Fourth & Above,,1204 CC,82.19 bhp,7.0,16.94 Lakh,9.75
+1098,Mahindra Innova,2020,8121,Diesel,Manual,Second,15.06 km/l,1057 CC,63.61 bhp,6.0,11.85 Lakh,8.3
+1099,Hyundai City,2018,88793,Diesel,Manual,Second,17.23 km/l,2937 CC,175.66 bhp,6.0,33.17 Lakh,19.59
+1100,Toyota Vento,2020,33164,Petrol,Automatic,Second,21.07 km/l,1623 CC,80.61 bhp,5.0,21.55 Lakh,15.4
+1101,Tata Polo,2019,30491,Petrol,Automatic,Second,26.99 km/l,809 CC,54.08 bhp,6.0,18.98 Lakh,12.67
+1102,Jeep Creta,2008,64222,Diesel,Manual,First,11.5 km/l,1910 CC,157.52 bhp,6.0,26.19 Lakh,14.27
+1103,BMW Polo,2011,159237,Petrol,Manual,Third,,1637 CC,,7.0,20.18 Lakh,9.26
+1104,Tata Nexon,2020,8748,CNG,Manual,Fourth & Above,17.88 km/kg,1787 CC,150.93 bhp,4.0,25.84 Lakh,15.16
+1105,Volkswagen Polo,2012,31553,Petrol,Manual,First,,,104.34 bhp,4.0,22.93 Lakh,11.95
+1106,Volvo Baleno,2021,121547,Electric,Manual,Third,20.14 km/l,829 CC,58.72 bhp,5.0,19.59 Lakh,10.97
+1107,Toyota Fortuner,2020,65380,LPG,Manual,Second,26.33 km/kg,2975 CC,212.1 bhp,5.0,41.58 Lakh,23.78
+1108,Audi Innova,2014,49331,Petrol,Manual,Second,25.65 km/l,3268 CC,179.13 bhp,5.0,26.05 Lakh,19.18
+1109,Toyota XUV500,2014,125617,Petrol,Manual,First,10.2 km/l,1878 CC,114.1 bhp,7.0,20.8 Lakh,14.55
+1110,Renault Baleno,2006,44560,CNG,Manual,First,28.55 km/kg,3152 CC,252.05 bhp,5.0,49.23 Lakh,23.5
+1111,Mahindra Swift,2013,58865,Electric,Manual,First,10.43 km/l,1345 CC,74.4 bhp,7.0,19.61 Lakh,11.75
+1112,Hyundai XUV500,2021,182758,Petrol,Automatic,First,21.96 km/l,1928 CC,122.43 bhp,4.0,33.07 Lakh,17.85
+1113,Renault Polo,2015,80910,Petrol,Automatic,Second,22.79 km/l,,81.76 bhp,5.0,27.57 Lakh,15.53
+1114,Toyota City,2014,140747,Diesel,Manual,First,22.96 km/l,2322 CC,178.05 bhp,4.0,28.01 Lakh,17.07
+1115,Volvo Creta,2021,82986,Diesel,Manual,First,13.84 km/l,2869 CC,174.68 bhp,5.0,33.08 Lakh,20.06
+1116,BMW Ecosport,2008,15068,Petrol,Automatic,Fourth & Above,15.27 km/l,3238 CC,214.58 bhp,7.0,45.93 Lakh,25.52
+1117,Audi XUV500,2020,59460,Diesel,Manual,First,20.07 km/l,1416 CC,64.76 bhp,5.0,17.31 Lakh,12.13
+1118,Ford Polo,2019,105766,Petrol,Manual,First,,948 CC,84.93 bhp,5.0,20.66 Lakh,12.53
+1119,Toyota Creta,2009,51418,Petrol,Manual,First,8.45 km/l,2611 CC,143.93 bhp,5.0,23.3 Lakh,13.69
+1120,Land Rover Vento,2010,31206,Petrol,Manual,First,20.37 km/l,3146 CC,,7.0,48.02 Lakh,21.96
+1121,Volvo Innova,2021,133180,Petrol,Manual,Second,18.24 km/l,971 CC,67.06 bhp,5.0,17.99 Lakh,11.13
+1122,Mahindra Duster,2005,5287,Petrol,Automatic,Second,22.45 km/l,,67.05 bhp,5.0,12.11 Lakh,6.44
+1123,Ford Fortuner,2008,27337,Diesel,Manual,Second,11.23 km/l,,77.94 bhp,4.0,15.09 Lakh,10.6
+1124,Jeep Creta,2021,156738,Petrol,Manual,First,26.5 km/l,2610 CC,203.05 bhp,5.0,29.5 Lakh,21.71
+1125,Toyota City,2013,137233,Petrol,Automatic,Second,11.22 km/l,3054 CC,180.57 bhp,5.0,48.09 Lakh,23.07
+1126,Ford Nexon,2006,105667,Petrol,Manual,First,27.61 km/l,1252 CC,75.82 bhp,7.0,12.37 Lakh,6.32
+1127,Ford City,2012,95071,Electric,Manual,First,17.89 km/l,2218 CC,163.32 bhp,5.0,22.88 Lakh,14.43
+1128,Toyota Creta,2019,103064,Petrol,Manual,First,,1553 CC,123.02 bhp,5.0,27.5 Lakh,15.68
+1129,Hyundai City,2011,174823,Petrol,Manual,First,27.72 km/l,1808 CC,132.6 bhp,5.0,19.51 Lakh,13.72
+1130,Volvo Innova,2010,111511,Diesel,Manual,First,14.6 km/l,1933 CC,164.29 bhp,5.0,29.38 Lakh,15.17
+1131,Mercedes Benz City,2005,150830,Electric,Manual,First,12.0 km/l,2025 CC,109.87 bhp,5.0,14.25 Lakh,10.45
+1132,Volkswagen XUV500,2019,8178,Petrol,Manual,Fourth & Above,17.81 km/l,967 CC,82.22 bhp,8.0,21.87 Lakh,11.04
+1133,BMW Duster,2011,36831,Diesel,Automatic,First,13.38 km/l,885 CC,,7.0,18.3 Lakh,10.21
+1134,Skoda City,2021,138248,Diesel,Manual,First,19.61 km/l,2477 CC,180.76 bhp,7.0,30.31 Lakh,19.54
+1135,Land Rover Duster,2006,108306,Diesel,Manual,First,14.06 km/l,2782 CC,187.46 bhp,7.0,37.71 Lakh,18.16
+1136,BMW Polo,2013,169726,Petrol,Manual,Second,27.02 km/l,1648 CC,106.68 bhp,5.0,26.86 Lakh,12.28
+1137,Volvo Swift,2013,162699,Diesel,Manual,First,21.36 km/l,2286 CC,126.98 bhp,5.0,22.37 Lakh,14.63
+1138,Volkswagen Innova,2017,188622,Petrol,Manual,Third,8.01 km/l,1241 CC,80.9 bhp,4.0,16.61 Lakh,8.2
+1139,Audi Swift,2010,117025,Diesel,Automatic,Fourth & Above,25.72 km/l,1070 CC,51.45 bhp,5.0,17.89 Lakh,9.06
+1140,Jeep Polo,2010,180982,Diesel,Manual,First,15.26 km/l,2400 CC,140.32 bhp,5.0,31.62 Lakh,16.03
+1141,Ford Innova,2007,95417,Petrol,Manual,First,15.04 km/l,1143 CC,51.36 bhp,5.0,13.79 Lakh,6.38
+1142,Nissan Creta,2021,194323,Diesel,Automatic,First,16.43 km/l,2006 CC,137.6 bhp,6.0,30.14 Lakh,17.34
+1143,Renault Creta,2021,171494,Petrol,Manual,Second,21.87 km/l,,150.04 bhp,7.0,44.85 Lakh,23.52
+1144,Jeep Duster,2016,16984,Diesel,Manual,First,17.73 km/l,,160.43 bhp,6.0,47.2 Lakh,23.12
+1145,Honda Polo,2020,94312,Diesel,Automatic,First,21.83 km/l,2057 CC,91.07 bhp,7.0,29.19 Lakh,16.86
+1146,Tata Duster,2019,197458,Petrol,Automatic,First,11.23 km/l,3091 CC,182.57 bhp,5.0,48.31 Lakh,27.87
+1147,Mahindra Fortuner,2017,88291,Petrol,Automatic,Second,29.34 km/l,2332 CC,191.45 bhp,4.0,32.88 Lakh,20.72
+1148,Volvo City,2005,12135,LPG,Manual,First,24.05 km/kg,1066 CC,90.98 bhp,6.0,10.29 Lakh,5.14
+1149,Honda Ecosport,2021,5320,Petrol,Manual,First,13.5 km/l,2453 CC,106.94 bhp,5.0,29.3 Lakh,15.28
+1150,Renault Fortuner,2007,157756,Petrol,Automatic,Second,23.93 km/l,,121.36 bhp,5.0,23.73 Lakh,13.91
+1151,Toyota City,2019,191985,Petrol,Manual,Second,20.65 km/l,3048 CC,226.22 bhp,5.0,35.71 Lakh,21.29
+1152,Maruti Innova,2008,93774,Diesel,Manual,Third,10.4 km/l,1038 CC,69.22 bhp,5.0,8.62 Lakh,6.31
+1153,Skoda Duster,2008,157961,Diesel,Automatic,First,11.92 km/l,,125.72 bhp,5.0,24.2 Lakh,18.53
+1154,Volkswagen Innova,2022,103071,Petrol,Manual,Second,8.91 km/l,2238 CC,115.67 bhp,5.0,26.0 Lakh,14.64
+1155,Honda Baleno,2021,184971,Petrol,Automatic,Second,25.8 km/l,3331 CC,214.79 bhp,5.0,44.42 Lakh,26.51
+1156,Renault Baleno,2015,146842,Petrol,Manual,First,20.14 km/l,2260 CC,134.57 bhp,6.0,28.73 Lakh,14.25
+1157,Honda Baleno,2007,175393,Petrol,Manual,Second,14.97 km/l,3093 CC,,5.0,27.95 Lakh,15.63
+1158,Volvo Innova,2012,114863,Petrol,Manual,First,10.78 km/l,2681 CC,191.1 bhp,5.0,39.6 Lakh,18.48
+1159,Mahindra City,2018,46777,Diesel,Automatic,Third,,2999 CC,194.22 bhp,5.0,34.55 Lakh,23.4
+1160,Honda Baleno,2005,51250,Petrol,Manual,First,19.56 km/l,2215 CC,119.08 bhp,5.0,25.55 Lakh,11.66
+1161,Volkswagen Polo,2018,78034,Petrol,Manual,Second,23.44 km/l,3058 CC,,6.0,36.16 Lakh,23.06
+1162,Audi Nexon,2006,109940,Petrol,Automatic,First,29.34 km/l,1166 CC,91.84 bhp,7.0,23.05 Lakh,12.27
+1163,Honda City,2008,45130,Electric,Automatic,Fourth & Above,17.57 km/l,2393 CC,191.64 bhp,6.0,33.33 Lakh,19.03
+1164,Audi Baleno,2010,185418,LPG,Automatic,First,,885 CC,64.14 bhp,5.0,14.89 Lakh,9.17
+1165,Volvo Vento,2005,138609,Diesel,Manual,Fourth & Above,16.14 km/l,2536 CC,160.75 bhp,5.0,22.29 Lakh,15.64
+1166,Honda Creta,2021,20216,Petrol,Manual,Third,26.19 km/l,2457 CC,169.01 bhp,5.0,25.68 Lakh,18.07
+1167,Tata Creta,2012,89149,Petrol,Automatic,First,11.44 km/l,2841 CC,,5.0,39.99 Lakh,20.61
+1168,Ford Fortuner,2005,8009,Petrol,Manual,Third,15.56 km/l,3293 CC,152.56 bhp,5.0,26.32 Lakh,16.05
+1169,Toyota Creta,2009,94904,Petrol,Manual,Fourth & Above,23.95 km/l,1419 CC,84.12 bhp,5.0,22.5 Lakh,10.39
+1170,Land Rover City,2020,165399,Diesel,Manual,First,8.35 km/l,3151 CC,209.59 bhp,5.0,41.99 Lakh,26.36
+1171,Renault XUV500,2010,150281,Diesel,Automatic,First,14.37 km/l,931 CC,65.12 bhp,6.0,17.87 Lakh,8.18
+1172,Audi Duster,2012,184515,CNG,Manual,Second,22.11 km/kg,1703 CC,147.8 bhp,5.0,23.49 Lakh,15.82
+1173,Honda City,2017,20029,Diesel,Automatic,First,12.09 km/l,1787 CC,140.93 bhp,6.0,21.75 Lakh,15.62
+1174,Mahindra Nexon,2020,193069,Petrol,Manual,First,14.66 km/l,2021 CC,,5.0,23.67 Lakh,14.97
+1175,Toyota City,2007,107171,Diesel,Manual,First,18.69 km/l,2894 CC,140.96 bhp,5.0,33.59 Lakh,16.02
+1176,Nissan Ecosport,2016,119456,Petrol,Manual,First,17.28 km/l,2563 CC,115.4 bhp,8.0,24.47 Lakh,13.83
+1177,Maruti Duster,2020,67559,Petrol,Manual,First,10.33 km/l,2026 CC,,8.0,23.36 Lakh,16.43
+1178,Maruti Vento,2015,69892,Diesel,Manual,First,28.64 km/l,2084 CC,156.94 bhp,5.0,22.25 Lakh,15.01
+1179,Jeep Creta,2014,75409,Petrol,Manual,Third,8.97 km/l,1489 CC,132.99 bhp,5.0,17.62 Lakh,11.15
+1180,Nissan Duster,2008,144707,Petrol,Manual,Second,24.49 km/l,1847 CC,122.09 bhp,5.0,14.37 Lakh,7.85
+1181,Renault Creta,2016,38065,Petrol,Automatic,First,9.57 km/l,1486 CC,120.84 bhp,5.0,24.45 Lakh,15.29
+1182,Jeep Fortuner,2006,125544,Diesel,Automatic,Second,18.28 km/l,1585 CC,109.08 bhp,7.0,24.02 Lakh,12.18
+1183,Maruti Duster,2009,112340,Diesel,Automatic,Second,11.86 km/l,1139 CC,,8.0,20.48 Lakh,11.04
+1184,Ford Baleno,2012,38783,Petrol,Manual,Fourth & Above,11.1 km/l,1211 CC,92.1 bhp,5.0,22.51 Lakh,10.79
+1185,Ford Creta,2011,39152,Diesel,Manual,First,10.77 km/l,,201.72 bhp,5.0,29.19 Lakh,16.67
+1186,Hyundai Vento,2018,63741,Petrol,Manual,First,17.96 km/l,1085 CC,74.06 bhp,5.0,15.33 Lakh,9.59
+1187,Nissan Baleno,2007,112049,Petrol,Automatic,Third,19.34 km/l,1909 CC,145.37 bhp,5.0,42.26 Lakh,19.24
+1188,Ford Swift,2022,187574,Diesel,Automatic,Third,10.93 km/l,1649 CC,100.56 bhp,7.0,29.5 Lakh,18.21
+1189,Audi Innova,2020,34092,Diesel,Automatic,Second,29.55 km/l,1229 CC,55.09 bhp,7.0,23.74 Lakh,14.08
+1190,Honda Innova,2022,153725,Electric,Manual,Second,13.67 km/l,2404 CC,100.97 bhp,5.0,30.71 Lakh,
+1191,Ford Vento,2020,176541,Petrol,Manual,First,18.09 km/l,830 CC,53.08 bhp,5.0,11.94 Lakh,8.65
+1192,Tata Ecosport,2012,91483,Diesel,Manual,Second,12.76 km/l,1402 CC,98.09 bhp,5.0,11.63 Lakh,7.06
+1193,Toyota Swift,2005,126585,Diesel,Manual,First,18.87 km/l,1239 CC,54.44 bhp,4.0,9.12 Lakh,6.62
+1194,Hyundai Fortuner,2021,64754,LPG,Manual,First,24.63 km/kg,1784 CC,,7.0,23.38 Lakh,16.4
+1195,Audi Vento,2016,166050,Petrol,Automatic,Third,19.46 km/l,2172 CC,121.85 bhp,5.0,20.25 Lakh,15.53
+1196,Renault Baleno,2015,92592,Diesel,Manual,First,14.28 km/l,2718 CC,185.2 bhp,5.0,23.53 Lakh,17.98
+1197,Jeep Innova,2009,99543,Diesel,Manual,First,13.46 km/l,1211 CC,65.3 bhp,5.0,12.07 Lakh,7.35
+1198,Skoda Innova,2016,48169,Petrol,Manual,Third,24.7 km/l,1327 CC,59.43 bhp,7.0,19.84 Lakh,9.78
+1199,Honda Innova,2021,184359,Diesel,Automatic,First,10.6 km/l,1109 CC,53.5 bhp,5.0,21.56 Lakh,11.79
+1200,Mahindra Baleno,2010,59745,Petrol,Manual,Fourth & Above,16.14 km/l,2611 CC,127.15 bhp,7.0,25.77 Lakh,13.77
+1201,Maruti Polo,2005,115168,Diesel,Automatic,Fourth & Above,11.33 km/l,,177.49 bhp,7.0,28.19 Lakh,15.95
+1202,Honda Vento,2009,118985,CNG,Automatic,Second,13.68 km/kg,,153.86 bhp,7.0,38.98 Lakh,19.13
+1203,Jeep City,2018,10543,Diesel,Manual,First,11.36 km/l,3284 CC,248.71 bhp,5.0,55.18 Lakh,26.37
+1204,Hyundai Fortuner,2009,192464,Diesel,Manual,First,27.51 km/l,,,5.0,20.79 Lakh,10.07
+1205,Mahindra Innova,2005,26067,Diesel,Manual,First,24.1 km/l,1462 CC,,5.0,20.23 Lakh,9.96
+1206,Toyota Creta,2022,56033,Petrol,Manual,First,,1164 CC,62.44 bhp,5.0,12.27 Lakh,8.38
+1207,Audi Vento,2020,50256,Petrol,Automatic,First,12.94 km/l,1722 CC,82.52 bhp,5.0,30.98 Lakh,16.89
+1208,Skoda Nexon,2013,158263,Diesel,Automatic,Fourth & Above,19.22 km/l,2960 CC,126.1 bhp,5.0,35.22 Lakh,19.31
+1209,Tata Baleno,2009,91803,Petrol,Manual,First,19.46 km/l,,,5.0,9.43 Lakh,5.31
+1210,Audi Polo,2006,123843,Petrol,Manual,Second,20.99 km/l,1972 CC,146.33 bhp,7.0,22.91 Lakh,13.22
+1211,Volvo Vento,2019,33992,Diesel,Manual,First,9.32 km/l,,88.57 bhp,4.0,17.49 Lakh,12.67
+1212,BMW Fortuner,2011,53803,Petrol,Manual,Second,29.4 km/l,1735 CC,90.63 bhp,5.0,14.21 Lakh,10.21
+1213,Tata Polo,2008,114975,Petrol,Manual,Third,18.24 km/l,,,7.0,18.56 Lakh,8.79
+1214,Tata Fortuner,2005,199549,Diesel,Manual,First,28.38 km/l,2082 CC,143.97 bhp,7.0,21.9 Lakh,11.73
+1215,Renault Vento,2017,149282,Petrol,Manual,First,8.22 km/l,2012 CC,87.47 bhp,7.0,16.65 Lakh,10.84
+1216,Maruti City,2011,31270,LPG,Automatic,Second,13.45 km/kg,1105 CC,46.83 bhp,6.0,10.15 Lakh,6.54
+1217,BMW Nexon,2019,198080,CNG,Manual,Second,10.29 km/kg,,94.77 bhp,7.0,28.68 Lakh,15.51
+1218,Tata Fortuner,2018,141269,Diesel,Manual,Second,24.93 km/l,1401 CC,122.02 bhp,5.0,22.43 Lakh,13.46
+1219,Volkswagen Polo,2022,12452,Petrol,Manual,First,15.04 km/l,,263.15 bhp,5.0,45.88 Lakh,27.03
+1220,Toyota Polo,2014,46486,Diesel,Automatic,First,26.49 km/l,3003 CC,246.99 bhp,4.0,32.67 Lakh,
+1221,Honda Fortuner,2013,19859,Diesel,Manual,Fourth & Above,26.31 km/l,1511 CC,,4.0,18.12 Lakh,
+1222,Maruti XUV500,2012,163308,Diesel,Manual,Third,22.69 km/l,2265 CC,147.82 bhp,5.0,24.79 Lakh,14.99
+1223,Skoda Vento,2014,167971,Petrol,Manual,First,22.65 km/l,1202 CC,62.95 bhp,5.0,15.15 Lakh,7.85
+1224,Maruti XUV500,2021,37083,Diesel,Automatic,Third,23.4 km/l,1413 CC,84.88 bhp,5.0,20.11 Lakh,14.97
+1225,BMW Ecosport,2006,72708,Diesel,Manual,First,22.82 km/l,3470 CC,263.52 bhp,5.0,37.83 Lakh,23.63
+1226,Tata Vento,2010,116462,Diesel,Automatic,First,16.51 km/l,2601 CC,217.97 bhp,4.0,47.43 Lakh,24.63
+1227,Hyundai Fortuner,2009,152735,Diesel,Automatic,First,23.02 km/l,3450 CC,,7.0,50.02 Lakh,24.85
+1228,Renault Swift,2013,98076,Diesel,Automatic,First,27.74 km/l,976 CC,65.17 bhp,4.0,17.17 Lakh,11.67
+1229,Skoda Fortuner,2009,24053,Diesel,Manual,Second,15.32 km/l,1248 CC,108.06 bhp,6.0,22.13 Lakh,11.3
+1230,Ford XUV500,2022,147157,Petrol,Manual,First,28.79 km/l,1542 CC,69.97 bhp,5.0,24.58 Lakh,11.38
+1231,Honda City,2013,166636,Diesel,Manual,First,8.3 km/l,2364 CC,196.48 bhp,7.0,38.37 Lakh,18.13
+1232,Volkswagen Fortuner,2021,94745,Petrol,Automatic,Second,15.68 km/l,2778 CC,133.25 bhp,7.0,40.69 Lakh,20.24
+1233,Honda Fortuner,2021,195167,Petrol,Manual,Second,10.91 km/l,3148 CC,202.08 bhp,6.0,43.93 Lakh,22.63
+1234,Land Rover City,2016,74517,Petrol,Manual,Second,10.79 km/l,,56.32 bhp,6.0,12.23 Lakh,8.09
+1235,Renault Fortuner,2011,157225,Diesel,Automatic,Third,25.94 km/l,1550 CC,108.73 bhp,4.0,23.62 Lakh,12.63
+1236,Tata Innova,2007,141319,Petrol,Manual,First,28.2 km/l,1668 CC,113.31 bhp,8.0,20.5 Lakh,10.91
+1237,Renault Swift,2014,146625,Diesel,Manual,Second,25.11 km/l,1013 CC,59.77 bhp,7.0,14.46 Lakh,8.68
+1238,Land Rover Creta,2006,156883,Diesel,Manual,Second,29.49 km/l,2417 CC,201.01 bhp,7.0,26.05 Lakh,14.94
+1239,Mahindra Swift,2007,142207,Petrol,Manual,Second,12.76 km/l,2463 CC,179.78 bhp,6.0,30.43 Lakh,15.81
+1240,Toyota Baleno,2020,141645,Petrol,Automatic,First,11.1 km/l,3330 CC,253.28 bhp,5.0,61.47 Lakh,28.5
+1241,Tata Nexon,2006,84267,Petrol,Manual,First,19.46 km/l,2397 CC,113.94 bhp,7.0,16.1 Lakh,10.28
+1242,Tata Fortuner,2014,143261,CNG,Manual,Third,26.24 km/kg,2980 CC,250.79 bhp,5.0,33.98 Lakh,22.33
+1243,Ford Innova,2010,85077,Diesel,Manual,First,8.88 km/l,2472 CC,119.53 bhp,5.0,28.55 Lakh,15.5
+1244,Nissan Vento,2015,179718,Diesel,Automatic,Third,29.9 km/l,1311 CC,67.04 bhp,5.0,18.97 Lakh,13.38
+1245,Ford Fortuner,2011,81623,Petrol,Automatic,Second,21.25 km/l,3058 CC,141.9 bhp,7.0,31.8 Lakh,17.43
+1246,Renault XUV500,2019,136004,Diesel,Manual,Second,29.54 km/l,1786 CC,110.76 bhp,5.0,20.84 Lakh,15.1
+1247,Jeep Innova,2010,58687,CNG,Manual,Third,16.03 km/kg,1052 CC,88.77 bhp,5.0,10.78 Lakh,6.19
+1248,Hyundai City,2013,73312,Diesel,Manual,Second,,837 CC,,5.0,10.8 Lakh,5.81
+1249,Mahindra Innova,2016,112615,Diesel,Automatic,First,24.55 km/l,1428 CC,83.81 bhp,7.0,18.31 Lakh,13.43
+1250,Land Rover Baleno,2007,135976,Petrol,Manual,Second,25.44 km/l,,146.99 bhp,5.0,20.42 Lakh,13.74
+1251,Honda City,2019,32564,Petrol,Automatic,Third,13.13 km/l,2525 CC,179.0 bhp,5.0,35.66 Lakh,22.26
+1252,Hyundai Ecosport,2006,33835,Petrol,Manual,First,28.46 km/l,2893 CC,224.44 bhp,4.0,29.34 Lakh,17.98
+1253,Tata Creta,2006,197659,Petrol,Manual,First,,2277 CC,115.44 bhp,7.0,19.91 Lakh,10.43
+1254,Honda Duster,2007,12697,Petrol,Manual,First,8.4 km/l,2501 CC,189.64 bhp,8.0,30.44 Lakh,17.14
+1255,BMW Innova,2010,85165,Petrol,Automatic,Third,10.83 km/l,1104 CC,56.72 bhp,7.0,13.97 Lakh,8.5
+1256,Land Rover Polo,2019,153118,Petrol,Manual,First,18.91 km/l,2538 CC,226.81 bhp,5.0,37.25 Lakh,21.84
+1257,Ford XUV500,2014,62823,LPG,Automatic,Second,18.14 km/kg,3080 CC,209.42 bhp,7.0,33.67 Lakh,25.67
+1258,Maruti Fortuner,2013,189442,Diesel,Manual,First,23.58 km/l,1044 CC,78.07 bhp,5.0,18.72 Lakh,9.39
+1259,Hyundai XUV500,2005,14615,Diesel,Manual,First,,2544 CC,,5.0,20.25 Lakh,15.15
+1260,Honda Swift,2020,141132,Diesel,Manual,Second,22.19 km/l,3005 CC,157.86 bhp,5.0,39.25 Lakh,19.18
+1261,Volkswagen Duster,2010,135499,Petrol,Automatic,First,21.56 km/l,1824 CC,85.7 bhp,5.0,21.42 Lakh,11.99
+1262,Audi Swift,2013,81436,Diesel,Manual,Second,13.14 km/l,1016 CC,60.46 bhp,7.0,14.29 Lakh,8.05
+1263,Volkswagen Ecosport,2008,196591,Petrol,Automatic,Second,19.93 km/l,1306 CC,70.79 bhp,5.0,24.93 Lakh,12.89
+1264,Skoda Duster,2006,125562,Diesel,Automatic,Third,12.89 km/l,1560 CC,119.57 bhp,5.0,23.99 Lakh,11.57
+1265,Toyota Duster,2008,76117,Petrol,Automatic,First,11.23 km/l,3428 CC,155.75 bhp,5.0,44.75 Lakh,20.83
+1266,Tata Swift,2005,197230,Electric,Manual,Third,20.61 km/l,1853 CC,143.8 bhp,4.0,25.1 Lakh,14.03
+1267,Honda City,2014,39782,Petrol,Automatic,Second,29.5 km/l,3474 CC,146.9 bhp,5.0,32.07 Lakh,22.34
+1268,Honda Baleno,2019,83533,Petrol,Automatic,Third,13.21 km/l,3367 CC,168.69 bhp,5.0,54.51 Lakh,26.07
+1269,Audi Swift,2020,194327,LPG,Manual,First,15.82 km/kg,2704 CC,215.23 bhp,5.0,34.23 Lakh,25.61
+1270,Jeep XUV500,2008,77684,Petrol,Manual,Second,13.64 km/l,1074 CC,82.85 bhp,6.0,16.23 Lakh,8.01
+1271,Jeep City,2006,192990,Diesel,Manual,Third,13.86 km/l,1291 CC,82.39 bhp,6.0,15.83 Lakh,8.28
+1272,Renault XUV500,2017,84558,Diesel,Manual,Third,16.89 km/l,1626 CC,,7.0,26.11 Lakh,12.35
+1273,Honda Baleno,2005,86422,Diesel,Manual,First,23.44 km/l,1750 CC,123.37 bhp,5.0,19.73 Lakh,9.36
+1274,Skoda Ecosport,2021,161328,Electric,Manual,First,8.85 km/l,1978 CC,119.35 bhp,7.0,18.57 Lakh,13.78
+1275,Hyundai Fortuner,2017,166077,Electric,Manual,First,29.06 km/l,1900 CC,106.07 bhp,7.0,26.14 Lakh,14.14
+1276,Honda Baleno,2008,11638,Petrol,Manual,First,9.02 km/l,2436 CC,175.44 bhp,7.0,21.66 Lakh,15.34
+1277,BMW Nexon,2011,42419,Diesel,Manual,First,27.39 km/l,2255 CC,139.43 bhp,5.0,22.51 Lakh,16.42
+1278,Ford Vento,2021,38377,Diesel,Manual,First,27.68 km/l,838 CC,37.39 bhp,5.0,15.25 Lakh,8.95
+1279,Toyota City,2013,111244,Diesel,Manual,Third,19.54 km/l,3086 CC,264.77 bhp,8.0,35.74 Lakh,25.75
+1280,Toyota Ecosport,2008,179188,Petrol,Manual,First,11.01 km/l,2969 CC,234.33 bhp,5.0,37.19 Lakh,19.02
+1281,BMW Nexon,2005,172706,Diesel,Manual,Second,,943 CC,40.38 bhp,5.0,12.27 Lakh,5.65
+1282,Mahindra Polo,2014,28382,Electric,Manual,First,21.83 km/l,3302 CC,218.77 bhp,5.0,35.16 Lakh,19.4
+1283,Land Rover Ecosport,2008,192135,LPG,Manual,First,26.87 km/kg,3215 CC,142.0 bhp,5.0,23.08 Lakh,15.27
+1284,Honda Swift,2013,158466,Petrol,Automatic,First,20.12 km/l,1558 CC,127.54 bhp,8.0,33.35 Lakh,16.2
+1285,Maruti Swift,2017,72789,Petrol,Manual,First,17.04 km/l,1046 CC,73.9 bhp,5.0,18.57 Lakh,8.98
+1286,Volvo Baleno,2018,115634,Petrol,Automatic,Second,26.44 km/l,1564 CC,76.05 bhp,5.0,26.63 Lakh,13.59
+1287,Maruti Vento,2014,136936,Diesel,Manual,Third,29.58 km/l,3222 CC,132.22 bhp,6.0,34.18 Lakh,18.44
+1288,Jeep Ecosport,2010,104572,Diesel,Manual,First,22.19 km/l,2114 CC,87.9 bhp,5.0,28.45 Lakh,13.67
+1289,Volkswagen Creta,2020,176294,Diesel,Manual,First,,1006 CC,65.76 bhp,4.0,10.45 Lakh,7.22
+1290,Toyota Fortuner,2010,149738,Petrol,Manual,First,21.17 km/l,,216.19 bhp,5.0,46.92 Lakh,21.94
+1291,Toyota Baleno,2021,128664,Petrol,Automatic,Third,23.18 km/l,3366 CC,154.98 bhp,6.0,56.85 Lakh,26.41
+1292,Ford Swift,2014,157027,Diesel,Manual,Second,23.14 km/l,3089 CC,157.74 bhp,5.0,38.36 Lakh,18.4
+1293,Volvo Vento,2022,115674,LPG,Manual,Second,23.51 km/kg,3149 CC,177.49 bhp,7.0,33.07 Lakh,21.68
+1294,Volkswagen Fortuner,2022,108533,Diesel,Manual,Second,15.06 km/l,2117 CC,107.76 bhp,5.0,33.07 Lakh,15.96
+1295,Audi Ecosport,2007,86845,Petrol,Manual,Third,20.66 km/l,1500 CC,89.35 bhp,5.0,13.62 Lakh,7.79
+1296,Volvo Ecosport,2019,74590,Diesel,Automatic,First,21.07 km/l,1087 CC,73.9 bhp,5.0,24.72 Lakh,13.47
+1297,Ford Duster,2019,132775,Petrol,Automatic,First,14.93 km/l,3001 CC,,5.0,55.24 Lakh,26.86
+1298,Nissan Vento,2008,71471,Electric,Manual,Third,15.7 km/l,2393 CC,211.04 bhp,7.0,20.7 Lakh,15.6
+1299,Renault Nexon,2013,48298,Petrol,Manual,Second,24.77 km/l,3270 CC,282.99 bhp,7.0,39.5 Lakh,24.28
+1300,Volkswagen Swift,2021,199180,Diesel,Manual,Second,20.82 km/l,1649 CC,112.97 bhp,5.0,26.28 Lakh,12.92
+1301,Maruti Creta,2015,53924,Petrol,Automatic,Second,11.28 km/l,849 CC,65.12 bhp,5.0,22.22 Lakh,10.93
+1302,Volvo Ecosport,2013,152781,Diesel,Manual,First,26.43 km/l,2030 CC,177.71 bhp,6.0,37.11 Lakh,17.98
+1303,Mahindra Creta,2014,14726,Diesel,Manual,Second,27.43 km/l,3411 CC,150.68 bhp,5.0,26.37 Lakh,18.16
+1304,Skoda Ecosport,2022,196896,Diesel,Automatic,Second,18.26 km/l,3412 CC,137.44 bhp,5.0,48.98 Lakh,25.31
+1305,Volkswagen Swift,2017,45542,Petrol,Manual,First,12.6 km/l,3060 CC,126.96 bhp,8.0,24.4 Lakh,17.04
+1306,BMW Fortuner,2012,156317,Petrol,Manual,Second,28.85 km/l,2708 CC,184.6 bhp,5.0,39.79 Lakh,19.83
+1307,Ford Innova,2011,39753,Petrol,Automatic,Third,27.41 km/l,2486 CC,194.26 bhp,8.0,30.94 Lakh,20.35
+1308,Skoda Fortuner,2021,84788,Diesel,Manual,First,13.38 km/l,2540 CC,148.22 bhp,5.0,36.28 Lakh,18.47
+1309,Nissan Ecosport,2019,26316,Petrol,Manual,First,10.1 km/l,2143 CC,144.14 bhp,6.0,32.22 Lakh,18.85
+1310,BMW XUV500,2019,89698,Diesel,Manual,First,,2590 CC,170.47 bhp,5.0,49.18 Lakh,22.48
+1311,Ford Innova,2005,20960,CNG,Manual,Second,22.88 km/kg,2760 CC,123.48 bhp,5.0,19.75 Lakh,10.84
+1312,Toyota Nexon,2018,35791,CNG,Manual,First,11.86 km/kg,1888 CC,105.88 bhp,5.0,28.15 Lakh,15.06
+1313,Nissan Innova,2009,30216,Petrol,Automatic,Second,19.29 km/l,1955 CC,80.1 bhp,5.0,21.44 Lakh,13.14
+1314,Volkswagen Creta,2015,168539,Diesel,Manual,Third,,3181 CC,144.85 bhp,5.0,39.36 Lakh,20.07
+1315,Volvo Vento,2020,69427,Petrol,Automatic,First,27.59 km/l,831 CC,66.97 bhp,5.0,17.42 Lakh,9.98
+1316,Renault Creta,2006,117470,Diesel,Automatic,Third,17.45 km/l,1667 CC,135.81 bhp,4.0,16.15 Lakh,12.27
+1317,Toyota Baleno,2012,198119,Diesel,Manual,Fourth & Above,19.74 km/l,2066 CC,165.48 bhp,6.0,27.46 Lakh,14.86
+1318,Tata Creta,2015,78290,Petrol,Manual,First,29.02 km/l,2015 CC,153.83 bhp,5.0,33.5 Lakh,16.36
+1319,Skoda Nexon,2022,52014,Petrol,Manual,First,14.59 km/l,1965 CC,156.54 bhp,5.0,25.75 Lakh,17.02
+1320,Hyundai XUV500,2007,140150,Diesel,Automatic,Fourth & Above,14.36 km/l,2483 CC,182.62 bhp,5.0,27.73 Lakh,18.5
+1321,Audi Fortuner,2005,55519,CNG,Automatic,Fourth & Above,25.59 km/kg,1400 CC,102.89 bhp,5.0,22.9 Lakh,12.39
+1322,Tata Fortuner,2015,9042,Petrol,Manual,First,14.11 km/l,2825 CC,207.26 bhp,5.0,49.3 Lakh,24.21
+1323,Mahindra Polo,2020,54052,Diesel,Automatic,First,26.3 km/l,2384 CC,156.63 bhp,5.0,34.18 Lakh,22.42
+1324,Tata Ecosport,2022,19389,Petrol,Manual,First,10.1 km/l,1787 CC,103.95 bhp,7.0,34.76 Lakh,16.25
+1325,Volkswagen XUV500,2020,100961,Petrol,Automatic,Fourth & Above,10.45 km/l,,154.09 bhp,4.0,42.2 Lakh,
+1326,Skoda Polo,2014,73111,LPG,Manual,First,27.83 km/kg,2765 CC,151.89 bhp,5.0,24.5 Lakh,16.55
+1327,Honda Baleno,2022,110058,Diesel,Manual,Second,19.9 km/l,3446 CC,231.38 bhp,7.0,39.7 Lakh,25.82
+1328,Volkswagen Swift,2010,98715,Diesel,Automatic,Third,23.81 km/l,2239 CC,138.07 bhp,6.0,32.49 Lakh,16.83
+1329,Toyota Ecosport,2008,55733,Petrol,Manual,First,12.96 km/l,1319 CC,71.0 bhp,5.0,12.87 Lakh,5.97
+1330,Land Rover Ecosport,2017,39754,Diesel,Manual,Second,11.66 km/l,2558 CC,226.98 bhp,7.0,44.89 Lakh,23.15
+1331,Toyota Duster,2018,154696,Petrol,Manual,First,26.37 km/l,1668 CC,88.3 bhp,5.0,25.34 Lakh,14.9
+1332,Ford Duster,2007,90886,Petrol,Manual,Third,15.89 km/l,2863 CC,158.8 bhp,7.0,24.12 Lakh,16.61
+1333,Tata City,2014,162753,Diesel,Manual,First,18.01 km/l,2631 CC,126.5 bhp,5.0,30.59 Lakh,17.84
+1334,Volvo City,2010,94524,Petrol,Automatic,Second,8.62 km/l,1929 CC,156.54 bhp,6.0,34.58 Lakh,18.73
+1335,Nissan Creta,2005,86006,Diesel,Manual,Second,16.49 km/l,1082 CC,75.01 bhp,8.0,7.57 Lakh,4.74
+1336,Volvo Swift,2018,29704,Diesel,Manual,First,24.95 km/l,1160 CC,81.96 bhp,5.0,14.37 Lakh,8.17
+1337,Honda Innova,2012,99913,Petrol,Automatic,First,26.07 km/l,1858 CC,150.55 bhp,5.0,23.03 Lakh,
+1338,Skoda Innova,2018,99108,Petrol,Manual,First,23.37 km/l,2960 CC,169.15 bhp,5.0,35.3 Lakh,20.68
+1339,Hyundai Duster,2014,12493,Petrol,Manual,First,23.23 km/l,3155 CC,156.75 bhp,4.0,24.19 Lakh,17.51
+1340,Volkswagen Duster,2021,74639,Petrol,Automatic,Third,19.14 km/l,2734 CC,136.48 bhp,4.0,31.94 Lakh,23.76
+1341,Volkswagen Duster,2013,59383,Diesel,Automatic,Third,19.84 km/l,1758 CC,134.72 bhp,5.0,39.63 Lakh,
+1342,Audi XUV500,2010,139066,Diesel,Manual,First,24.34 km/l,1876 CC,132.64 bhp,5.0,19.79 Lakh,13.33
+1343,Audi Vento,2015,52234,Petrol,Automatic,Second,13.44 km/l,1904 CC,95.8 bhp,5.0,25.14 Lakh,13.83
+1344,BMW City,2011,183363,Petrol,Manual,Second,13.09 km/l,2439 CC,115.25 bhp,5.0,21.38 Lakh,14.91
+1345,Mahindra XUV500,2021,133674,Diesel,Automatic,Third,28.9 km/l,2192 CC,100.91 bhp,4.0,25.72 Lakh,16.74
+1346,Skoda Fortuner,2005,10594,Diesel,Manual,First,,3089 CC,220.52 bhp,5.0,34.63 Lakh,21.31
+1347,Ford Innova,2009,12371,Petrol,Automatic,First,11.07 km/l,830 CC,33.2 bhp,7.0,9.72 Lakh,6.8
+1348,Jeep Baleno,2013,52315,Petrol,Manual,First,20.55 km/l,,61.5 bhp,5.0,13.91 Lakh,10.37
+1349,Skoda Nexon,2022,132251,Diesel,Automatic,Second,,,99.21 bhp,5.0,38.07 Lakh,18.22
+1350,Nissan Ecosport,2006,84526,Petrol,Automatic,First,19.83 km/l,2184 CC,162.86 bhp,7.0,23.07 Lakh,17.6
+1351,Renault City,2015,152698,Petrol,Automatic,First,15.81 km/l,1032 CC,77.14 bhp,7.0,19.56 Lakh,14.43
+1352,BMW Polo,2010,91005,Diesel,Manual,First,29.52 km/l,1857 CC,,5.0,25.0 Lakh,12.35
+1353,Toyota Fortuner,2012,110573,Diesel,Manual,Second,23.48 km/l,,154.03 bhp,7.0,22.59 Lakh,14.54
+1354,Volkswagen Baleno,2008,143202,Diesel,Manual,First,26.29 km/l,1750 CC,115.6 bhp,5.0,15.76 Lakh,8.08
+1355,Nissan City,2022,142900,Diesel,Automatic,First,8.89 km/l,,76.23 bhp,7.0,14.12 Lakh,9.86
+1356,Tata Nexon,2015,62514,Diesel,Manual,First,13.19 km/l,1101 CC,52.98 bhp,5.0,13.97 Lakh,9.23
+1357,Volvo XUV500,2009,188736,Petrol,Automatic,First,16.23 km/l,2845 CC,199.24 bhp,5.0,38.52 Lakh,21.22
+1358,Ford Swift,2019,153955,Petrol,Automatic,Second,12.02 km/l,2959 CC,191.04 bhp,5.0,50.82 Lakh,23.21
+1359,Volvo Ecosport,2022,179131,Petrol,Manual,First,9.6 km/l,2723 CC,135.4 bhp,7.0,24.14 Lakh,17.67
+1360,BMW City,2006,179004,Petrol,Automatic,First,,1116 CC,86.49 bhp,5.0,18.07 Lakh,10.88
+1361,Honda Vento,2015,197341,Diesel,Manual,Second,19.74 km/l,2688 CC,144.55 bhp,5.0,21.58 Lakh,16.12
+1362,BMW Duster,2017,80986,CNG,Manual,First,23.31 km/kg,1968 CC,116.28 bhp,5.0,25.24 Lakh,17.06
+1363,Mercedes Benz Duster,2008,90959,Electric,Manual,First,25.03 km/l,1489 CC,87.47 bhp,7.0,26.61 Lakh,
+1364,Tata Ecosport,2011,7035,Diesel,Manual,Third,,2681 CC,139.98 bhp,7.0,20.51 Lakh,14.79
+1365,Volvo Nexon,2015,114767,Petrol,Automatic,First,,2753 CC,169.41 bhp,5.0,46.66 Lakh,22.53
+1366,Mahindra Baleno,2008,176817,Petrol,Manual,First,10.69 km/l,817 CC,52.02 bhp,5.0,8.63 Lakh,5.91
+1367,Mahindra XUV500,2019,22241,Diesel,Manual,First,17.49 km/l,1978 CC,152.72 bhp,5.0,32.36 Lakh,15.59
+1368,Maruti Duster,2005,57975,Diesel,Automatic,First,17.55 km/l,2329 CC,,5.0,29.31 Lakh,16.43
+1369,Maruti City,2007,159226,Diesel,Automatic,Second,18.96 km/l,1577 CC,75.58 bhp,7.0,22.43 Lakh,10.73
+1370,Skoda Polo,2018,161697,Diesel,Manual,Second,27.64 km/l,1159 CC,80.71 bhp,5.0,12.93 Lakh,9.0
+1371,Audi Innova,2010,181022,Diesel,Automatic,Second,25.71 km/l,1131 CC,95.92 bhp,5.0,26.07 Lakh,13.13
+1372,Audi Innova,2022,61396,Diesel,Manual,First,22.01 km/l,2741 CC,124.55 bhp,5.0,35.35 Lakh,18.48
+1373,Mercedes Benz Fortuner,2005,123920,Petrol,Manual,First,,1327 CC,84.46 bhp,5.0,10.41 Lakh,5.82
+1374,Toyota Baleno,2010,149403,Diesel,Manual,Third,22.93 km/l,2859 CC,221.62 bhp,5.0,41.24 Lakh,20.32
+1375,Ford Creta,2010,199999,CNG,Manual,Third,26.01 km/kg,1898 CC,133.95 bhp,5.0,26.16 Lakh,13.89
+1376,Volvo Swift,2020,91226,Petrol,Automatic,First,20.4 km/l,1011 CC,45.52 bhp,5.0,21.98 Lakh,10.52
+1377,Jeep Ecosport,2009,89719,Diesel,Manual,First,19.55 km/l,2514 CC,150.41 bhp,5.0,20.65 Lakh,12.57
+1378,Ford Fortuner,2021,68014,Petrol,Automatic,First,23.93 km/l,3488 CC,227.98 bhp,5.0,52.46 Lakh,28.65
+1379,Jeep Creta,2014,44346,LPG,Manual,First,8.43 km/kg,3130 CC,281.05 bhp,5.0,49.21 Lakh,23.62
+1380,BMW XUV500,2022,75411,Petrol,Manual,First,,1853 CC,90.67 bhp,5.0,19.86 Lakh,13.3
+1381,Skoda Vento,2011,190550,Diesel,Automatic,First,28.56 km/l,1832 CC,163.27 bhp,7.0,31.2 Lakh,17.96
+1382,Nissan Vento,2007,148326,Petrol,Automatic,Second,23.71 km/l,,125.38 bhp,5.0,30.69 Lakh,14.18
+1383,Mahindra Swift,2017,191806,Diesel,Manual,Second,8.81 km/l,2133 CC,106.68 bhp,5.0,24.89 Lakh,14.42
+1384,Maruti Baleno,2019,164693,Petrol,Manual,First,16.31 km/l,3273 CC,198.69 bhp,6.0,38.85 Lakh,25.43
+1385,Hyundai Duster,2007,81441,Petrol,Manual,First,25.81 km/l,2640 CC,186.65 bhp,6.0,26.86 Lakh,16.62
+1386,Volkswagen City,2008,51121,Diesel,Manual,Third,29.09 km/l,2595 CC,131.5 bhp,5.0,36.88 Lakh,17.59
+1387,Skoda Fortuner,2009,65197,LPG,Automatic,First,16.14 km/kg,2527 CC,137.9 bhp,5.0,40.14 Lakh,18.59
+1388,Tata Fortuner,2005,89577,Petrol,Automatic,Second,26.51 km/l,1390 CC,114.99 bhp,5.0,22.24 Lakh,10.32
+1389,Land Rover Ecosport,2008,99634,Petrol,Manual,First,27.0 km/l,2514 CC,226.14 bhp,5.0,35.36 Lakh,18.33
+1390,Ford Ecosport,2016,178503,Diesel,Automatic,Second,10.71 km/l,2938 CC,164.26 bhp,5.0,35.58 Lakh,20.23
+1391,Skoda Vento,2014,105211,Diesel,Manual,First,26.61 km/l,1255 CC,59.54 bhp,7.0,14.2 Lakh,9.7
+1392,Nissan Vento,2017,140909,LPG,Manual,First,15.13 km/kg,1243 CC,99.02 bhp,7.0,19.15 Lakh,13.57
+1393,Nissan Baleno,2018,185066,Petrol,Manual,First,21.05 km/l,878 CC,61.48 bhp,5.0,11.33 Lakh,8.37
+1394,Mahindra Nexon,2009,148687,Diesel,Manual,First,19.86 km/l,2298 CC,103.46 bhp,5.0,12.86 Lakh,
+1395,Nissan Polo,2008,6466,Petrol,Manual,First,22.59 km/l,1726 CC,150.75 bhp,5.0,28.14 Lakh,13.46
+1396,Land Rover Polo,2018,35771,Petrol,Manual,Second,24.29 km/l,2950 CC,129.51 bhp,5.0,34.95 Lakh,17.23
+1397,Volvo Nexon,2014,88886,Diesel,Manual,First,17.7 km/l,1422 CC,101.34 bhp,4.0,18.6 Lakh,10.27
+1398,Hyundai Duster,2021,70911,Diesel,Manual,First,27.54 km/l,2279 CC,139.47 bhp,7.0,40.41 Lakh,18.38
+1399,Ford Polo,2014,156818,Diesel,Automatic,Second,25.81 km/l,1033 CC,70.07 bhp,5.0,27.94 Lakh,12.95
+1400,Audi Baleno,2011,93422,Petrol,Manual,Second,25.28 km/l,2417 CC,122.45 bhp,7.0,29.44 Lakh,15.58
+1401,Nissan City,2020,196811,Petrol,Manual,Fourth & Above,,3491 CC,259.75 bhp,6.0,47.94 Lakh,27.9
+1402,Audi City,2005,78369,Petrol,Automatic,Second,8.83 km/l,2830 CC,249.0 bhp,7.0,32.33 Lakh,22.5
+1403,Skoda Fortuner,2021,6893,Electric,Automatic,First,18.83 km/l,1186 CC,74.62 bhp,5.0,21.01 Lakh,11.91
+1404,Mahindra Innova,2013,35573,Petrol,Automatic,Second,27.77 km/l,2434 CC,161.0 bhp,5.0,28.94 Lakh,20.07
+1405,Audi Nexon,2010,101907,Petrol,Manual,Third,12.19 km/l,837 CC,43.52 bhp,5.0,10.88 Lakh,6.56
+1406,Skoda City,2017,176946,Petrol,Manual,Third,29.62 km/l,1984 CC,167.83 bhp,5.0,35.13 Lakh,16.35
+1407,Skoda Creta,2007,104956,Diesel,Manual,First,,2285 CC,202.36 bhp,5.0,26.24 Lakh,16.32
+1408,Renault Vento,2011,123580,Petrol,Manual,First,23.62 km/l,2767 CC,219.46 bhp,5.0,31.68 Lakh,22.04
+1409,Honda Ecosport,2013,169439,LPG,Automatic,First,22.9 km/kg,2272 CC,152.54 bhp,5.0,32.93 Lakh,18.05
+1410,Audi Baleno,2009,157271,Petrol,Manual,Second,20.91 km/l,1040 CC,,5.0,14.33 Lakh,7.78
+1411,Mahindra Polo,2014,96404,CNG,Manual,Second,23.85 km/kg,,88.18 bhp,7.0,17.43 Lakh,11.82
+1412,Tata Nexon,2021,62724,Petrol,Manual,Second,17.28 km/l,2471 CC,157.96 bhp,5.0,30.14 Lakh,20.41
+1413,Skoda Fortuner,2016,91133,Diesel,Manual,First,26.6 km/l,1361 CC,91.02 bhp,4.0,25.56 Lakh,11.67
+1414,Audi Swift,2020,172477,CNG,Automatic,Second,23.32 km/kg,2799 CC,180.8 bhp,5.0,36.56 Lakh,24.07
+1415,Hyundai Ecosport,2007,20989,Petrol,Manual,Third,24.97 km/l,1605 CC,128.59 bhp,8.0,27.57 Lakh,13.42
+1416,Skoda Creta,2013,33931,Electric,Manual,First,25.43 km/l,2729 CC,200.64 bhp,5.0,33.26 Lakh,19.3
+1417,Hyundai Polo,2019,14290,Diesel,Manual,Second,10.03 km/l,3145 CC,145.72 bhp,5.0,31.8 Lakh,18.8
+1418,Volkswagen Creta,2009,174439,LPG,Manual,First,9.22 km/kg,,91.95 bhp,5.0,17.91 Lakh,11.44
+1419,Hyundai Vento,2017,126136,Diesel,Manual,Third,25.62 km/l,3001 CC,170.92 bhp,7.0,41.53 Lakh,20.8
+1420,BMW Vento,2018,84878,Petrol,Manual,Third,13.71 km/l,2475 CC,169.0 bhp,7.0,38.06 Lakh,18.19
+1421,BMW Baleno,2019,95477,Petrol,Manual,Second,20.8 km/l,3315 CC,180.91 bhp,5.0,33.69 Lakh,21.95
+1422,Toyota Duster,2020,131299,Petrol,Automatic,Second,17.76 km/l,2896 CC,132.82 bhp,5.0,27.32 Lakh,19.72
+1423,Toyota Fortuner,2017,166205,Petrol,Automatic,Third,8.48 km/l,2477 CC,180.04 bhp,5.0,31.57 Lakh,22.18
+1424,Renault Ecosport,2021,110686,Petrol,Automatic,First,,845 CC,,5.0,21.0 Lakh,10.43
+1425,Hyundai XUV500,2012,163124,Petrol,Automatic,First,26.2 km/l,2451 CC,,6.0,38.74 Lakh,22.89
+1426,Mahindra XUV500,2006,112286,Petrol,Manual,Second,21.37 km/l,881 CC,,6.0,7.6 Lakh,5.36
+1427,Volvo Ecosport,2009,45475,Diesel,Manual,First,19.52 km/l,3120 CC,246.65 bhp,8.0,32.29 Lakh,20.1
+1428,Hyundai Swift,2010,87666,Petrol,Manual,First,28.78 km/l,3241 CC,152.28 bhp,5.0,34.87 Lakh,19.78
+1429,Toyota Baleno,2016,101622,Petrol,Automatic,Third,11.81 km/l,2609 CC,215.65 bhp,4.0,55.99 Lakh,27.09
+1430,Tata Fortuner,2022,193728,Diesel,Automatic,Second,,1589 CC,95.34 bhp,5.0,32.09 Lakh,17.09
+1431,Volvo Creta,2005,140705,Petrol,Automatic,First,24.65 km/l,1394 CC,106.63 bhp,6.0,15.88 Lakh,10.89
+1432,Skoda Swift,2021,153376,Petrol,Manual,First,25.06 km/l,2905 CC,193.37 bhp,7.0,30.36 Lakh,21.04
+1433,Jeep Innova,2015,112573,Petrol,Automatic,First,16.91 km/l,3412 CC,277.84 bhp,5.0,49.0 Lakh,29.32
+1434,Land Rover Ecosport,2014,51546,LPG,Manual,First,28.92 km/kg,,49.02 bhp,5.0,10.68 Lakh,7.81
+1435,Volvo Creta,2018,12008,Diesel,Manual,First,28.64 km/l,,131.98 bhp,5.0,37.62 Lakh,19.0
+1436,Tata XUV500,2014,53291,Petrol,Manual,Second,8.27 km/l,2296 CC,155.76 bhp,5.0,29.94 Lakh,18.02
+1437,Maruti City,2019,163477,Diesel,Manual,First,11.79 km/l,1565 CC,76.0 bhp,7.0,22.96 Lakh,14.27
+1438,Jeep Nexon,2008,41386,Diesel,Manual,First,26.04 km/l,1470 CC,129.77 bhp,5.0,16.19 Lakh,9.21
+1439,Nissan Duster,2006,95909,Diesel,Manual,First,15.37 km/l,3358 CC,222.8 bhp,7.0,41.2 Lakh,21.26
+1440,Tata XUV500,2013,156899,Diesel,Manual,Fourth & Above,10.1 km/l,2401 CC,162.49 bhp,5.0,25.68 Lakh,14.17
+1441,Volvo Fortuner,2014,38040,Diesel,Manual,First,25.27 km/l,1714 CC,146.31 bhp,7.0,26.77 Lakh,13.24
+1442,Nissan Vento,2015,65354,Petrol,Automatic,First,18.0 km/l,2644 CC,188.33 bhp,5.0,43.36 Lakh,23.23
+1443,Toyota Nexon,2018,83543,Petrol,Automatic,First,18.83 km/l,2795 CC,154.11 bhp,7.0,43.64 Lakh,21.72
+1444,Tata Nexon,2011,23157,Diesel,Manual,Second,12.1 km/l,894 CC,49.0 bhp,5.0,7.36 Lakh,3.82
+1445,BMW City,2019,40315,CNG,Automatic,Second,22.54 km/kg,1292 CC,84.08 bhp,5.0,23.07 Lakh,15.65
+1446,Toyota Duster,2019,40932,Diesel,Automatic,First,20.13 km/l,949 CC,79.08 bhp,5.0,16.15 Lakh,11.99
+1447,Ford Duster,2012,157236,Diesel,Manual,First,12.55 km/l,1846 CC,147.19 bhp,5.0,32.9 Lakh,15.57
+1448,Toyota Innova,2015,150486,Electric,Manual,First,15.49 km/l,2038 CC,179.62 bhp,5.0,39.06 Lakh,18.16
+1449,Hyundai Innova,2013,150399,Petrol,Manual,Second,21.13 km/l,,52.23 bhp,5.0,13.02 Lakh,6.66
+1450,Renault Polo,2019,118880,Diesel,Manual,Second,28.35 km/l,3257 CC,173.98 bhp,8.0,45.42 Lakh,23.27
+1451,Honda XUV500,2005,137018,Diesel,Automatic,First,28.25 km/l,2978 CC,131.06 bhp,5.0,27.41 Lakh,17.76
+1452,Volvo XUV500,2005,19693,Electric,Automatic,First,14.33 km/l,1654 CC,128.27 bhp,7.0,24.03 Lakh,13.44
+1453,Hyundai XUV500,2007,32241,Electric,Manual,First,24.18 km/l,2995 CC,140.89 bhp,8.0,33.4 Lakh,15.23
+1454,Volkswagen Polo,2014,120194,Diesel,Automatic,First,25.06 km/l,1180 CC,53.09 bhp,4.0,18.72 Lakh,9.04
+1455,Honda Baleno,2012,100790,Petrol,Automatic,Second,25.79 km/l,1351 CC,91.98 bhp,6.0,18.76 Lakh,11.92
+1456,Volkswagen Swift,2019,151612,Diesel,Automatic,First,20.56 km/l,1094 CC,66.27 bhp,5.0,18.74 Lakh,11.93
+1457,Renault Duster,2014,77255,Petrol,Manual,First,8.23 km/l,1943 CC,147.19 bhp,4.0,28.58 Lakh,16.47
+1458,Volkswagen City,2005,177275,Diesel,Automatic,First,24.76 km/l,1255 CC,80.76 bhp,5.0,11.87 Lakh,7.13
+1459,Tata Fortuner,2022,161153,LPG,Manual,Fourth & Above,10.35 km/kg,,144.16 bhp,7.0,34.1 Lakh,20.87
+1460,Toyota Duster,2006,197933,Petrol,Manual,Third,10.57 km/l,968 CC,59.31 bhp,4.0,14.47 Lakh,7.76
+1461,Ford Innova,2017,16350,Diesel,Manual,First,21.32 km/l,,126.14 bhp,5.0,16.73 Lakh,12.77
+1462,Ford Nexon,2005,191584,Petrol,Manual,First,29.64 km/l,2746 CC,164.1 bhp,5.0,35.47 Lakh,17.85
+1463,Ford Creta,2006,61809,Petrol,Automatic,First,13.34 km/l,2819 CC,159.75 bhp,7.0,33.5 Lakh,17.04
+1464,Nissan Vento,2020,106894,Petrol,Manual,First,22.21 km/l,2884 CC,164.18 bhp,5.0,45.76 Lakh,22.35
+1465,Tata Polo,2019,102557,Diesel,Manual,First,,2521 CC,125.62 bhp,6.0,33.14 Lakh,16.11
+1466,Mahindra Ecosport,2017,178904,LPG,Manual,Second,27.77 km/kg,2084 CC,173.04 bhp,6.0,35.02 Lakh,
+1467,Volvo Creta,2020,164441,LPG,Automatic,Second,21.06 km/kg,3078 CC,145.69 bhp,6.0,41.36 Lakh,20.66
+1468,Jeep Fortuner,2021,36728,Petrol,Manual,Third,12.56 km/l,1053 CC,89.96 bhp,7.0,23.32 Lakh,13.38
+1469,Audi XUV500,2011,22576,CNG,Automatic,First,,3176 CC,,7.0,51.02 Lakh,23.66
+1470,Jeep Innova,2021,165073,Diesel,Manual,Third,17.51 km/l,2120 CC,180.14 bhp,4.0,25.4 Lakh,17.26
+1471,Audi Innova,2011,88384,Petrol,Manual,Second,10.68 km/l,2857 CC,227.25 bhp,5.0,50.28 Lakh,23.67
+1472,Mahindra Innova,2017,5390,Petrol,Manual,First,9.73 km/l,3293 CC,227.54 bhp,5.0,39.36 Lakh,25.68
+1473,Nissan XUV500,2009,50436,Petrol,Manual,First,22.96 km/l,2925 CC,214.91 bhp,5.0,23.7 Lakh,17.02
+1474,Hyundai Ecosport,2021,16569,LPG,Manual,First,16.96 km/kg,3040 CC,171.13 bhp,5.0,35.67 Lakh,21.04
+1475,Land Rover Polo,2007,149101,Diesel,Manual,First,23.98 km/l,,82.45 bhp,5.0,17.01 Lakh,9.18
+1476,Audi Creta,2011,27490,Diesel,Automatic,First,10.42 km/l,2956 CC,161.46 bhp,5.0,32.62 Lakh,21.63
+1477,Maruti XUV500,2021,50875,Petrol,Manual,Second,21.42 km/l,,165.07 bhp,8.0,37.37 Lakh,
+1478,Maruti Fortuner,2011,10867,Diesel,Manual,First,17.75 km/l,3110 CC,243.31 bhp,5.0,48.63 Lakh,23.99
+1479,Jeep Polo,2005,85820,Petrol,Manual,Third,,3176 CC,165.78 bhp,7.0,24.21 Lakh,15.81
+1480,Honda Fortuner,2021,104515,Petrol,Automatic,First,19.99 km/l,1162 CC,95.22 bhp,5.0,27.19 Lakh,14.92
+1481,Maruti Polo,2021,14121,Diesel,Manual,Fourth & Above,9.82 km/l,3106 CC,,5.0,34.16 Lakh,21.28
+1482,Renault Ecosport,2015,6539,Petrol,Manual,First,26.21 km/l,2158 CC,143.74 bhp,7.0,28.71 Lakh,16.16
+1483,Nissan Vento,2007,153099,Diesel,Automatic,Second,,884 CC,76.99 bhp,5.0,19.76 Lakh,10.4
+1484,Nissan Fortuner,2019,132402,Petrol,Manual,First,20.25 km/l,2345 CC,173.68 bhp,5.0,32.94 Lakh,20.39
+1485,Volvo XUV500,2015,79229,Diesel,Manual,First,10.94 km/l,2624 CC,189.66 bhp,5.0,43.88 Lakh,19.99
+1486,Honda Polo,2020,144993,Petrol,Manual,Third,14.32 km/l,1107 CC,83.67 bhp,5.0,23.12 Lakh,12.79
+1487,Tata Innova,2013,55435,Diesel,Manual,First,18.84 km/l,1061 CC,91.15 bhp,7.0,22.61 Lakh,11.07
+1488,Nissan Baleno,2005,146382,Petrol,Manual,Second,21.93 km/l,2721 CC,142.65 bhp,7.0,33.76 Lakh,17.29
+1489,Jeep Duster,2020,68965,Petrol,Manual,Second,12.03 km/l,1430 CC,101.05 bhp,5.0,30.79 Lakh,14.89
+1490,Jeep Innova,2013,116048,CNG,Manual,First,8.2 km/kg,1479 CC,88.77 bhp,5.0,16.84 Lakh,11.56
+1491,Mercedes Benz Swift,2016,101444,Petrol,Manual,First,15.58 km/l,1664 CC,67.55 bhp,5.0,18.56 Lakh,12.37
+1492,Volkswagen Vento,2013,74922,Diesel,Manual,Second,18.62 km/l,3171 CC,,5.0,32.88 Lakh,18.91
+1493,BMW Vento,2011,102799,Electric,Automatic,First,12.06 km/l,2525 CC,142.03 bhp,5.0,36.92 Lakh,17.86
+1494,Land Rover Innova,2018,98948,Petrol,Automatic,Second,18.83 km/l,2651 CC,180.93 bhp,5.0,35.47 Lakh,24.0
+1495,Audi Creta,2006,148314,Petrol,Automatic,Third,15.45 km/l,1526 CC,128.3 bhp,5.0,30.94 Lakh,
+1496,Tata Ecosport,2013,13947,Diesel,Manual,First,18.01 km/l,2060 CC,163.88 bhp,4.0,23.36 Lakh,
+1497,Tata Fortuner,2017,197888,Electric,Manual,First,15.64 km/l,2448 CC,165.65 bhp,5.0,26.57 Lakh,18.23
+1498,Volvo XUV500,2019,53785,LPG,Manual,Second,21.83 km/kg,,44.39 bhp,6.0,12.17 Lakh,8.39
+1499,Skoda Vento,2007,124963,Diesel,Manual,First,8.94 km/l,2069 CC,112.34 bhp,5.0,20.3 Lakh,11.11
